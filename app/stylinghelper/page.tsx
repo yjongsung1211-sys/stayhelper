@@ -10029,30 +10029,30 @@ export default function StylingHelperRenewalPage() {
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[450px] bg-gradient-to-b from-amber-50/60 via-stone-100/30 to-transparent blur-[120px] pointer-events-none rounded-full" />
 
         <div className="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          {/* Real-Time Atelier Capacity Scarcity Badge */}
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-neutral-950 text-amber-300 border border-amber-500/40 text-[10px] font-bold uppercase tracking-[0.2em] mb-4 shadow-sm animate-pulse">
+          {/* Clear Free vs Pro Scope Badge (No Fake Scarcity) */}
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-neutral-950 text-amber-300 border border-amber-500/40 text-[10px] font-bold uppercase tracking-[0.16em] mb-4 shadow-sm">
             <Sparkles className="w-3.5 h-3.5 fill-amber-300" />
-            <span>High-Precision Sub-Pixel GPU Offload • Only 9 Pro Atelier Try-On Slots Left Today</span>
+            <span>Browse All Curated Lookbooks Free • Pro ($19/30 Days) for Personal Photo Try-On</span>
           </div>
 
           {/* Top Collection Slate */}
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-neutral-100 border border-neutral-200 text-neutral-600 text-[10px] uppercase font-semibold tracking-[0.25em] mb-6">
             <span>SS26 Runway & Street Capsules</span>
             <span className="w-1 h-1 rounded-full bg-neutral-400" />
-            <span>Curated by Fashion Directors</span>
+            <span>Verified In-Stock Boutique Links</span>
           </div>
 
-          {/* Main Headline with Loss-Aversion 55.7% Hook */}
+          {/* Main Headline */}
           <h1 className="font-serif text-4xl sm:text-6xl lg:text-7xl font-light tracking-tight text-neutral-950 leading-[1.12] mb-6">
-            Stop Wasting <span className="line-through text-neutral-400 font-mono text-3xl sm:text-5xl">$2,000+</span> on Ill-Fitting Luxury.<br className="hidden sm:inline" />
+            Preview Curated Luxury Outfits Before You Buy.<br className="hidden sm:inline" />
             <span className="block italic font-light text-neutral-800 mt-2">
-              Try 89 Haute Couture Capsules on Your Photo in 1-Sec.
+              Shop In-Stock Pieces or Unlock Personal Photo Try-On.
             </span>
           </h1>
 
           {/* Clear Subtitle Proposition */}
           <p className="max-w-2xl mx-auto text-base sm:text-lg text-neutral-600 font-normal leading-relaxed mb-10">
-            Skip return shipping fees, fitting room fatigue, and showroom guesswork. We transplant runway-proportioned SS26 capsules directly onto your authentic body structure with <strong>1:1 sub-pixel likeness lock</strong> and live boutique stock verification before you buy.
+            Browse complete head-to-toe editorial lookbooks and click verified in-stock retail links for free. Upgrade to Pro (<strong>$19 every 30 days, auto-renews, cancel anytime</strong>) to preview outfits on your own photo.
           </p>
 
           {/* Action CTAs */}

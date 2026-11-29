@@ -283,7 +283,7 @@ export default function WeddingHelperPage() {
   const handleGenerateFreePreview = async () => {
     if (!user?.isVip && user?.plan !== 'grand') {
       setIsCheckoutOpen(true);
-      showToast('🔒 Please complete the $19 VIP Pass with PayPal to transform your photos into high-fashion destinations.');
+      showToast('🔒 Please complete the Classic ($15) or Grand VIP ($29) Pass with PayPal to transform your photos into high-fashion destinations.');
       return;
     }
 
@@ -333,7 +333,7 @@ export default function WeddingHelperPage() {
         localStorage.removeItem('weddinghelper_user');
         setUser(null);
         setIsCheckoutOpen(true);
-        showToast('🔒 $19 VIP Pass required. Please complete payment via PayPal.');
+        showToast('🔒 VIP Pass ($15 Classic / $29 Grand VIP) required. Please complete payment via PayPal.');
         return;
       }
 
@@ -368,7 +368,7 @@ export default function WeddingHelperPage() {
     // Require PayPal VIP Pass ($19) to synthesize and transform photos
     if (!user?.isVip && user?.plan !== 'grand') {
       setIsCheckoutOpen(true);
-      showToast('🔒 Please complete the $19 VIP Pass with PayPal to transform your photos into high-fashion destinations.');
+      showToast('🔒 Please complete the Classic ($15) or Grand VIP ($29) Pass with PayPal to transform your photos into high-fashion destinations.');
       return;
     }
 
@@ -415,7 +415,7 @@ export default function WeddingHelperPage() {
           localStorage.removeItem('weddinghelper_user');
           setUser(null);
           setIsCheckoutOpen(true);
-          showToast('🔒 $19 VIP Pass required. Please complete payment via PayPal.');
+          showToast('🔒 VIP Pass ($15 Classic / $29 Grand VIP) required. Please complete payment via PayPal.');
           break;
         }
 
@@ -457,7 +457,7 @@ export default function WeddingHelperPage() {
     // Require PayPal VIP Pass ($19) to synthesize individual concepts
     if (!user?.isVip && user?.plan !== 'grand') {
       setIsCheckoutOpen(true);
-      showToast('🔒 Please activate the $19 VIP Pass with PayPal to synthesize your face into all destinations.');
+      showToast('🔒 Please activate the Classic ($15) or Grand VIP ($29) Pass with PayPal to synthesize your face into all destinations.');
       return;
     }
 
@@ -487,7 +487,7 @@ export default function WeddingHelperPage() {
         localStorage.removeItem('weddinghelper_user');
         setUser(null);
         setIsCheckoutOpen(true);
-        showToast('🔒 $19 VIP Pass required. Please complete payment via PayPal.');
+        showToast('🔒 VIP Pass ($15 Classic / $29 Grand VIP) required. Please complete payment via PayPal.');
         return;
       }
 
@@ -712,7 +712,7 @@ export default function WeddingHelperPage() {
         setIsCheckoutOpen(false);
         showToast('🎉 VIP Pass Restored successfully! Welcome back.');
       } else {
-        showToast('❌ No active $19 VIP Pass found for this email. Please complete payment via PayPal.');
+        showToast('❌ No active VIP Pass ($15 / $29) found for this email. Please complete payment via PayPal.');
       }
     } catch (err) {
       showToast('⚠️ Verification error. Please check your internet connection.');
@@ -761,7 +761,7 @@ export default function WeddingHelperPage() {
               onClick={() => setIsCheckoutOpen(true)}
               className="px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-[#1F181B] text-[#D4AF37] border border-[#D4AF37]/40 hover:bg-[#2C2426] transition shadow-sm cursor-pointer"
             >
-              VIP Pass ($19)
+              VIP Pass ($15 / $29)
             </button>
           )}
 
@@ -775,43 +775,43 @@ export default function WeddingHelperPage() {
         </div>
       </header>
 
-      {/* 2. Architectural Hero Section with Loss-Aversion 55.7% Hook */}
+      {/* 2. Architectural Hero Section */}
       <section className="relative pt-12 sm:pt-20 pb-12 px-4 sm:px-8 max-w-5xl mx-auto text-center">
-        {/* Real-time VIP Scarcity Alert Badge */}
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#1F181B] text-[#D4AF37] border border-[#D4AF37]/50 text-xs font-bold uppercase tracking-[0.15em] mb-4 shadow-md animate-pulse">
+        {/* Transparent Package Summary Badge */}
+        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#1F181B] text-[#D4AF37] border border-[#D4AF37]/50 text-xs font-bold uppercase tracking-[0.12em] mb-4 shadow-md">
           <Sparkles className="w-3.5 h-3.5 fill-[#D4AF37]" />
-          <span>High-Precision Server Allocation • Only 7 VIP 4K Slots Remaining This Week</span>
+          <span>Preview 12 Concepts Free • Classic $15 (20 Photos) or Grand VIP $29 (240 Photos)</span>
         </div>
 
         <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#F5EEDB] border border-[#D4AF37]/40 text-[#1F181B] text-xs font-bold uppercase tracking-[0.2em] mb-5 shadow-xs">
           <Sparkles className="w-3.5 h-3.5 text-[#D4AF37]" />
-          <span>12 Global Sanctuaries • 240 Editorial Camera Angles</span>
+          <span>12 Global Sanctuaries • One-Time Payment (No Subscription)</span>
         </div>
 
         <h1 className="text-3xl sm:text-5xl md:text-6xl font-serif font-normal text-[#1F181B] tracking-tight leading-[1.15]">
-          Don't Waste <span className="line-through text-[#1F181B]/40 font-mono text-2xl sm:text-4xl">$15,000+</span> & 14-Hour Flights on Destination Shoots.<br className="hidden sm:inline" />
+          Preview Your Destination Wedding Portraits<br className="hidden sm:inline" />
           <span className="font-serif font-bold text-[#8C6D23] italic">
-            240 Haute Couture Masterpieces in 1-Second.
+            Across 12 Global Sanctuaries Before You Travel.
           </span>
         </h1>
 
         <p className="mt-5 text-sm sm:text-base md:text-lg text-[#1F181B]/70 max-w-3xl mx-auto font-sans leading-relaxed">
-          Skip the exhausting travel, jet lag, and unpredictable weather. We transplant your <strong>exact facial bone structures and genuine expressions</strong> into Lake Como, Amalfi Coast, Paris Palaces, Bali Ritz-Carlton, and 8 more global sanctuaries across <strong>240 editorial camera angles in seconds</strong> — with <strong>100% facial likeness lock</strong>.
+          Explore 12 curated editorial concepts—Lake Como, Amalfi Coast, Paris Palaces, Bali, and more—before choosing a one-time package: <strong>Classic ($15 for 20 high-res photos)</strong> or <strong>Grand VIP ($29 for all 240 photos)</strong>. AI-generated previews aim to match your features closely, though results vary with photo lighting and angles.
         </p>
 
         {/* 3 Core Value Badges */}
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-xs sm:text-sm font-sans font-medium text-[#1F181B]/80">
           <div className="flex items-center gap-1.5 bg-[#FAF8F5] px-3.5 py-1.5 rounded-full border border-[#1F181B]/10 shadow-xs">
             <CheckCircle2 className="w-4 h-4 text-[#C5A059]" />
-            <span>1:1 Facial Likeness Locked (Zero AI Distortion)</span>
+            <span>Private Photo Processing (Never Used for Public Training)</span>
           </div>
           <div className="flex items-center gap-1.5 bg-[#FAF8F5] px-3.5 py-1.5 rounded-full border border-[#1F181B]/10 shadow-xs">
             <CheckCircle2 className="w-4 h-4 text-[#C5A059]" />
-            <span>240 Bespoke Editorial Angles (12 Sanctuaries)</span>
+            <span>12 Sample Previews Free • Up to 240 Editorial Angles</span>
           </div>
           <div className="flex items-center gap-1.5 bg-[#FAF8F5] px-3.5 py-1.5 rounded-full border border-[#1F181B]/10 shadow-xs">
             <CheckCircle2 className="w-4 h-4 text-[#C5A059]" />
-            <span>99.8% Cost Savings ($19 Lifetime VIP Special)</span>
+            <span>One-Time Payment: $15 Classic / $29 Grand VIP</span>
           </div>
         </div>
       </section>
@@ -845,7 +845,7 @@ export default function WeddingHelperPage() {
                   <td className="py-3.5 px-3 font-semibold text-[#1F181B]">Total Investment</td>
                   <td className="py-3.5 px-3 text-red-600 font-medium">$15,000 - $22,000 USD (Flights, 5-Star Hotel, Photographer, HMU)</td>
                   <td className="py-3.5 px-3 font-bold text-[#8C6D23] bg-[#F5EEDB]/50">
-                    <span className="text-base font-extrabold text-[#1F181B] mr-1">$19</span> USD (One-Time, 99.8% Savings)
+                    <span className="text-base font-extrabold text-[#1F181B] mr-1">$15</span> Classic (20 Photos) / <span className="text-base font-extrabold text-[#1F181B] mx-1">$29</span> Grand VIP (240 Photos) — One-Time
                   </td>
                 </tr>
                 <tr>
@@ -873,7 +873,7 @@ export default function WeddingHelperPage() {
                   <td className="py-3.5 px-3 font-semibold text-[#1F181B]">Facial Likeness</td>
                   <td className="py-3.5 px-3">Subject to Photographer's Personal Retouching Style</td>
                   <td className="py-3.5 px-3 font-bold text-[#8C6D23] bg-[#F5EEDB]/50">
-                    <strong>1:1 Biometric Facial Identity Lock</strong> (Zero Distortion / Westernization)
+                    <strong>Private AI Portrait Matching</strong> (Results vary by source photo lighting &amp; angle)
                   </td>
                 </tr>
               </tbody>
@@ -882,16 +882,16 @@ export default function WeddingHelperPage() {
         </div>
       </section>
 
-      {/* 3. STEP 01: Biometric Facial Identity Vault */}
+      {/* 3. STEP 01: Private Photo Processing */}
       <section className="max-w-4xl mx-auto px-4 sm:px-8 pb-16">
         <div className="bg-[#FAF8F5] rounded-3xl border border-[#1F181B]/10 p-6 sm:p-10 shadow-xl relative overflow-hidden">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-6 mb-8 border-b border-[#1F181B]/10 gap-3">
             <div>
               <span className="text-[10px] font-extrabold uppercase tracking-[0.25em] text-[#C5A059] block">
-                STEP 01 • BIOMETRIC FACIAL VAULT
+                STEP 01 • PRIVATE PHOTO PROCESSING
               </span>
               <h2 className="text-xl sm:text-2xl font-serif font-bold text-[#1F181B] mt-0.5">
-                Upload Your Authentic Couple Photos
+                Upload Your Couple Photos (Used Only to Generate Your Previews)
               </h2>
             </div>
             <div className="flex items-center gap-3">
@@ -1170,7 +1170,7 @@ export default function WeddingHelperPage() {
                         Crafting 4K Masterpiece...
                       </span>
                       <span className="text-[9px] text-[#D4AF37] font-mono mt-1 px-2 py-0.5 rounded-full bg-black/50 border border-[#D4AF37]/30">
-                        Applying 1:1 Biometric Glass-Skin...
+                        Rendering High-Resolution Editorial Preview...
                       </span>
                       <div className="w-20 h-1 bg-white/10 rounded-full mt-2.5 overflow-hidden">
                         <div className="h-full bg-gradient-to-r from-[#D4AF37] to-[#F59E0B] animate-pulse" style={{ width: '80%' }} />
