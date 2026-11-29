@@ -22,12 +22,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
   if (host.includes('stylinghelper')) {
     return [
       { url: 'https://www.stylinghelper.com', lastModified: now, changeFrequency: 'daily', priority: 1.0 },
+      { url: 'https://www.stylinghelper.com/stylinghelper/quiet-luxury-capsule-wardrobe-2026', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
+      { url: 'https://www.stylinghelper.com/stylinghelper/three-anchor-pieces-outfit-formula', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
+      { url: 'https://www.stylinghelper.com/stylinghelper/work-to-dinner-minimalist-outfits', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
+      { url: 'https://www.stylinghelper.com/stylinghelper/stop-impulse-fashion-buys-guide', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     ];
   }
 
   if (host.includes('thestayhelper') || host.includes('stayhelper')) {
     return [
       { url: 'https://thestayhelper.com', lastModified: now, changeFrequency: 'daily', priority: 1.0 },
+      { url: 'https://thestayhelper.com/stayhelper/best-luxury-hotels-kyoto', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
+      { url: 'https://thestayhelper.com/stayhelper/amalfi-coast-luxury-hotels-2026', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
+      { url: 'https://thestayhelper.com/stayhelper/maldives-overwater-villas-guide', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
+      { url: 'https://thestayhelper.com/stayhelper/luxury-hotel-vip-perks-guide', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     ];
   }
 
