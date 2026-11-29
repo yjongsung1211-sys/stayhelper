@@ -60,5 +60,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: 'https://personalcolorhelper.com/beautyhelper/olive-young-best-sellers-2026', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     { url: 'https://personalcolorhelper.com/loopshadow', lastModified: now, changeFrequency: 'daily', priority: 1.0 },
     { url: 'https://personalcolorhelper.com/loopshadow/kr', lastModified: now, changeFrequency: 'daily', priority: 0.9 },
+    { url: 'https://personalcolorhelper.com/enterprise', lastModified: now, changeFrequency: 'weekly', priority: 0.9 },
   ];
 }

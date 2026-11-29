@@ -12,7 +12,8 @@ export function middleware(request: NextRequest) {
     pathname.startsWith('/notehelper') ||
     pathname.startsWith('/secondbrain') ||
     pathname.startsWith('/schedulehelper') ||
-    pathname.startsWith('/tts')
+    pathname.startsWith('/tts') ||
+    pathname.startsWith('/enterprise')
   ) {
     return NextResponse.next();
   }

@@ -1,0 +1,76 @@
+# CellHana Private — 1-Click 고객사 전용 격리 네오클라우드 GPU 번들
+# 대상 GPU: NVIDIA L40S 48GB (권장) 또는 A100 80GB / RTX 4090 24GB
+# 보안 원칙: 외부 LLM / 외부 STT API 호출 0% (100% 고객사 전용 컨테이너 내부 처리)
+
+services:
+  # 1. 한국어 최강 오픈소스 LLM (vLLM OpenAI-Compatible API, 외부 송출 0%)
+  vllm:
+    image: vllm/vllm-openai:latest
+    container_name: cellhana_vllm
+    restart: unless-stopped
+    runtime: nvidia
+    environment:
+      - HUGGING_FACE_HUB_TOKEN=${HF_TOKEN:-}
+      - VLLM_USAGE_STATS_DISABLED=1
+    command: >
+      --model ${LLM_MODEL:-Qwen/Qwen2.5-32B-Instruct-AWQ}
+      --quantization awq
+      --dtype auto
+      --max-model-len 16384
+      --gpu-memory-utilization 0.78
+      --served-model-name cellhana-private-llm
+      --port 8000
+    volumes:
+      - hf_cache:/root/.cache/huggingface
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    networks:
+      - cellhana_isolated_net
+
+  # 2. 사내 문서 벡터 DB (Qdrant — 고객사 전용 암호화 볼륨)
+  qdrant:
+    image: qdrant/qdrant:v1.12.1
+    container_name: cellhana_qdrant
+    restart: unless-stopped
+    volumes:
+      - qdrant_data:/qdrant/storage
+    networks:
+      - cellhana_isolated_net
+
+  # 3. 로컬 회의록 전사 + 사내 RAG 통합 게이트웨이 (외부 API 0%)
+  gateway:
+    build:
+      context: ./gateway
+      dockerfile: Dockerfile
+    container_name: cellhana_gateway
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      - CLIENT_NAME=${CLIENT_NAME:-EnterpriseClient}
+      - API_SECRET_TOKEN=${API_SECRET_TOKEN:?Set strong API_SECRET_TOKEN in .env}
+      - VLLM_BASE_URL=http://vllm:8000/v1
+      - QDRANT_URL=http://qdrant:6333
+      - WHISPER_MODEL=${WHISPER_MODEL:-large-v3-turbo}
+      - DATA_DIR=/data/vault
+    volumes:
+      - client_vault:/data/vault
+    depends_on:
+      - vllm
+      - qdrant
+    networks:
+      - cellhana_isolated_net
+
+volumes:
+  hf_cache:
+  qdrant_data:
+  client_vault:
+
+networks:
+  cellhana_isolated_net:
+    driver: bridge
