@@ -267,23 +267,22 @@ async function synthesizeSpeechChunk(
   return { audio, words, durationMs };
 }
 
-async function synthesizePauseChunk(pauseMs: number, voice: string): Promise<Buffer> {
-  const tts = new MsEdgeTTS();
-  await tts.setMetadata(voice, OUTPUT_FORMAT.AUDIO_24KHZ_96KBITRATE_MONO_MP3);
-  const { audioStream } = tts.toStream(`<break time="${pauseMs}ms"/>`);
-  const chunks: Buffer[] = [];
-  return await new Promise<Buffer>((resolve, reject) => {
-    const timer = setTimeout(() => reject(new Error('Pause synth timeout')), 12000);
-    audioStream.on('data', (c: Buffer) => chunks.push(Buffer.from(c)));
-    audioStream.on('end', () => {
-      clearTimeout(timer);
-      resolve(Buffer.concat(chunks));
-    });
-    audioStream.on('error', (err: Error) => {
-      clearTimeout(timer);
-      reject(err);
-    });
-  });
+// Pure in-memory MPEG-2 Layer III (24kHz, 96kbps, Mono) silent MP3 frame generator
+// Header: 0xFF 0xF3 0xA4 0xC4 -> frameSize = floor(72 * 96000 / 24000) = 288 bytes, 24ms/frame
+function generateSilentMp3(pauseMs: number): Buffer {
+  const FRAME_SIZE = 288;
+  const FRAME_MS = 24;
+  const frameCount = Math.max(1, Math.round(pauseMs / FRAME_MS));
+  const frame = Buffer.alloc(FRAME_SIZE, 0);
+  frame[0] = 0xff;
+  frame[1] = 0xf3;
+  frame[2] = 0xa4;
+  frame[3] = 0xc4;
+  const out = Buffer.alloc(FRAME_SIZE * frameCount);
+  for (let i = 0; i < frameCount; i++) {
+    frame.copy(out, i * FRAME_SIZE);
+  }
+  return out;
 }
 
 async function runWithRetry<T>(fn: () => Promise<T>, maxAttempts = 3): Promise<T> {
@@ -341,8 +340,7 @@ export async function POST(req: NextRequest) {
     for (const seg of segments) {
       if (seg.type === 'pause') {
         const ms = seg.pauseMs || 800;
-        const pBuf = await runWithRetry(() => synthesizePauseChunk(ms, seg.voice));
-        if (pBuf.length > 0) audioBuffers.push(pBuf);
+        audioBuffers.push(generateSilentMp3(ms));
         cursorMs += ms;
       } else {
         const res = await runWithRetry(() =>
