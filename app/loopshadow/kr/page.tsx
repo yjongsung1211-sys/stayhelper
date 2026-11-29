@@ -3,6 +3,7 @@
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import lessonsData from '@/data/loopshadow_kr_foreign.json';
+import enGrammarData from '@/data/loopshadow_english_grammar_kr.json';
 
 interface KrForeignLesson {
   id: string;
@@ -15,7 +16,22 @@ interface KrForeignLesson {
   tip: string;
 }
 
+interface EnGrammarLesson {
+  ep: number;
+  pattern: string;
+  title: string;
+  formula: string;
+  rule: string;
+  exampleEn: string;
+  examplePron: string;
+  exampleKr: string;
+  quizPrompt: string;
+  options: string[];
+  answerIndex: number;
+}
+
 const LESSONS: KrForeignLesson[] = lessonsData as KrForeignLesson[];
+const EN_GRAMMAR: EnGrammarLesson[] = enGrammarData as EnGrammarLesson[];
 
 function calcMatchScore(target: string, spoken: string): number {
   const clean = (s: string) =>
@@ -37,12 +53,30 @@ function calcMatchScore(target: string, spoken: string): number {
 }
 
 export default function LoopShadowKrPage() {
+  const [activeTab, setActiveTab] = useState<'shadowing' | 'grammar'>('shadowing');
   const [selectedLang, setSelectedLang] = useState<string>('전체');
   const [speed, setSpeed] = useState<number>(1.0);
   const [speakingId, setSpeakingId] = useState<string | null>(null);
   const [listeningId, setListeningId] = useState<string | null>(null);
   const [results, setResults] = useState<Record<string, { spoken: string; score: number }>>({});
+  const [quizAnswers, setQuizAnswers] = useState<Record<number, number>>({});
   const [micNote, setMicNote] = useState<string>('');
+
+  const grammarScore = useMemo(() => {
+    return EN_GRAMMAR.reduce((acc, g) => acc + (quizAnswers[g.ep] === g.answerIndex ? 1 : 0), 0);
+  }, [quizAnswers]);
+
+  const playEnglish = (id: string, text: string, rate: number) => {
+    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+    window.speechSynthesis.cancel();
+    const utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = rate;
+    utter.onstart = () => setSpeakingId(id);
+    utter.onend = () => setSpeakingId(null);
+    utter.onerror = () => setSpeakingId(null);
+    window.speechSynthesis.speak(utter);
+  };
 
   const langs = useMemo(() => ['전체', ...Array.from(new Set(LESSONS.map((l) => l.lang)))], []);
 
@@ -134,8 +168,33 @@ export default function LoopShadowKrPage() {
             비싼 연간 자동결제 앱 없이, <strong className="font-semibold text-neutral-900">랭귀지루프 엄선 {LESSONS.length}개 실전 문장</strong>을 0.75배속·원어민 속도로 듣고 마이크로 발음 일치율까지 100% 무료로 바로 체크할 수 있습니다.
           </p>
 
+          {/* Mode Switcher */}
+          <div className="mt-7 flex flex-wrap gap-2">
+            <button
+              onClick={() => setActiveTab('shadowing')}
+              className={`rounded-full px-5 py-2.5 text-xs font-bold transition cursor-pointer ${
+                activeTab === 'shadowing'
+                  ? 'bg-neutral-950 text-white shadow-sm'
+                  : 'border border-neutral-300 bg-white text-neutral-700 hover:border-neutral-900'
+              }`}
+            >
+              5개국어 쉐도잉 ({LESSONS.length})
+            </button>
+            <button
+              onClick={() => setActiveTab('grammar')}
+              className={`rounded-full px-5 py-2.5 text-xs font-bold transition cursor-pointer ${
+                activeTab === 'grammar'
+                  ? 'bg-neutral-950 text-white shadow-sm'
+                  : 'border border-neutral-300 bg-white text-neutral-700 hover:border-neutral-900'
+              }`}
+            >
+              영어 문법 10강 치트시트 &amp; 퀴즈 ({EN_GRAMMAR.length})
+            </button>
+          </div>
+
           {/* Language Filter & Speed */}
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          {activeTab === 'shadowing' && (
+          <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
             <div className="flex flex-wrap gap-2">
               {langs.map((lang) => {
                 const active = selectedLang === lang;
@@ -172,6 +231,7 @@ export default function LoopShadowKrPage() {
               ))}
             </div>
           </div>
+          )}
 
           {micNote && (
             <p className="mt-4 rounded-xl border border-neutral-200 bg-white px-4 py-2 text-xs text-neutral-600">
@@ -181,8 +241,114 @@ export default function LoopShadowKrPage() {
         </div>
       </section>
 
-      {/* Lessons */}
+      {/* Lessons or English Grammar Cheat Sheet */}
       <main className="mx-auto max-w-6xl px-5 py-10">
+        {activeTab === 'grammar' ? (
+          <div>
+            <div className="mb-6 flex flex-col justify-between gap-3 rounded-2xl border border-neutral-200 bg-neutral-50 p-5 sm:flex-row sm:items-center">
+              <div>
+                <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-neutral-500">
+                  LANGUAGELOOP 유튜브 영어 문법 10부작 공식 복습 노트
+                </p>
+                <h2 className="mt-1 text-lg font-bold text-neutral-950">
+                  미국인이 매일 쓰는 필수 영어 문법 10강 + 즉석 퀴즈
+                </h2>
+              </div>
+              <div className="rounded-full bg-neutral-950 px-4 py-2 text-xs font-bold text-white">
+                퀴즈 점수: {grammarScore} / {EN_GRAMMAR.length}
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
+              {EN_GRAMMAR.map((g) => {
+                const picked = quizAnswers[g.ep];
+                const isAnswered = picked !== undefined;
+                const isCorrect = picked === g.answerIndex;
+                const gVoiceId = `en-grammar-${g.ep}`;
+
+                return (
+                  <article
+                    key={g.ep}
+                    className="flex flex-col justify-between rounded-2xl border border-neutral-200 bg-white p-6"
+                  >
+                    <div>
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="rounded-md bg-neutral-950 px-2.5 py-0.5 text-[11px] font-bold text-white">
+                          EP {String(g.ep).padStart(2, '0')}
+                        </span>
+                        <span className="rounded-full bg-neutral-100 px-2.5 py-0.5 text-[11px] font-semibold text-neutral-700">
+                          {g.formula}
+                        </span>
+                      </div>
+
+                      <h3 className="mt-3 text-xl font-bold text-neutral-950">{g.pattern}</h3>
+                      <p className="text-xs font-semibold text-neutral-500">{g.title}</p>
+                      <p className="mt-3 text-xs leading-relaxed text-neutral-700">{g.rule}</p>
+
+                      <div className="mt-4 rounded-xl border border-neutral-200 bg-neutral-50 p-3.5">
+                        <div className="flex items-start justify-between gap-3">
+                          <div>
+                            <p className="text-sm font-bold text-neutral-950">{g.exampleEn}</p>
+                            <p className="mt-0.5 text-[11px] text-neutral-500">{g.examplePron}</p>
+                            <p className="mt-1 text-xs font-medium text-neutral-800">{g.exampleKr}</p>
+                          </div>
+                          <button
+                            onClick={() => playEnglish(gVoiceId, g.exampleEn, speed)}
+                            className="shrink-0 rounded-lg bg-neutral-950 px-3 py-1.5 text-[11px] font-semibold text-white transition hover:bg-neutral-800 cursor-pointer"
+                          >
+                            {speakingId === gVoiceId ? '재생 중...' : '원어민 듣기'}
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div className="mt-4 border-t border-neutral-100 pt-4">
+                      <p className="text-[11px] font-bold uppercase tracking-wider text-neutral-500">
+                        실전 확인 퀴즈
+                      </p>
+                      <p className="mt-1 text-xs font-medium text-neutral-800">{g.quizPrompt}</p>
+                      <div className="mt-2.5 flex flex-col gap-2 sm:flex-row">
+                        {g.options.map((opt, idx) => {
+                          const selected = picked === idx;
+                          const correctOpt = idx === g.answerIndex;
+                          let btnStyle =
+                            'border-neutral-300 bg-white text-neutral-900 hover:border-neutral-900';
+                          if (isAnswered && correctOpt) {
+                            btnStyle = 'border-emerald-600 bg-emerald-50 text-emerald-900';
+                          } else if (selected && !correctOpt) {
+                            btnStyle = 'border-rose-500 bg-rose-50 text-rose-900';
+                          }
+                          return (
+                            <button
+                              key={opt}
+                              onClick={() =>
+                                setQuizAnswers((prev) => ({ ...prev, [g.ep]: idx }))
+                              }
+                              className={`flex-1 rounded-xl border px-3 py-2 text-xs font-semibold transition cursor-pointer ${btnStyle}`}
+                            >
+                              {opt}
+                            </button>
+                          );
+                        })}
+                      </div>
+                      {isAnswered && (
+                        <p
+                          className={`mt-2 text-[11px] font-semibold ${
+                            isCorrect ? 'text-emerald-700' : 'text-rose-700'
+                          }`}
+                        >
+                          {isCorrect
+                            ? '정답입니다! 완벽한 원어민 감각이에요.'
+                            : `아쉬워요! 정답은 "${g.options[g.answerIndex]}" 입니다.`}
+                        </p>
+                      )}
+                    </div>
+                  </article>
+                );
+              })}
+            </div>
+          </div>
+        ) : (
         <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
           {filtered.map((lesson) => {
             const isPlaying = speakingId === lesson.id;
@@ -245,6 +411,7 @@ export default function LoopShadowKrPage() {
             );
           })}
         </div>
+        )}
 
         {/* 1:1 Native Tutor Partner Section */}
         <section className="mt-14 rounded-2xl border border-neutral-200 bg-neutral-50 p-6 md:p-8">
