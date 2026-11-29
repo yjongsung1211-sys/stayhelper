@@ -12,6 +12,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     return [
       { url: 'https://www.weddinghelper.love', lastModified: now, changeFrequency: 'daily', priority: 1.0 },
       { url: 'https://www.weddinghelper.love/gallery', lastModified: now, changeFrequency: 'daily', priority: 0.9 },
+      { url: 'https://www.weddinghelper.love/weddinghelper/lake-como-wedding-photo-guide', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
+      { url: 'https://www.weddinghelper.love/weddinghelper/amalfi-coast-elopement-photos', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
+      { url: 'https://www.weddinghelper.love/weddinghelper/destination-wedding-photo-budget', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
+      { url: 'https://www.weddinghelper.love/weddinghelper/ai-wedding-portrait-preview-guide', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     ];
   }
 
