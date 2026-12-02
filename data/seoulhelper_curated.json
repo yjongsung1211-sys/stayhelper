@@ -31,9 +31,9 @@
       "highlightsEs": ["Olive Young Myeongdong Town (2 pisos)", "Mercado nocturno y gastronomía local", "Devolución Tax-Free inmediata con pasaporte"],
       "highlightsKr": ["올리브영 명동 타운 (글로벌 플래그십)", "명동교자 & 야시장 스트리트 푸드", "여권 즉시 택스프리 환급 쇼핑"],
       "helperLink": "/beautyhelper",
-      "helperLabelEn": "Check K-Beauty US Prices",
-      "helperLabelEs": "Comparar Precios K-Beauty",
-      "helperLabelKr": "K-뷰티 최저가 비교"
+      "helperLabelEn": "K-Beauty Shade Finder",
+      "helperLabelEs": "Buscador de Tonos K-Beauty",
+      "helperLabelKr": "K-뷰티 쉐이드 파인더"
     },
     {
       "id": "bukchon",
@@ -128,7 +128,7 @@
       "descEn": "Fastest non-stop train from Incheon T1/T2 straight to Seoul Station with reserved seating.",
       "descEs": "El tren más rápido sin paradas desde Incheon T1/T2 directo a Seoul Station.",
       "descKr": "인천공항 제1·2터미널에서 서울역까지 논스톱 43분 지정좌석.",
-      "provider": "Klook Official Ticket",
+      "provider": "Search on Klook",
       "url": "https://www.klook.com/search/result/?query=AREX+Incheon+Airport+Express+Train"
     },
     {
@@ -141,7 +141,7 @@
       "descEn": "Wearing a Hanbok grants 100% free admission to Gyeongbokgung & Changdeokgung Palaces.",
       "descEs": "Usar Hanbok te da entrada 100% gratuita a los palacios reales de Seúl.",
       "descKr": "한복 착용 시 경복궁·창덕궁 입장료 100% 무료 혜택 포함.",
-      "provider": "Klook Seoul Experiences",
+      "provider": "Search on Klook",
       "url": "https://www.klook.com/search/result/?query=Gyeongbokgung+Hanbok+Rental"
     },
     {

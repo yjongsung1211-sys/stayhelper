@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   },
   title: "StayHelper · The Private Luxury Stay Dossier & Master Reels",
   description:
-    "Curated editorial collection of the world's most extraordinary 5-star sanctuaries and pavilions. Direct reservation with verified VIP perks via Fora Reserve.",
+    "Curated editorial collection of the world's most extraordinary 5-star sanctuaries and pavilions with Fora Travel stay consultations (rates and amenities confirmed after inquiry).",
   keywords: [
     "Luxury Hotels",
     "StayHelper",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "StayHelper — The Private Luxury Stay Dossier",
     description:
-      "Curated editorial collection of the world's most extraordinary 5-star sanctuaries and pavilions. Master reels & verified VIP partner perks.",
+      "Curated editorial collection of the world's most extraordinary 5-star sanctuaries and pavilions. Master reels & Fora Travel VIP stay consultations.",
     url: "https://www.thestayhelper.com",
     siteName: "StayHelper",
     images: [
@@ -55,7 +55,7 @@ const stayJsonLd = {
   url: "https://www.thestayhelper.com",
   applicationCategory: "TravelApplication",
   operatingSystem: "Web",
-  description: "Curated editorial collection of the world's finest 5-star luxury sanctuaries with verified VIP perks.",
+  description: "Curated editorial collection of the world's finest 5-star luxury sanctuaries with Fora Travel stay consultations (rates and amenities confirmed after inquiry).",
 };
 
 export default function StayHelperLayout({

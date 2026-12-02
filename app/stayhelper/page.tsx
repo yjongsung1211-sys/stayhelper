@@ -1118,7 +1118,7 @@ const ALL_STAYS: StayInfo[] = [
     wideHero: "/images/stayhelper/the_silo_wide_hero.jpg",
     videoSrc: "/videos/StayHelperTheSilo_Master_Reel.mp4",
     posterSrc: "/images/stayhelper/the_silo_wide_hero.jpg",
-    bookingUrl: "https://www.theroyalportfolio.com/the-silo/",
+    bookingUrl: "https://www.theroyalportfolio.com/the-silo-hotel/",
     status: "STREAMING",
     story: [
       "Soaring above the historic grain elevator complex of Cape Town's V&A Waterfront, The Silo Hotel is a breathtaking architectural masterpiece designed by visionary architect Thomas Heatherwick.",
@@ -1298,7 +1298,7 @@ const ALL_STAYS: StayInfo[] = [
     wideHero: "/images/stayhelper/tierra_patagonia_wide_hero.jpg",
     videoSrc: "/videos/StayHelperTierraPatagonia_Master_Reel.mp4",
     posterSrc: "/images/stayhelper/tierra_patagonia_wide_hero.jpg",
-    bookingUrl: "https://tierrahotels.com/patagonia/",
+    bookingUrl: "https://tierrapatagonia.com/",
     status: "STREAMING",
     story: [
       "Emerging effortlessly from the golden Patagonian steppe on the shores of Lake Sarmiento, Tierra Patagonia is an organic architectural masterpiece sculpted from native lenga wood by architect Cazú Zegers.",
@@ -2399,16 +2399,16 @@ export default function StayHelperLuxuryShowcase() {
     }
   }, [currentIndex]);
 
-  // ── 럭셔리 클린룸 상태 엔진 (/api/luxury-state) 실시간 USD/KRW 환율 연동 ──
-  const [liveUsdKrw, setLiveUsdKrw] = useState<number | null>(null);
+  // ── 럭셔리 클린룸 상태 엔진 (/api/luxury-state) 실시간 검증 연동 (US 달러 단독 표기) ──
+  const [liveVerifiedSkus, setLiveVerifiedSkus] = useState<number>(0);
   useEffect(() => {
     let active = true;
     fetch("/api/luxury-state", { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => {
         if (!active || !data) return;
-        if (typeof data.fx?.usdKrw === "number") {
-          setLiveUsdKrw(data.fx.usdKrw);
+        if (data.skus && typeof data.skus === "object") {
+          setLiveVerifiedSkus(Object.keys(data.skus).length);
         }
       })
       .catch(() => {});
@@ -2416,16 +2416,6 @@ export default function StayHelperLuxuryShowcase() {
       active = false;
     };
   }, []);
-
-  const formatStayKrw = (priceStr?: string) => {
-    if (!liveUsdKrw || !priceStr) return null;
-    const m = priceStr.replace(/,/g, "").match(/(\d+(?:\.\d+)?)/);
-    if (!m) return null;
-    const usd = parseFloat(m[1]);
-    if (!Number.isFinite(usd) || usd <= 0) return null;
-    const krw = Math.round((usd * liveUsdKrw) / 1000) * 1000;
-    return `≈ ₩${krw.toLocaleString()}/박`;
-  };
 
 
   // 100% Resilient Autoplay Orchestrator on stay selection and desktop switch
@@ -2645,9 +2635,9 @@ export default function StayHelperLuxuryShowcase() {
               <button
                 type="button"
                 onClick={() => handleBookingAction(currentStay.bookingUrl)}
-                className="px-3.5 py-1.5 rounded-full bg-gradient-to-r from-[#D4AF37] via-[#F3E5AB] to-[#C5A880] text-black text-[11px] font-luxury-sans font-semibold tracking-wider shadow-lg active:scale-95"
+                className="px-3 py-1.5 rounded-full bg-gradient-to-r from-[#D4AF37] via-[#F3E5AB] to-[#C5A880] text-black text-[10px] font-luxury-sans font-semibold tracking-wide shadow-lg active:scale-95 whitespace-nowrap"
               >
-                VIP Perks ✨
+                Request a VIP stay consultation
               </button>
             </div>
           </div>
@@ -2670,12 +2660,7 @@ export default function StayHelperLuxuryShowcase() {
                 <span className="text-white font-medium">{currentStay.country}</span>
               </div>
               <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-black/60 backdrop-blur-md border border-[#D4AF37]/40 text-[#F3E5AB] text-[10px] font-mono">
-                <span>{currentStay.pricePerNight}</span>
-                {formatStayKrw(currentStay.priceAmount || currentStay.pricePerNight) && (
-                  <span className="text-white/80">
-                    ({formatStayKrw(currentStay.priceAmount || currentStay.pricePerNight)})
-                  </span>
-                )}
+                <span>Rates &amp; perks confirmed after consultation</span>
               </div>
             </div>
 
@@ -2689,23 +2674,19 @@ export default function StayHelperLuxuryShowcase() {
               "{currentStay.subtitle}"
             </p>
 
-            {/* Active Promotion Badge */}
-            {currentStay.activeDeal && (
-              <div className="pt-0.5">
-                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-gradient-to-r from-[#D4AF37]/35 via-[#F3E5AB]/25 to-[#D4AF37]/15 border border-[#D4AF37]/70 backdrop-blur-md shadow-xl">
-                  <span className="text-amber-300 animate-pulse text-xs">✨</span>
-                  <div className="text-left">
-                    <span className="text-[9px] font-mono tracking-wider uppercase font-bold text-[#F3E5AB] block">
-                      PROMOTION · {currentStay.activeDeal.tag}
-                    </span>
-                    <span className="text-[11px] font-luxury-sans text-white font-medium">
-                      {currentStay.activeDeal.desc}
-                    </span>
-                  </div>
+            {/* Consultation Inquiry Notice */}
+            <div className="pt-0.5">
+              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-black/65 border border-[#D4AF37]/60 backdrop-blur-md shadow-xl">
+                <div className="text-left">
+                  <span className="text-[9px] font-mono tracking-wider uppercase font-bold text-[#F3E5AB] block">
+                    EXTERNAL FORA TRAVEL CONSULTATION
+                  </span>
+                  <span className="text-[11px] font-luxury-sans text-white/95 font-medium">
+                    Opens an external inquiry form. Rates, room availability, and VIP perks are confirmed after consultation.
+                  </span>
                 </div>
               </div>
-
-            )}
+            </div>
 
           </div>
 
@@ -2825,13 +2806,18 @@ export default function StayHelperLuxuryShowcase() {
                 )}
               </button>
 
-              <button
-                type="button"
-                onClick={() => handleBookingAction(currentStay.bookingUrl)}
-                className="px-6 py-2 rounded-full bg-gradient-to-r from-[#D4AF37] via-[#F3E5AB] to-[#C5A880] hover:brightness-110 text-black text-xs font-luxury-sans font-semibold tracking-wider transition-all duration-300 shadow-xl shadow-black/60 flex items-center gap-1.5 active:scale-95 cursor-pointer whitespace-nowrap"
-              >
-                <span>Book with VIP Perks ✨</span>
-              </button>
+              <div className="flex flex-col items-end gap-1">
+                <button
+                  type="button"
+                  onClick={() => handleBookingAction(currentStay.bookingUrl)}
+                  className="px-5 py-2 rounded-full bg-gradient-to-r from-[#D4AF37] via-[#F3E5AB] to-[#C5A880] hover:brightness-110 text-black text-xs font-luxury-sans font-semibold tracking-wide transition-all duration-300 shadow-xl shadow-black/60 flex items-center gap-1.5 active:scale-95 cursor-pointer whitespace-nowrap"
+                >
+                  <span>Request a VIP stay consultation</span>
+                </button>
+                <span className="text-[10px] text-stone-300/90 font-luxury-sans whitespace-nowrap">
+                  Opens external Fora Travel form · Rates &amp; perks confirmed after consultation
+                </span>
+              </div>
             </div>
           </header>
 
@@ -2848,13 +2834,7 @@ export default function StayHelperLuxuryShowcase() {
                   <span className="text-white font-medium">{currentStay.country}</span>
                 </div>
                 <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-black/60 backdrop-blur-md border border-[#D4AF37]/40 text-[#F3E5AB] text-[11px] font-mono tracking-wider">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                  <span>{currentStay.pricePerNight}</span>
-                  {formatStayKrw(currentStay.priceAmount || currentStay.pricePerNight) && (
-                    <span className="text-white/80">
-                      ({formatStayKrw(currentStay.priceAmount || currentStay.pricePerNight)})
-                    </span>
-                  )}
+                  <span>Rates &amp; room availability confirmed after consultation</span>
                 </div>
               </div>
 
@@ -2870,22 +2850,19 @@ export default function StayHelperLuxuryShowcase() {
                 "{currentStay.subtitle}"
               </p>
 
-              {/* Active Promotion Badge */}
-              {currentStay.activeDeal && (
-                <div className="pt-2">
-                  <div className="inline-flex items-center gap-2.5 px-3.5 py-2 rounded-xl bg-gradient-to-r from-[#D4AF37]/25 via-[#F3E5AB]/20 to-[#D4AF37]/10 border border-[#D4AF37]/60 backdrop-blur-md shadow-lg shadow-black/40">
-                    <span className="text-amber-300 animate-pulse text-sm">✨</span>
-                    <div className="text-left">
-                      <span className="text-[10px] font-mono tracking-wider uppercase font-bold text-[#F3E5AB] block">
-                        ACTIVE PROMOTION · {currentStay.activeDeal.tag}
-                      </span>
-                      <span className="text-sm font-luxury-sans text-white/95 font-medium">
-                        {currentStay.activeDeal.desc}
-                      </span>
-                    </div>
+              {/* VIP Consultation Inquiry Notice */}
+              <div className="pt-2">
+                <div className="inline-flex items-center gap-2.5 px-3.5 py-2 rounded-xl bg-black/60 border border-[#D4AF37]/60 backdrop-blur-md shadow-lg shadow-black/40">
+                  <div className="text-left">
+                    <span className="text-[10px] font-mono tracking-wider uppercase font-bold text-[#F3E5AB] block">
+                      VIP STAY CONSULTATION · EXTERNAL FORA TRAVEL FORM
+                    </span>
+                    <span className="text-sm font-luxury-sans text-white/95 font-medium">
+                      Request a consultation to confirm current rates, room availability, and eligible VIP amenities for {currentStay.name}.
+                    </span>
                   </div>
                 </div>
-              )}
+              </div>
             </div>
 
             {/* Right Video Card (Desktop Native) */}
@@ -2953,8 +2930,8 @@ export default function StayHelperLuxuryShowcase() {
                     onClick={() => handleBookingAction(currentStay.bookingUrl)}
                     className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center cursor-pointer z-10"
                   >
-                    <div className="px-6 py-2.5 rounded-full bg-gradient-to-r from-[#D4AF37] via-[#F3E5AB] to-[#C5A880] text-black text-xs font-luxury-sans font-bold flex items-center gap-2 shadow-2xl">
-                      <span>Book with VIP Perks ✨</span>
+                    <div className="px-5 py-2.5 rounded-full bg-gradient-to-r from-[#D4AF37] via-[#F3E5AB] to-[#C5A880] text-black text-xs font-luxury-sans font-bold flex items-center gap-2 shadow-2xl">
+                      <span>Request a VIP stay consultation</span>
                     </div>
                   </div>
                 </div>
@@ -2964,7 +2941,7 @@ export default function StayHelperLuxuryShowcase() {
 
           {/* Desktop Timeline Dock */}
           <div className="relative z-30 w-full px-8 xl:px-12 pb-7 flex flex-row items-center justify-between gap-4 pointer-events-auto shrink-0">
-            <div className="bg-black/60 backdrop-blur-2xl border border-white/20 rounded-xl px-4 py-2 shadow-2xl flex items-center gap-3 w-full max-w-[calc(100%-250px)] xl:max-w-[calc(100%-270px)] min-w-0">
+            <div className="bg-black/60 backdrop-blur-2xl border border-white/20 rounded-xl px-4 py-2 shadow-2xl flex items-center gap-3 flex-1 min-w-0">
               <button
                 type="button"
                 onMouseEnter={() => {
@@ -3023,14 +3000,17 @@ export default function StayHelperLuxuryShowcase() {
               </button>
             </div>
 
-            <div className="shrink-0 flex items-center gap-2">
+            <div className="shrink-0 flex flex-col items-end gap-1">
               <button
                 type="button"
                 onClick={() => handleBookingAction(currentStay.name)}
-                className="px-5 py-2.5 rounded-xl border border-[#D4AF37]/50 hover:border-[#D4AF37] bg-gradient-to-r from-[#D4AF37] via-[#F3E5AB] to-[#C5A880] text-black font-luxury-sans text-xs font-bold tracking-wider transition-all duration-300 shadow-lg hover:shadow-[#D4AF37]/20 flex items-center gap-2 active:scale-95 cursor-pointer shrink-0"
+                className="px-5 py-2.5 rounded-xl border border-[#D4AF37]/50 hover:border-[#D4AF37] bg-gradient-to-r from-[#D4AF37] via-[#F3E5AB] to-[#C5A880] text-black font-luxury-sans text-xs font-bold tracking-wide transition-all duration-300 shadow-lg hover:shadow-[#D4AF37]/20 flex items-center gap-2 active:scale-95 cursor-pointer shrink-0 whitespace-nowrap"
               >
-                <span>RESERVE WITH VIP PERKS ✨</span>
+                <span>Request a VIP stay consultation</span>
               </button>
+              <span className="text-[10px] text-stone-300/90 font-luxury-sans whitespace-nowrap">
+                External Fora Travel form · Rates, rooms &amp; perks confirmed after consultation
+              </span>
             </div>
           </div>
         </div>
@@ -3050,7 +3030,7 @@ export default function StayHelperLuxuryShowcase() {
         subtitle={
           authMode === "signin"
             ? "Enter your registered email to resume your complimentary VIP sanctuary dossier access."
-            : "Unlock direct verified partner booking links, live room rates, and cinematic master reels."
+            : "Save your sanctuary shortlist and request VIP stay consultations via Fora Travel."
         }
         onSuccess={(userData) => {
           const newMember = {

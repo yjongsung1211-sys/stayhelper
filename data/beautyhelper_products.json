@@ -85,10 +85,12 @@
     "links": [
       {
         "retailer": "Amazon US",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://www.amazon.com/s?k=hera+black+cushion+21N1",
-        "visible": true
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://www.amazon.com/dp/B0CVN6KW5G",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "[Hera] Black Cushion 15g+15g(Refill) #21N1 Vanilla"
       },
       {
         "retailer": "Olive Young Global",
@@ -747,10 +749,12 @@
     "links": [
       {
         "retailer": "Amazon US",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://www.amazon.com/s?k=romand+glasting+melting+balm+mauve+whip",
-        "visible": true
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://www.amazon.com/dp/B0BP1DHB43",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "rom&nd Glasting Melting Balm #07 Mauve Whip (0.12oz)"
       },
       {
         "retailer": "Olive Young Global",
@@ -861,10 +865,12 @@
     "links": [
       {
         "retailer": "Amazon US",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://www.amazon.com/s?k=3ce+overtake+eye+palette",
-        "visible": true
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://www.amazon.com/dp/B078C7QSRY",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "3CE Multi Eye Color Palette #OVERTAKE"
       },
       {
         "retailer": "Olive Young Global",
@@ -931,10 +937,12 @@
     "links": [
       {
         "retailer": "Amazon US",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://www.amazon.com/s?k=amuse+jel+fit+tint+seoul+girl",
-        "visible": true
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://www.amazon.com/dp/B0BTDLK2VG",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "Amuse SEOUL Jel-Fit Tint #06 Seoul Girl"
       },
       {
         "retailer": "Olive Young Global",
@@ -1167,6 +1175,15 @@
     "whyItFits": "Celebrity makeup artist formula delivering sheer luminous Seoul glow for fair warm skin.",
     "links": [
       {
+        "retailer": "Jung Saem Mool US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://jungsaemmool.us/products/essential-skin-nuder-cushion-global?variant=67746734964803",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "JUNG SAEM MOOL Essential Skin Nuder Cushion (Global) — 17N Fair Light (0.49 fl oz)"
+      },
+      {
         "retailer": "Amazon US",
         "kind": "search",
         "status": "verified_search",
@@ -1273,10 +1290,12 @@
     "links": [
       {
         "retailer": "Amazon US",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://www.amazon.com/s?k=etude+fixing+tint+dusty+beige",
-        "visible": true
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://www.amazon.com/dp/B0CNCRPRN4",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "ETUDE Fixing Tint #08 Dusty Beige (4g)"
       },
       {
         "retailer": "Olive Young Global",
@@ -1343,10 +1362,12 @@
     "links": [
       {
         "retailer": "Amazon US",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://www.amazon.com/s?k=romand+better+than+cheek+blueberry+chip",
-        "visible": true
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://www.amazon.com/dp/B0BGKRYVDF",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "rom&nd Better Than Cheek C02 Blueberry Chip"
       },
       {
         "retailer": "Olive Young Global",
@@ -1378,10 +1399,12 @@
     "links": [
       {
         "retailer": "Amazon US",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://www.amazon.com/s?k=romand+better+than+cheek+vine+nude",
-        "visible": true
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://www.amazon.com/dp/B0BGKRL2GL",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "rom&nd Better Than Cheek N02 Vine Nude (4g)"
       },
       {
         "retailer": "Olive Young Global",
