@@ -4,8 +4,8 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { ArrowUpRight, RefreshCw, ShieldCheck, X } from 'lucide-react';
 import {
   boutiqueLabel,
-  formatKrw,
   formatMoney,
+  isFresh,
   stockBadge,
   swatchHex,
   type BadgeTone,
@@ -127,7 +127,6 @@ function StockChip({ tone, label }: { tone: BadgeTone; label: string }) {
 }
 
 function OfferRow({ offer, best }: { offer: BoutiqueOffer; best: boolean }) {
-  const krw = formatKrw(offer.priceKrw);
   const state =
     offer.status === 'IN_STOCK' ? 'In stock' : offer.status === 'LOW_STOCK' ? 'Low stock' : offer.status === 'SOLD_OUT' ? 'Sold out' : 'Unverified';
   return (
@@ -151,9 +150,6 @@ function OfferRow({ offer, best }: { offer: BoutiqueOffer; best: boolean }) {
         <div className={`text-[12.5px] font-semibold tabular-nums ${offer.buyable ? 'text-[#0F172A]' : 'text-slate-400 line-through'}`}>
           {formatMoney(offer.priceFinal)}
         </div>
-        {krw && offer.priceFinal?.currency !== 'KRW' && (
-          <div className="text-[10.5px] tabular-nums text-slate-500">≈ {krw}</div>
-        )}
       </div>
     </li>
   );
@@ -176,27 +172,49 @@ export interface LuxurySpecCardProps {
  */
 export function LuxurySpecCard({ pin, sku, loading = false, onClose, className = '', style }: LuxurySpecCardProps) {
   const badge = stockBadge(sku);
-  const best = sku?.bestOffer ?? null;
-  const swap = sku?.stockStatus === 'SOLD_OUT' ? sku.activeSwap : null;
+  const fresh = Boolean(sku && isFresh(sku.verifiedAt));
+  const hasVerifiedBest = Boolean(
+    fresh &&
+      sku &&
+      (sku.stockStatus === 'IN_STOCK' || sku.stockStatus === 'LOW_STOCK') &&
+      sku.bestOffer?.buyable &&
+      sku.bestOffer.brandMatch === true &&
+      sku.bestOffer.colorMatch === true,
+  );
+  const best = hasVerifiedBest ? sku!.bestOffer : null;
+  const swap = fresh && sku?.stockStatus === 'SOLD_OUT' ? sku.activeSwap : null;
   const colorLabel = sku?.colorwayLabel ?? best?.colorwayLabel ?? pin.colorway ?? null;
   const hex = swatchHex(colorLabel);
   const offers = useMemo(() => {
     const list = [...(sku?.offers ?? [])];
-    return list.sort((a, b) => Number(b.buyable) - Number(a.buyable) || (a.priceKrw ?? Infinity) - (b.priceKrw ?? Infinity));
+    return list.sort(
+      (a, b) =>
+        Number(b.buyable) - Number(a.buyable) ||
+        (a.priceFinal?.amount ?? Infinity) - (b.priceFinal?.amount ?? Infinity),
+    );
   }, [sku]);
 
-  const headlinePrice = best?.priceFinal ? formatMoney(best.priceFinal) : formatMoney({ amount: pin.price, currency: 'USD' });
-  const headlineKrw = best && best.priceFinal?.currency !== 'KRW' ? formatKrw(best.priceKrw) : null;
+  const trimmedPinUrl = (pin.buyUrl || '').trim();
+  const hasPinUrl = trimmedPinUrl.length > 0 && trimmedPinUrl !== '#' && /^https?:\/\//i.test(trimmedPinUrl);
+  const isSearchUrl =
+    hasPinUrl &&
+    (/\/s\//i.test(trimmedPinUrl) ||
+      /\/s\?/i.test(trimmedPinUrl) ||
+      /\/sr(?:\?|\/|$)/i.test(trimmedPinUrl) ||
+      /\/search\b/i.test(trimmedPinUrl) ||
+      /[?&](query|q|keyword)=/i.test(trimmedPinUrl));
 
-  let cta: { href: string; label: string; primary: boolean };
+  let cta: { href: string; label: string; primary: boolean } | null = null;
   if (swap) {
     cta = { href: swap.to.url, label: `Shop verified alternative · ${swap.to.brand}`, primary: true };
   } else if (best) {
     cta = { href: best.url, label: `Shop at ${boutiqueLabel(best.boutique, best.url)}`, primary: true };
-  } else if (sku?.stockStatus === 'SOLD_OUT') {
-    cta = { href: pin.buyUrl, label: 'View product page', primary: false };
-  } else {
-    cta = { href: pin.buyUrl, label: `View at ${pin.retailer}`, primary: false };
+  } else if (hasPinUrl) {
+    cta = {
+      href: trimmedPinUrl,
+      label: isSearchUrl ? `Search on ${pin.retailer}` : `View on ${pin.retailer}`,
+      primary: false,
+    };
   }
 
   return (
@@ -241,7 +259,7 @@ export function LuxurySpecCard({ pin, sku, loading = false, onClose, className =
             style={hex ? { backgroundColor: hex } : { backgroundImage: 'repeating-linear-gradient(45deg,#cbd5e1 0 3px,#f8fafc 3px 6px)' }}
           />
           <span className="capitalize">{colorLabel}</span>
-          {best?.colorMatch === true && (
+          {hasVerifiedBest && best?.colorMatch === true && (
             <span className="inline-flex items-center gap-1 text-[10px] font-medium text-emerald-700">
               <ShieldCheck className="h-3 w-3" /> colour matched
             </span>
@@ -250,14 +268,21 @@ export function LuxurySpecCard({ pin, sku, loading = false, onClose, className =
       )}
 
       <div className="mt-3 flex items-baseline justify-between border-t border-slate-200 pt-3">
-        <span className="text-[10px] uppercase tracking-[0.16em] text-slate-500">{best ? 'Lowest verified' : 'Listed price'}</span>
+        <span className="text-[10px] uppercase tracking-[0.16em] text-slate-500">
+          {best?.priceFinal ? 'Lowest verified' : 'Pricing'}
+        </span>
         <span className="text-right">
-          <span className="text-[18px] font-bold tabular-nums text-[#0F172A]">{headlinePrice}</span>
-          {headlineKrw && <span className="block text-[10.5px] tabular-nums text-slate-500">≈ {headlineKrw}</span>}
+          {best?.priceFinal ? (
+            <span className="text-[18px] font-bold tabular-nums text-[#0F172A]">
+              {formatMoney(best.priceFinal)}
+            </span>
+          ) : (
+            <span className="text-[12px] font-medium text-slate-500">Check retailer page</span>
+          )}
         </span>
       </div>
 
-      {offers.length > 1 && (
+      {hasVerifiedBest && offers.length > 1 && (
         <ul className="mt-2 divide-y divide-slate-100 border-t border-slate-200">
           {offers.map((o) => (
             <OfferRow key={o.url} offer={o} best={best?.url === o.url} />
@@ -273,29 +298,38 @@ export function LuxurySpecCard({ pin, sku, loading = false, onClose, className =
           </div>
           <div className="mt-0.5 text-[11px] tabular-nums text-slate-500">
             {formatMoney(swap.offer.priceFinal)}
-            {formatKrw(swap.offer.priceKrw) && swap.offer.priceFinal?.currency !== 'KRW' ? ` · ≈ ${formatKrw(swap.offer.priceKrw)}` : ''}
           </div>
         </div>
       )}
 
-      <a
-        href={cta.href}
-        target="_blank"
-        rel="noopener noreferrer sponsored"
-        className={`mt-4 flex items-center justify-center gap-1.5 rounded-xl px-4 py-2.5 text-[12.5px] font-semibold transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0F172A] focus-visible:ring-offset-2 ${
-          cta.primary
-            ? 'bg-[#0F172A] text-white hover:bg-[#1E293B] active:scale-[0.98]'
-            : 'border border-slate-300 bg-white text-[#0F172A] hover:border-[#0F172A] hover:bg-slate-50'
-        }`}
-      >
-        <span className="truncate">{cta.label}</span>
-        <ArrowUpRight className="h-3.5 w-3.5 shrink-0" />
-      </a>
+      {cta ? (
+        <a
+          href={cta.href}
+          target="_blank"
+          rel="noopener noreferrer sponsored"
+          className={`mt-4 flex items-center justify-center gap-1.5 rounded-xl px-4 py-2.5 text-[12.5px] font-semibold transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0F172A] focus-visible:ring-offset-2 ${
+            cta.primary
+              ? 'bg-[#0F172A] text-white hover:bg-[#1E293B] active:scale-[0.98]'
+              : 'border border-slate-300 bg-white text-[#0F172A] hover:border-[#0F172A] hover:bg-slate-50'
+          }`}
+        >
+          <span className="truncate">{cta.label}</span>
+          <ArrowUpRight className="h-3.5 w-3.5 shrink-0" />
+        </a>
+      ) : (
+        <div className="mt-4 rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-center text-[11.5px] font-medium text-slate-500">
+          Direct retailer link unavailable for this piece.
+        </div>
+      )}
 
       <p className="mt-2.5 text-[10px] leading-relaxed text-slate-500">
-        {sku
+        {best && sku
           ? `Stock checked ${new Date(sku.verifiedAt).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })} across ${sku.offers.length} boutique${sku.offers.length === 1 ? '' : 's'}.`
-          : 'Live stock for this piece has not been verified yet. Availability is confirmed on the boutique page.'}
+          : cta
+          ? isSearchUrl
+            ? 'Opens retailer search results. Check current price, stock, and sizing directly on the retailer site.'
+            : 'Live stock is unverified. Check current stock, color, and price directly on the retailer page.'
+          : 'This lookbook piece is shown for styling reference only.'}
       </p>
     </div>
   );

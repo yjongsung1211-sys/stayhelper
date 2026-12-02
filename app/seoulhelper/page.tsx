@@ -812,7 +812,7 @@ export default function SeoulHelperPage() {
           </h2>
           <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              { name: 'BeautyHelper', desc: '50 K-Beauty Shades & Lowest US Prices', href: '/beautyhelper', dot: 'bg-[#B83B2A]' },
+              { name: 'BeautyHelper', desc: '12-Season K-Beauty Shade Finder', href: '/beautyhelper', dot: 'bg-[#B83B2A]' },
               { name: 'LoopShadow', desc: '30 Free Seoul Korean Shadowing Phrases', href: '/loopshadow', dot: 'bg-[#1F5C4E]' },
               { name: 'ColorHelper', desc: 'Free 12-Season Virtual Color Draping', href: '/', dot: 'bg-[#C6923A]' },
               { name: 'StayHelper', desc: '5-Star Luxury Hotels & VIP Credits', href: 'https://thestayhelper.com', dot: 'bg-[#36557A]' },

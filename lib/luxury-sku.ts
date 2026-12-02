@@ -152,13 +152,16 @@ export function isFresh(verifiedAt: string | null | undefined, now: number = Dat
 }
 
 /**
- * 배지 규칙: 엔진이 확정했고 검증이 신선할 때만 LIVE 를 붙인다.
- * 데이터 없음·UNKNOWN·오래된 검증은 전부 "확인 중" 이다.
+ * 배지 규칙: 엔진이 브랜드·컬러까지 일치 확정했고 검증이 신선할 때만 LIVE 를 붙인다.
+ * 데이터 없음·UNKNOWN·오래된 검증·모델/컬러 불일치는 전부 "STOCK UNVERIFIED" 이다.
  */
 export function stockBadge(sku: NormalizedLuxurySKU | null | undefined, now: number = Date.now()): StockBadge {
   if (!sku) return { tone: 'pending', label: 'STOCK UNVERIFIED' };
+  if (!isFresh(sku.verifiedAt, now)) return { tone: 'pending', label: 'STOCK UNVERIFIED' };
   if (sku.stockStatus === 'SOLD_OUT') return { tone: 'sold', label: 'SOLD OUT' };
-  if (!isFresh(sku.verifiedAt, now)) return { tone: 'pending', label: 'RE-VERIFYING' };
+  if (!sku.bestOffer || sku.bestOffer.brandMatch !== true || sku.bestOffer.colorMatch !== true) {
+    return { tone: 'pending', label: 'STOCK UNVERIFIED' };
+  }
   if (sku.stockStatus === 'IN_STOCK') return { tone: 'live', label: 'LIVE IN STOCK' };
   if (sku.stockStatus === 'LOW_STOCK') return { tone: 'low', label: 'LOW STOCK' };
   return { tone: 'pending', label: 'STOCK UNVERIFIED' };

@@ -535,9 +535,9 @@ export default function LoopShadowGlobalPage() {
           <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
             {[
               { name: 'SeoulHelper', desc: 'Free Seoul Trip Planner, VAT Tax-Free Calculator & 5-Star VIP Perks', href: '/seoulhelper' },
-              { name: 'BeautyHelper', desc: 'K-Beauty 12-season shade & US lowest price tracker', href: '/beautyhelper' },
+              { name: 'BeautyHelper', desc: 'Free 12-season K-Beauty shade finder', href: '/beautyhelper' },
               { name: 'PersonalColorHelper', desc: 'Free 12-season Warm vs Cool virtual draping', href: 'https://personalcolorhelper.com' },
-              { name: 'StylingHelper', desc: 'Authorized US designer bag stock & markdowns', href: 'https://stylinghelper.com' },
+              { name: 'StylingHelper', desc: '89 curated Seoul & quiet luxury outfit lookbooks', href: 'https://stylinghelper.com' },
               { name: 'StayHelper', desc: '4K luxury hotel VIP perks & room upgrades', href: 'https://www.thestayhelper.com' },
             ].map((s) => (
               <a

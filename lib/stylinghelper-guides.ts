@@ -51,7 +51,7 @@ export const STYLINGHELPER_GUIDES: StylingGuide[] = [
       {
         title: 'Verify Real Stock Before Falling in Love',
         detail:
-          'Avoid dead Pinterest pins and lookalike swaps. Preview full looks paired 1:1 with verified in-stock retail pieces before adding anything to cart.',
+          'Avoid dead Pinterest pins and lookalike swaps. Preview full looks paired with curated US retailer links and check current stock before adding anything to cart.',
       },
     ],
     faq: [
@@ -65,12 +65,12 @@ export const STYLINGHELPER_GUIDES: StylingGuide[] = [
       },
       {
         q: 'Can I browse StylingHelper lookbooks for free?',
-        a: 'Yes. Browsing all curated full-outfit lookbooks and clicking verified in-stock boutique links is 100% free. Optional Pro ($19 every 30 days, cancel anytime) unlocks personal photo try-on.',
+        a: 'Yes. Browsing all curated full-outfit lookbooks and opening curated retailer links is 100% free. Optional Pro ($19 every 30 days, cancel anytime) unlocks personal photo try-on.',
       },
     ],
-    ctaHeadline: 'Browse Complete In-Stock Lookbooks Free',
+    ctaHeadline: 'Browse Complete Curated Lookbooks Free',
     ctaCopy:
-      'See how tailored outerwear, structured bags, and footwear work together head-to-toe before you buy—with direct verified retail links.',
+      'See how tailored outerwear, structured bags, and footwear work together head-to-toe before you buy—with curated retail links.',
   },
   {
     slug: 'three-anchor-pieces-outfit-formula',
@@ -114,12 +114,12 @@ export const STYLINGHELPER_GUIDES: StylingGuide[] = [
       },
       {
         q: 'How does StylingHelper use the 3-anchor approach?',
-        a: 'Every StylingHelper lookbook matches the exact visible anchor items 1:1 to live in-stock retail pages so you never hunt through dead links.',
+        a: 'Every StylingHelper lookbook pairs visible anchor items with curated retailer links so you can inspect pricing and sizing directly on retailer sites.',
       },
     ],
     ctaHeadline: 'See the 3-Anchor Formula in Action',
     ctaCopy:
-      'Explore curated head-to-toe lookbooks on StylingHelper for free and click any anchor piece to inspect live retail availability.',
+      'Explore curated head-to-toe lookbooks on StylingHelper for free and click any anchor piece to check retail availability.',
   },
   {
     slug: 'work-to-dinner-minimalist-outfits',
@@ -168,7 +168,7 @@ export const STYLINGHELPER_GUIDES: StylingGuide[] = [
     ],
     ctaHeadline: 'Explore Desk-to-Dinner Lookbooks Free',
     ctaCopy:
-      'Browse verified minimalist outfits and shop exact in-stock anchor pieces directly on StylingHelper.',
+      'Browse curated minimalist outfits and inspect matching anchor pieces with Shopbop & Nordstrom links on StylingHelper.',
   },
   {
     slug: 'stop-impulse-fashion-buys-guide',
@@ -215,9 +215,9 @@ export const STYLINGHELPER_GUIDES: StylingGuide[] = [
         a: 'Yes—use our sister tool PersonalColorHelper for free virtual draping previews, then browse matching curated outfits on StylingHelper.',
       },
     ],
-    ctaHeadline: 'Shop Smarter With Complete Verified Lookbooks',
+    ctaHeadline: 'Shop Smarter With Complete Curated Lookbooks',
     ctaCopy:
-      'Browse head-to-toe curated outfits with verified in-stock retail links free on StylingHelper—and preview outfits on your photo with optional Pro ($19/30 days).',
+      'Browse head-to-toe curated outfits with Shopbop & Nordstrom links free on StylingHelper—and preview outfits on your photo with optional Pro ($19/30 days).',
   },
 ];
 

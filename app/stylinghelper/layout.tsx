@@ -4,17 +4,15 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://stylinghelper.com'),
   title: 'StylingHelper US — Click Any Look, Shop the Outfit | Curated Seoul K-Styling',
   description:
-    'Discover curated Seoul street aesthetics & Korean styling formulas. Shop 3,521+ verified 100% in-stock US retail garments from Zara US, Nordstrom, COS, Mango, and SSENSE.',
+    'Explore curated Seoul street aesthetics & Korean styling formulas across 89 full-outfit lookbooks. Check current stock, pricing, and sizing directly on retailer sites.',
   keywords: [
     'Korean Fashion',
     'K-Style',
     'Seoul Streetwear',
     'Seongsu Core',
     'Quiet Luxury',
-    'Zara US',
+    'Shopbop',
     'Nordstrom',
-    'SSENSE',
-    'COS',
     'Fashion Lookbook',
     'AI Stylist',
   ],
@@ -24,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'StylingHelper US — Click Any Look, Shop the Outfit',
     description:
-      'Curated Seoul K-Fashion aesthetics with 1:1 real US retail items. Tap any garment pin to shop directly on Zara US, Nordstrom & SSENSE.',
+      'Curated Seoul K-Fashion aesthetics across 89 full-outfit lookbooks. Inspect garment pins and open curated Shopbop & Nordstrom links.',
     url: 'https://stylinghelper.com',
     siteName: 'StylingHelper US',
     images: [
@@ -42,7 +40,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'StylingHelper US — Click Any Look, Shop the Outfit',
     description:
-      'Curated Seoul K-Fashion aesthetics with 1:1 real US retail items. Tap any garment pin to shop directly on Zara US, Nordstrom & SSENSE.',
+      'Curated Seoul K-Fashion aesthetics across 89 full-outfit lookbooks. Inspect garment pins and open curated Shopbop & Nordstrom links.',
     images: ['/images/looks/look_seongsu_leather_01.jpg'],
   },
 };
@@ -54,7 +52,7 @@ const stylingJsonLd = {
   url: 'https://stylinghelper.com',
   applicationCategory: 'ShoppingApplication',
   operatingSystem: 'Web',
-  description: 'Curated Seoul K-Fashion lookbook with 1:1 in-stock US retail items.',
+  description: 'Curated Seoul K-Fashion lookbook with linked US retail pieces.',
 };
 
 export default function StylingHelperLayout({

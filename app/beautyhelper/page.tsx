@@ -3,25 +3,11 @@
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import productsData from '@/data/beautyhelper_products.json';
-
-interface PriceEntry {
-  retailer: string;
-  usd: number;
-  url: string;
-}
-
-interface BeautyProduct {
-  id: string;
-  brand: string;
-  name: string;
-  shade: string;
-  category: string;
-  season: string;
-  subtone: string;
-  swatchHex: string;
-  whyItFits: string;
-  prices: PriceEntry[];
-}
+import {
+  BeautyProduct,
+  getRetailerButtonLabel,
+  getVisibleRetailerLinks,
+} from '@/lib/beautyhelper';
 
 const PRODUCTS: BeautyProduct[] = productsData as BeautyProduct[];
 const SEASONS = ['All', 'Spring Warm', 'Summer Cool', 'Autumn Warm', 'Winter Cool'] as const;
@@ -70,7 +56,7 @@ export default function BeautyHelperPage() {
               BEAUTYHELPER
             </span>
             <span className="rounded-full border border-neutral-200 bg-neutral-50 px-2.5 py-0.5 text-[11px] font-medium text-neutral-600">
-              100% Free Forever &middot; K-Beauty Shade &amp; Price Tracker
+              100% Free Forever &middot; K-Beauty Shade Finder
             </span>
           </div>
           <div className="flex items-center gap-2">
@@ -88,15 +74,15 @@ export default function BeautyHelperPage() {
       <section className="border-b border-neutral-100 bg-neutral-50/60">
         <div className="mx-auto max-w-6xl px-5 py-12 md:py-16">
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-neutral-500">
-            SEOUL PERSONAL COLOR &times; GLOBAL LOWEST PRICE
+            SEOUL 12-SEASON PERSONAL COLOR &times; K-BEAUTY SHADE FINDER
           </p>
           <h1 className="mt-3 max-w-3xl text-3xl font-bold tracking-tight text-neutral-950 md:text-5xl md:leading-[1.12]">
-            Match your exact K-Beauty shade and buy at the lowest US price.
+            Match your exact K-Beauty shade to your 12-season personal color.
           </h1>
           <p className="mt-4 max-w-2xl text-sm leading-relaxed text-neutral-600 md:text-base">
-            Stop guessing Korean lip tint and cushion shades online. Filter{' '}
-            <strong className="font-semibold text-neutral-900">{PRODUCTS.length} verified Seoul bestsellers</strong>{' '}
-            by your 12-season undertone and compare live prices across Olive Young Global, YesStyle, and Amazon US side by side.
+            Stop guessing Korean lip tint, blush, eye palette, and cushion shades online. Filter{' '}
+            <strong className="font-semibold text-neutral-900">{PRODUCTS.length} curated K-Beauty shades</strong>{' '}
+            by your 12-season undertone and jump to verified product pages or retailer search.
           </p>
 
           {/* Season Filter Bar */}
@@ -157,17 +143,13 @@ export default function BeautyHelperPage() {
             Showing <strong className="text-neutral-950">{filtered.length}</strong> of {PRODUCTS.length} curated items
           </p>
           <span className="text-[11px] text-neutral-400">
-            Prices shown in USD &middot; Lowest retailer highlighted automatically
+            Verified product links &amp; retailer search &middot; Live pricing paused
           </span>
         </div>
 
         <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
           {filtered.map((item) => {
-            const sortedPrices = [...item.prices].sort((a, b) => a.usd - b.usd);
-            const lowest = sortedPrices[0];
-            const highest = sortedPrices[sortedPrices.length - 1];
-            const savingsPct =
-              highest.usd > 0 ? Math.round(((highest.usd - lowest.usd) / highest.usd) * 100) : 0;
+            const visibleLinks = getVisibleRetailerLinks(item);
 
             return (
               <article
@@ -196,40 +178,57 @@ export default function BeautyHelperPage() {
                     <span className="rounded-md bg-neutral-100 px-2 py-0.5 text-[11px] font-semibold text-neutral-800">
                       {item.subtone}
                     </span>
-                    {savingsPct > 0 && (
-                      <span className="rounded-md bg-neutral-950 px-2 py-0.5 text-[11px] font-semibold text-white">
-                        Save {savingsPct}%
-                      </span>
-                    )}
                   </div>
 
                   <p className="mt-3 text-xs leading-relaxed text-neutral-600">{item.whyItFits}</p>
                 </div>
 
-                {/* Live Price Comparison Table */}
+                {/* Verified Retailer Links */}
                 <div className="mt-5 space-y-2 border-t border-neutral-100 pt-4">
-                  {sortedPrices.map((pr, idx) => {
-                    const isBest = idx === 0;
-                    return (
-                      <a
-                        key={pr.retailer}
-                        href={pr.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className={`flex items-center justify-between rounded-xl px-3 py-2 text-xs transition ${
-                          isBest
-                            ? 'border border-neutral-900 bg-neutral-950 text-white hover:bg-neutral-800'
-                            : 'border border-neutral-200 bg-neutral-50 text-neutral-700 hover:border-neutral-400 hover:bg-white'
-                        }`}
-                      >
-                        <span className="font-medium">
-                          {isBest && <span className="mr-1.5 text-[10px] uppercase opacity-80">BEST</span>}
-                          {pr.retailer}
-                        </span>
-                        <span className="font-bold">${pr.usd.toFixed(2)} &rarr;</span>
-                      </a>
-                    );
-                  })}
+                  {visibleLinks.length > 0 ? (
+                    visibleLinks.map((link) => {
+                      const isDirectProduct = link.kind === 'product';
+                      const label = getRetailerButtonLabel(link);
+
+                      if (isDirectProduct) {
+                        return (
+                          <a
+                            key={`${link.retailer}-${link.kind}`}
+                            href={link.url as string}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className={`flex items-center justify-between rounded-xl px-3 py-2 text-xs transition ${
+                              link.availabilityNote
+                                ? 'border border-neutral-300 bg-neutral-100 text-neutral-800 hover:border-neutral-500'
+                                : 'border border-neutral-900 bg-neutral-950 text-white hover:bg-neutral-800'
+                            }`}
+                          >
+                            <span className="font-medium">{label}</span>
+                            <span className="font-semibold">
+                              {link.availabilityNote ? 'Official Page (Sold Out) \u2192' : 'Product Page \u2192'}
+                            </span>
+                          </a>
+                        );
+                      }
+
+                      return (
+                        <a
+                          key={`${link.retailer}-${link.kind}`}
+                          href={link.url as string}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="flex items-center justify-between rounded-xl border border-neutral-200 bg-neutral-50 px-3 py-2 text-xs text-neutral-700 transition hover:border-neutral-400 hover:bg-white"
+                        >
+                          <span className="font-medium">{label}</span>
+                          <span className="font-bold">&rarr;</span>
+                        </a>
+                      );
+                    })
+                  ) : (
+                    <p className="rounded-xl border border-neutral-200 bg-neutral-50 px-3 py-2 text-xs text-neutral-500">
+                      Retailer links pending verification
+                    </p>
+                  )}
                 </div>
               </article>
             );
@@ -248,7 +247,7 @@ export default function BeautyHelperPage() {
               </h3>
             </div>
             <p className="text-xs text-neutral-500">
-              BeautyHelper is 100% free for visitors, supported by retail partner commissions.
+              BeautyHelper is 100% free for visitors with no paywalls.
             </p>
           </div>
 
@@ -283,7 +282,7 @@ export default function BeautyHelperPage() {
                 StylingHelper &rarr;
               </h4>
               <p className="mt-1.5 text-xs leading-relaxed text-neutral-600">
-                Track live stock and markdowns on classic designer pieces at Nordstrom &amp; Shopbop.
+                Browse 89 curated Seoul &amp; quiet luxury lookbooks with Shopbop &amp; Nordstrom links.
               </p>
             </a>
 
@@ -323,7 +322,7 @@ export default function BeautyHelperPage() {
           </div>
 
           <p className="mt-6 text-center text-[11px] text-neutral-400">
-            Disclosure: BeautyHelper is completely free to use with no paywalls. Some retailer links are partner/affiliate links that may earn a small commission at no extra cost to you.
+            Disclosure: BeautyHelper is completely free to use with no paywalls. Links open verified product pages or retailer search results directly; check each retailer page for current pricing and availability.
           </p>
         </section>
       </main>

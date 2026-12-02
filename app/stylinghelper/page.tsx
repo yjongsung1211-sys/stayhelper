@@ -120,7 +120,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Enza Costa",
         "price": 110,
         "retailer": "Shopbop",
-        "buyUrl": "https://www.shopbop.com/new-classic-rib-sleeveless-crew/vp/v=1/1512740933.htm",
+        "buyUrl": "",
         "kStyleTip": "Ultra-soft pima cotton base layer creates seamless negative space beneath suiting."
       },
       {
@@ -144,7 +144,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Sam Edelman",
         "price": 175,
         "retailer": "Shopbop",
-        "buyUrl": "https://www.shopbop.com/lana-loafer-sam-edelman/vp/v=1/1528564778.htm",
+        "buyUrl": "",
         "kStyleTip": "Sharp pointed toe subtly emerges beneath wide-leg hemline."
       },
       {
@@ -285,7 +285,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Cheongdam Atelier",
         "price": 0,
         "retailer": "Atelier",
-        "buyUrl": "#",
+        "buyUrl": "",
         "kStyleTip": "Clean single-breasted architectural drape creates an elongated, statuesque vertical frame."
       },
       {
@@ -297,7 +297,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Cheongdam Atelier",
         "price": 0,
         "retailer": "Atelier",
-        "buyUrl": "#",
+        "buyUrl": "",
         "kStyleTip": "Form-fitting ribbed texture adds warmth and rich chromatic depth beneath the navy frame."
       },
       {
@@ -309,7 +309,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Cheongdam Atelier",
         "price": 0,
         "retailer": "Atelier",
-        "buyUrl": "#",
+        "buyUrl": "",
         "kStyleTip": "Deep double waist pleats release into an effortless drape that breaks cleanly over heels."
       },
       {
@@ -321,7 +321,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Cheongdam Atelier",
         "price": 0,
         "retailer": "Atelier",
-        "buyUrl": "#",
+        "buyUrl": "",
         "kStyleTip": "Polished metallic toe accent adds a sharp, jewelry-like gleam beneath wide trousers."
       },
       {
@@ -333,7 +333,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Cheongdam Atelier",
         "price": 0,
         "retailer": "Atelier",
-        "buyUrl": "#",
+        "buyUrl": "",
         "kStyleTip": "Clean geometric lines provide executive presence while anchoring the camel trousers."
       }
     ]
@@ -373,7 +373,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Polo Ralph Lauren",
         "price": 498,
         "retailer": "Nordstrom",
-        "buyUrl": "https://www.nordstrom.com/s/polo-ralph-lauren-shearling-collar-jacket/7594021",
+        "buyUrl": "",
         "kStyleTip": "Short boxy cut visually raises the waistline for optimal proportions."
       },
       {
@@ -385,7 +385,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "AGOLDE",
         "price": 228,
         "retailer": "Shopbop",
-        "buyUrl": "https://www.shopbop.com/riley-high-rise-straight-crop-jeans-agolde/vp/v=1/1582910392.htm",
+        "buyUrl": "",
         "kStyleTip": "100% rigid organic cotton holds structural silhouette without sagging."
       }
     ]
@@ -425,7 +425,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "IRO",
         "price": 795,
         "retailer": "Shopbop",
-        "buyUrl": "https://www.shopbop.com/ashville-leather-jacket-iro/vp/v=1/1582910321.htm",
+        "buyUrl": "",
         "kStyleTip": "Gently pushed-up sleeves display fine jewelry and create relaxed movement."
       },
       {
@@ -437,7 +437,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Stuart Weitzman",
         "price": 575,
         "retailer": "Nordstrom",
-        "buyUrl": "https://www.nordstrom.com/s/stuart-weitzman-yuliana-bootie/5672910",
+        "buyUrl": "",
         "kStyleTip": "Sleek sock-boot silhouette tucks neatly under cropped denim."
       }
     ]
@@ -477,7 +477,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Good American",
         "price": 329,
         "retailer": "Shopbop",
-        "buyUrl": "https://www.shopbop.com/leather-moto-jacket-good-american/vp/v=1/1592398412.htm",
+        "buyUrl": "",
         "kStyleTip": "Silver zip detailing anchors the raw industrial aesthetic."
       },
       {
@@ -529,7 +529,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Sandro",
         "price": 490,
         "retailer": "Nordstrom",
-        "buyUrl": "https://www.nordstrom.com/s/sandro-boucle-crop-jacket/7492019",
+        "buyUrl": "",
         "kStyleTip": "Architectural collarless neck shows off delicate chains perfectly."
       }
     ]
@@ -569,7 +569,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Vince",
         "price": 595,
         "retailer": "Shopbop",
-        "buyUrl": "https://www.shopbop.com/linen-fluid-trench-vince/vp/v=1/1592398402.htm",
+        "buyUrl": "",
         "kStyleTip": "Leave sash belt tied loosely at the back to accentuate natural swing."
       }
     ]
@@ -609,7 +609,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Polo Ralph Lauren",
         "price": 498,
         "retailer": "Nordstrom",
-        "buyUrl": "https://www.nordstrom.com/s/polo-ralph-lauren-club-blazer/7482910",
+        "buyUrl": "",
         "kStyleTip": "Heritage pine green provides a rich collegiate grounding."
       }
     ]
@@ -649,7 +649,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Theory",
         "price": 295,
         "retailer": "Shopbop",
-        "buyUrl": "https://www.shopbop.com/tailored-waistcoat-theory/vp/v=1/1592398419.htm",
+        "buyUrl": "",
         "kStyleTip": "Deep V-neckline elongates collarbones and balances wide slacks."
       }
     ]
@@ -689,7 +689,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Vince",
         "price": 395,
         "retailer": "Shopbop",
-        "buyUrl": "https://www.shopbop.com/silk-slip-dress-vince/vp/v=1/1592398501.htm",
+        "buyUrl": "",
         "kStyleTip": "Subtle mermaid flare at hemline produces dramatic walking motion."
       }
     ]
@@ -729,7 +729,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Carhartt WIP",
         "price": 278,
         "retailer": "Shopbop",
-        "buyUrl": "https://www.shopbop.com/carhartt-wip-anorak/vp/v=1/1592398522.htm",
+        "buyUrl": "",
         "kStyleTip": "Cinch waist toggles to create sculptural peplum silhouette."
       }
     ]
@@ -769,7 +769,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Rails",
         "price": 178,
         "retailer": "Shopbop",
-        "buyUrl": "https://www.shopbop.com/rails-linen-shirt/vp/v=1/1592398539.htm",
+        "buyUrl": "",
         "kStyleTip": "Pure French flax linen softens naturally with every salt-breeze wear."
       }
     ]
@@ -809,7 +809,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Max Mara Weekend",
         "price": 895,
         "retailer": "Nordstrom",
-        "buyUrl": "https://www.nordstrom.com/s/weekend-max-mara-coat/7392019",
+        "buyUrl": "",
         "kStyleTip": "Hand-stitched pick edges signify genuine bespoke luxury craft."
       }
     ]
@@ -849,7 +849,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "COS",
         "price": 350,
         "retailer": "Nordstrom",
-        "buyUrl": "https://www.nordstrom.com/s/cos-cocoon-coat/7592011",
+        "buyUrl": "",
         "kStyleTip": "Curved side seam pockets preserve clean sculptural lines."
       }
     ]
@@ -953,7 +953,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Theory",
         "price": 275,
         "retailer": "Shopbop",
-        "buyUrl": "https://www.shopbop.com/mayer-dress-pants-theory/vp/v=1/1512847920.htm",
+        "buyUrl": "",
         "kStyleTip": "Sharp front crease vertically elongates posture."
       },
       {
@@ -965,7 +965,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Allen Edmonds",
         "price": 395,
         "retailer": "Nordstrom",
-        "buyUrl": "https://www.nordstrom.com/s/allen-edmonds-randolph-loafer/5491029",
+        "buyUrl": "",
         "kStyleTip": "Hand-burnished calfskin adds discreet, aristocratic sheen."
       }
     ]
@@ -1005,7 +1005,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Schott NYC",
         "price": 890,
         "retailer": "Nordstrom",
-        "buyUrl": "https://www.nordstrom.com/s/schott-nyc-leather-bomber/5492019",
+        "buyUrl": "",
         "kStyleTip": "Thick steerhide leather patinates and molds to body contours over decades."
       },
       {
@@ -1017,7 +1017,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Sugar Cane",
         "price": 285,
         "retailer": "SSENSE",
-        "buyUrl": "https://www.ssense.com/en-us/men/product/sugar-cane/selvedge-jeans/12984102.htm",
+        "buyUrl": "",
         "kStyleTip": "Turn up a clean 2-inch cuff to highlight red selvedge ID line."
       }
     ]
@@ -1057,7 +1057,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "COS",
         "price": 390,
         "retailer": "Nordstrom",
-        "buyUrl": "https://www.nordstrom.com/s/cos-oversized-trench/7629102",
+        "buyUrl": "",
         "kStyleTip": "Sloping raglan shoulder construction accommodates heavy knitwear seamlessly."
       }
     ]
@@ -1097,7 +1097,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Todd Snyder",
         "price": 328,
         "retailer": "Nordstrom",
-        "buyUrl": "https://www.nordstrom.com/s/todd-snyder-cable-sweater/7592810",
+        "buyUrl": "",
         "kStyleTip": "Chunky 3-gauge rope cables add striking sculptural depth."
       }
     ]
@@ -1137,7 +1137,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Theory",
         "price": 495,
         "retailer": "Shopbop",
-        "buyUrl": "https://www.shopbop.com/precision-blazer-theory/vp/v=1/1592398591.htm",
+        "buyUrl": "",
         "kStyleTip": "Water-repellent Swiss performance stretch fabric recovers from luggage instantly."
       }
     ]
@@ -1177,7 +1177,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Suitsupply",
         "price": 698,
         "retailer": "Nordstrom",
-        "buyUrl": "https://www.nordstrom.com/s/suitsupply-havana-suit/7492810",
+        "buyUrl": "",
         "kStyleTip": "Natural soft shoulder pads give Italian sprezzatura ease."
       }
     ]
@@ -1217,7 +1217,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Vince",
         "price": 695,
         "retailer": "Shopbop",
-        "buyUrl": "https://www.shopbop.com/leather-overshirt-vince/vp/v=1/1592398602.htm",
+        "buyUrl": "",
         "kStyleTip": "Hidden snap placket maintains clean architectural surface."
       }
     ]
@@ -1257,7 +1257,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Theory",
         "price": 595,
         "retailer": "Shopbop",
-        "buyUrl": "https://www.shopbop.com/chambers-coat-theory/vp/v=1/1592398619.htm",
+        "buyUrl": "",
         "kStyleTip": "Sharp horn buttons and structured shoulders hold impeccable posture."
       }
     ]
@@ -10039,20 +10039,20 @@ export default function StylingHelperRenewalPage() {
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-neutral-100 border border-neutral-200 text-neutral-600 text-[10px] uppercase font-semibold tracking-[0.25em] mb-6">
             <span>SS26 Runway & Street Capsules</span>
             <span className="w-1 h-1 rounded-full bg-neutral-400" />
-            <span>Verified In-Stock Boutique Links</span>
+            <span>Curated Boutique Reference Links</span>
           </div>
 
           {/* Main Headline */}
           <h1 className="font-serif text-4xl sm:text-6xl lg:text-7xl font-light tracking-tight text-neutral-950 leading-[1.12] mb-6">
             Preview Curated Luxury Outfits Before You Buy.<br className="hidden sm:inline" />
             <span className="block italic font-light text-neutral-800 mt-2">
-              Shop In-Stock Pieces or Unlock Personal Photo Try-On.
+              Explore Curated Pieces or Unlock Personal Photo Try-On.
             </span>
           </h1>
 
           {/* Clear Subtitle Proposition */}
           <p className="max-w-2xl mx-auto text-base sm:text-lg text-neutral-600 font-normal leading-relaxed mb-10">
-            Browse complete head-to-toe editorial lookbooks and click verified in-stock retail links for free. Upgrade to Pro (<strong>$19 every 30 days, auto-renews, cancel anytime</strong>) to preview outfits on your own photo.
+            Browse complete head-to-toe editorial lookbooks and check retailer availability on linked pieces for free. Upgrade to Pro (<strong>$19 every 30 days, auto-renews, cancel anytime</strong>) to preview outfits on your own photo.
           </p>
 
           {/* Action CTAs */}
@@ -10175,7 +10175,7 @@ export default function StylingHelperRenewalPage() {
                   <td className="py-4 px-4 font-semibold text-neutral-950">Purchase Protection</td>
                   <td className="py-4 px-4">Frequent buyer remorse & difficult designer return policies</td>
                   <td className="py-4 px-4 font-bold text-neutral-950 bg-amber-50/70 border-l border-amber-200/50">
-                    <strong>Live In-Stock Boutique Links</strong> (Nordstrom, Farfetch) with pre-verified fit
+                    <strong>Curated Retailer Links</strong> (check current stock, pricing, and sizing directly on retailer pages)
                   </td>
                 </tr>
                 <tr>
@@ -10201,7 +10201,7 @@ export default function StylingHelperRenewalPage() {
             <div>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-[10px] uppercase tracking-widest font-bold text-amber-900 mb-2">
                 <Sparkles className="w-3.5 h-3.5 text-amber-700" />
-                <span>Interactive One-Stop Atelier · Real-Time Fitting Studio</span>
+                <span>Interactive One-Stop Atelier · Virtual Fitting Studio</span>
               </div>
               <h2 className="font-serif text-3xl sm:text-4xl font-light text-neutral-950 leading-tight">
                 Virtual Runway Fitting Atelier
@@ -11019,7 +11019,7 @@ export default function StylingHelperRenewalPage() {
               Subscription Required for Virtual Try-On
             </h3>
             <p className="text-xs sm:text-sm text-neutral-600 mb-6 font-normal leading-relaxed">
-              Virtual Runway Fitting Atelier is exclusively reserved for Pro Subscribers. Subscribe now for unlimited 4K photorealistic outfit fittings, zero-watermark lookbook exports, and VIP stock sentinel alerts.
+              Virtual Runway Fitting Atelier is exclusively reserved for Pro Subscribers. Subscribe now for unlimited 4K photorealistic outfit fittings, zero-watermark lookbook exports, and curated lookbook exports.
             </p>
 
             <div className="p-4 rounded-2xl bg-neutral-50 border border-neutral-200 text-left mb-4 space-y-2">
@@ -11142,7 +11142,7 @@ export default function StylingHelperRenewalPage() {
                 <span className="text-amber-300 italic">Generate 9:16 Editorial OOTD Cards in 1-Click.</span>
               </h3>
               <p className="text-neutral-400 text-xs sm:text-sm font-sans leading-relaxed">
-                Export your favorite 4K styled silhouettes directly into magazine-grade 9:16 vertical cards formatted for Instagram Reels, Stories, and Pinterest. Complete with seasonal color palettes, brand attribution, and verified boutique product tags.
+                Export your favorite 4K styled silhouettes directly into magazine-grade 9:16 vertical cards formatted for Instagram Reels, Stories, and Pinterest. Complete with seasonal color palettes, brand attribution, and curated boutique product tags.
               </p>
               <div className="grid grid-cols-2 gap-3 pt-2 text-xs text-neutral-300 font-sans">
                 <div className="flex items-center gap-2">
@@ -11151,7 +11151,7 @@ export default function StylingHelperRenewalPage() {
                 </div>
                 <div className="flex items-center gap-2">
                   <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
-                  <span>Verified Luxury Boutique Tags</span>
+                  <span>Curated Luxury Boutique Tags</span>
                 </div>
               </div>
             </div>

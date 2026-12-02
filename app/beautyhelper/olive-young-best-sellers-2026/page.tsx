@@ -1,39 +1,25 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import productsData from '@/data/beautyhelper_products.json';
-
-interface PriceEntry {
-  retailer: string;
-  usd: number;
-  url: string;
-}
-
-interface BeautyProduct {
-  id: string;
-  brand: string;
-  name: string;
-  shade: string;
-  category: string;
-  season: string;
-  subtone: string;
-  swatchHex: string;
-  whyItFits: string;
-  prices: PriceEntry[];
-}
+import {
+  BeautyProduct,
+  getRetailerButtonLabel,
+  getVisibleRetailerLinks,
+} from '@/lib/beautyhelper';
 
 const PRODUCTS: BeautyProduct[] = productsData as BeautyProduct[];
 
 export const metadata: Metadata = {
-  title: 'Olive Young Best Sellers 2026: Real Price Compare (Olive Young vs YesStyle vs Amazon) | BeautyHelper',
+  title: 'Olive Young Best Sellers 2026: 12-Season K-Beauty Shade Guide | BeautyHelper',
   description:
-    'Compare 2026 Olive Young K-Beauty best sellers across Olive Young Global, YesStyle, and Amazon US—matched by 12-season personal color with Korea VAT Tax-Free shopping tips.',
+    'Explore 2026 Olive Young K-Beauty best sellers matched by 12-season personal color, with verified product links, retailer search links, and Korea VAT Tax-Free shopping tips.',
   alternates: {
     canonical: 'https://personalcolorhelper.com/beautyhelper/olive-young-best-sellers-2026',
   },
   openGraph: {
-    title: 'Olive Young Best Sellers 2026 — Live US Price Compare & Shade Guide',
+    title: 'Olive Young Best Sellers 2026 — 12-Season K-Beauty Shade Guide',
     description:
-      'Independent comparison of top Korean skincare & makeup hits across Olive Young Global, YesStyle, and Amazon US.',
+      'Independent 12-season personal color shade guide for top Korean skincare & makeup hits with direct product links and retailer search.',
     url: 'https://personalcolorhelper.com/beautyhelper/olive-young-best-sellers-2026',
     type: 'article',
   },
@@ -49,8 +35,8 @@ const FAQ_ITEMS = [
     a: 'Korean beauty brands group shades into Warm (Spring/Autumn) and Cool (Summer/Winter) undertones. Use BeautyHelper’s free 12-season filter or PersonalColorHelper virtual draping to avoid wrong-undertone shades.',
   },
   {
-    q: 'Which online store is cheapest for K-Beauty shipped to the US?',
-    a: 'Prices fluctuate weekly across Olive Young Global, YesStyle, and Amazon US. BeautyHelper compares all three side-by-side so you can spot the lowest verified price before checkout.',
+    q: 'Where can I check current pricing and availability for each K-Beauty shade?',
+    a: 'Prices and stock vary across retailers and shades. BeautyHelper links directly to verified product pages or official retailer search results so you can check live pricing and shade availability before checkout.',
   },
 ];
 
@@ -89,30 +75,28 @@ export default function OliveYoungBestSellers2026Page() {
 
       <main className="mx-auto max-w-5xl px-5 py-12">
         <p className="text-xs font-semibold uppercase tracking-[0.18em] text-neutral-500">
-          K-BEAUTY PRICE &amp; SHADE GUIDE 2026 · {PRODUCTS.length} VERIFIED SKUS
+          K-BEAUTY 12-SEASON SHADE GUIDE 2026 · {PRODUCTS.length} CURATED SKUS
         </p>
         <h1 className="mt-3 text-3xl font-bold tracking-tight text-neutral-950 md:text-5xl md:leading-[1.12]">
-          Olive Young Best Sellers 2026: Olive Young Global vs YesStyle vs Amazon US
+          Olive Young Best Sellers 2026: 12-Season K-Beauty Shade Guide
         </h1>
         <p className="mt-4 max-w-3xl text-sm leading-relaxed text-neutral-600 md:text-base">
-          Planning an Olive Young haul in Seoul or ordering K-Beauty online from the US? Compare verified prices and 12-season undertone matches for the top Korean makeup and skincare picks below.
+          Planning an Olive Young haul in Seoul or shopping K-Beauty online? Browse 12-season undertone matches for top Korean makeup and skincare picks below, with direct verified product pages or retailer search links.
         </p>
 
         {/* Table */}
         <section className="mt-10 overflow-x-auto rounded-2xl border border-neutral-200 bg-white">
-          <table className="w-full min-w-[660px] text-left text-sm">
+          <table className="w-full min-w-[600px] text-left text-sm">
             <thead className="border-b border-neutral-200 bg-neutral-50 text-xs uppercase tracking-wider text-neutral-500">
               <tr>
                 <th className="px-5 py-3.5">Product &amp; Shade</th>
                 <th className="px-5 py-3.5">Season Match</th>
-                <th className="px-5 py-3.5">Lowest Verified Price</th>
-                <th className="px-5 py-3.5">Compare</th>
+                <th className="px-5 py-3.5">Retailer Link</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-neutral-100">
               {featured.map((p) => {
-                const sorted = [...p.prices].sort((a, b) => a.usd - b.usd);
-                const best = sorted[0];
+                const primaryLink = getVisibleRetailerLinks(p)[0];
                 return (
                   <tr key={p.id} className="hover:bg-neutral-50/70">
                     <td className="px-5 py-3.5">
@@ -134,19 +118,18 @@ export default function OliveYoungBestSellers2026Page() {
                     <td className="px-5 py-3.5 text-xs font-semibold text-neutral-700">
                       {p.season}
                     </td>
-                    <td className="px-5 py-3.5 font-bold text-emerald-700">
-                      {best ? `$${best.usd.toFixed(2)} (${best.retailer})` : 'Compare'}
-                    </td>
                     <td className="px-5 py-3.5">
-                      {best && (
+                      {primaryLink ? (
                         <a
-                          href={best.url}
+                          href={primaryLink.url as string}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="rounded-full border border-neutral-300 px-3 py-1 text-xs font-semibold text-neutral-900 transition hover:border-neutral-950"
+                          className="inline-block rounded-full border border-neutral-300 px-3 py-1 text-xs font-semibold text-neutral-900 transition hover:border-neutral-950"
                         >
-                          Check &rarr;
+                          {getRetailerButtonLabel(primaryLink)} &rarr;
                         </a>
+                      ) : (
+                        <span className="text-xs text-neutral-400">Pending verification</span>
                       )}
                     </td>
                   </tr>

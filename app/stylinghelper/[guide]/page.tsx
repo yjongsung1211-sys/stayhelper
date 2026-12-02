@@ -95,7 +95,7 @@ export default function StylingHelperGuidePage({ params }: PageProps) {
               Browse Curated Lookbooks Free &rarr;
             </Link>
             <a
-              href="https://personalcolorhelper.com/?lang=en"
+              href="https://personalcolorhelper.com"
               target="_blank"
               rel="noopener noreferrer"
               className="rounded-full border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-[#0F172A] transition hover:border-[#0F172A]"
@@ -136,7 +136,7 @@ export default function StylingHelperGuidePage({ params }: PageProps) {
             {guide.ctaCopy}
           </p>
           <p className="mt-3 text-xs text-slate-400">
-            Free: Browse all curated lookbooks &amp; verified in-stock links &middot; Pro: $19 every 30 days (auto-renews, cancel anytime with 1 click) for personal photo try-on.
+            Free: Browse all curated lookbooks &amp; curated retailer links &middot; Pro: $19 every 30 days (auto-renews, cancel anytime with 1 click) for personal photo try-on.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Link

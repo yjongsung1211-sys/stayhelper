@@ -137,17 +137,15 @@ export async function generateMetadata(): Promise<Metadata> {
       metadataBase: new URL('https://stylinghelper.com'),
       title: 'StylingHelper US — Click Any Look, Shop the Outfit | Curated Seoul K-Styling',
       description:
-        'Discover curated Seoul street aesthetics & Korean styling formulas. Shop 3,521+ verified 100% in-stock US retail garments from Zara US, Nordstrom, COS, Mango, and SSENSE.',
+        'Discover curated Seoul street aesthetics & Korean styling formulas across 89 full-outfit lookbooks with curated US retailer links.',
       keywords: [
         'Korean Fashion',
         'K-Style',
         'Seoul Streetwear',
         'Seongsu Core',
         'Quiet Luxury',
-        'Zara US',
+        'Shopbop',
         'Nordstrom',
-        'SSENSE',
-        'COS',
         'Fashion Lookbook',
         'AI Stylist'
       ],
@@ -157,7 +155,7 @@ export async function generateMetadata(): Promise<Metadata> {
       openGraph: {
         title: 'StylingHelper US — Click Any Look, Shop the Outfit',
         description:
-          'Curated Seoul K-Fashion aesthetics with 1:1 real US retail items. Tap any garment pin to shop directly on Zara US, Nordstrom & SSENSE.',
+          'Curated Seoul K-Fashion aesthetics across 89 full-outfit lookbooks. Inspect outfit pieces and open curated Shopbop & Nordstrom links.',
         url: 'https://stylinghelper.com',
         siteName: 'StylingHelper US',
         images: [
@@ -175,7 +173,7 @@ export async function generateMetadata(): Promise<Metadata> {
         card: 'summary_large_image',
         title: 'StylingHelper US — Click Any Look, Shop the Outfit',
         description:
-          'Curated Seoul K-Fashion aesthetics with 1:1 real US retail items. Tap any garment pin to shop directly on Zara US, Nordstrom & SSENSE.',
+          'Curated Seoul K-Fashion aesthetics across 89 full-outfit lookbooks. Inspect outfit pieces and open curated Shopbop & Nordstrom links.',
         images: ['/images/looks/look_seongsu_leather_01.jpg'],
       },
     };
@@ -269,7 +267,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               applicationCategory: 'LifestyleApplication',
               operatingSystem: 'Web',
               description:
-                'AI 12-season Seoul personal color draping, free K-Beauty shade & US lowest price tracker (BeautyHelper), and free browser shadowing trainer (LoopShadow).',
+                'AI 12-season Seoul personal color draping, free K-Beauty shade finder (BeautyHelper), and free browser shadowing trainer (LoopShadow).',
             }),
           }}
         />

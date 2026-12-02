@@ -9,10 +9,32 @@
     "subtone": "Spring Warm Light",
     "swatchHex": "#E39B84",
     "whyItFits": "Soft warm peach-beige base that brightens fair warm undertones without turning orange.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 13.0, "url": "https://global.oliveyoung.com/if/rd?su=romand-juicy-lasting-tint" },
-      { "retailer": "YesStyle", "usd": 9.8, "url": "https://www.yesstyle.com/en/romand-juicy-lasting-tint/info.html/pid.1086944732" },
-      { "retailer": "Amazon US", "usd": 12.9, "url": "https://www.amazon.com/s?k=romand+juicy+lasting+tint+pomelo+skin" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://www.amazon.com/dp/B0923ZBKSK",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "rom&nd Juicy Lasting Tint #22 Pomelo Skin (5.5g / 0.2 oz)"
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "product",
+        "status": "hidden_invalid_redirect",
+        "url": null,
+        "visible": false,
+        "reason": "Redirected to partner/gate?url=null"
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified",
+        "url": null,
+        "visible": false,
+        "reason": "Unverified YesStyle PID; hidden due to prior mislink audit"
+      }
     ]
   },
   {
@@ -25,10 +47,29 @@
     "subtone": "Spring Warm Bright",
     "swatchHex": "#F06B59",
     "whyItFits": "Clear juicy coral-red glaze that gives instant radiance to bright spring complexions.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 11.5, "url": "https://global.oliveyoung.com/display/search?query=Peripera+Ink+Mood+Glowy+Tint" },
-      { "retailer": "YesStyle", "usd": 8.9, "url": "https://www.yesstyle.com/en/peripera-ink-mood-glowy-tint/info.html/pid.1112841226" },
-      { "retailer": "Amazon US", "usd": 10.9, "url": "https://www.amazon.com/s?k=peripera+ink+mood+glowy+tint+coral+influencer" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=peripera+ink+mood+glowy+tint+coral+influencer",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Peripera+Ink+Mood+Glowy+Tint",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified",
+        "url": null,
+        "visible": false,
+        "reason": "Unverified YesStyle PID; hidden due to prior mislink audit"
+      }
     ]
   },
   {
@@ -41,10 +82,29 @@
     "subtone": "Spring Warm Light",
     "swatchHex": "#F1D4BA",
     "whyItFits": "Balanced neutral-warm ivory finish with natural semi-matte Seoul glass skin texture.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 52.0, "url": "https://global.oliveyoung.com/display/search?query=Hera+Black+Cushion" },
-      { "retailer": "YesStyle", "usd": 46.5, "url": "https://www.yesstyle.com/en/hera-black-cushion/info.html/pid.1103667534" },
-      { "retailer": "Amazon US", "usd": 49.0, "url": "https://www.amazon.com/s?k=hera+black+cushion+21N1" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=hera+black+cushion+21N1",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Hera+Black+Cushion",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified",
+        "url": null,
+        "visible": false,
+        "reason": "Unverified YesStyle PID; hidden due to prior mislink audit"
+      }
     ]
   },
   {
@@ -57,10 +117,38 @@
     "subtone": "Spring Warm Light",
     "swatchHex": "#D9B99B",
     "whyItFits": "Creamy apricot and soft beige matte shades that never look muddy on light warm lids.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 34.0, "url": "https://global.oliveyoung.com/display/search?query=Dasique+Milk+Latte" },
-      { "retailer": "YesStyle", "usd": 25.4, "url": "https://www.yesstyle.com/en/dasique-shadow-palette/info.html/pid.1098422112" },
-      { "retailer": "Amazon US", "usd": 29.0, "url": "https://www.amazon.com/s?k=dasique+shadow+palette+milk+latte" }
+    "links": [
+      {
+        "retailer": "Dasique US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://dasique.com/products/eye-shadow-palette-milk-latte",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "Dasique Eyeshadow Palette - 07 Milk Latte"
+      },
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=dasique+shadow+palette+milk+latte",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Dasique+Milk+Latte",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified",
+        "url": null,
+        "visible": false,
+        "reason": "Unverified YesStyle PID; hidden due to prior mislink audit"
+      }
     ]
   },
   {
@@ -73,10 +161,31 @@
     "subtone": "Summer Cool Mute",
     "swatchHex": "#C87D8E",
     "whyItFits": "Seoul's #1 muted cool rose-beige MLBB that harmonizes seamlessly with cool pink undertones.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 13.0, "url": "https://global.oliveyoung.com/display/search?query=romand+bare+grape" },
-      { "retailer": "YesStyle", "usd": 9.6, "url": "https://www.yesstyle.com/en/romand-juicy-lasting-tint/info.html/pid.1086944732" },
-      { "retailer": "Amazon US", "usd": 12.5, "url": "https://www.amazon.com/s?k=romand+juicy+lasting+tint+bare+grape" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://www.amazon.com/dp/B09242GH8Q",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "rom&nd Juicy Lasting Tint #25 Bare Grape (5.5g / 0.2 oz)"
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=romand+bare+grape",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified",
+        "url": null,
+        "visible": false,
+        "reason": "Unverified YesStyle PID; hidden due to prior mislink audit"
+      }
     ]
   },
   {
@@ -89,10 +198,38 @@
     "subtone": "Summer Cool Light",
     "swatchHex": "#E8A0B8",
     "whyItFits": "Airy strawberry-milk cool pink that blurs pores and lifts summer light complexions.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 18.0, "url": "https://global.oliveyoung.com/display/search?query=fwee+pudding+pot" },
-      { "retailer": "YesStyle", "usd": 15.9, "url": "https://www.yesstyle.com/en/fwee-lip-cheek-blurry-pudding-pot/info.html/pid.1127890123" },
-      { "retailer": "Amazon US", "usd": 18.0, "url": "https://www.amazon.com/s?k=fwee+blurry+pudding+pot+skirt" }
+    "links": [
+      {
+        "retailer": "fwee US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://fwee.us/products/pudding-pot?variant=45907150667925",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "fwee Blurry Pudding Pot — PK02 Skirt (Peachy Pink)"
+      },
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=fwee+blurry+pudding+pot+skirt",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=fwee+pudding+pot",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -105,10 +242,38 @@
     "subtone": "Summer Cool Light",
     "swatchHex": "#F3D6D3",
     "whyItFits": "Cool pink-ivory base (#21 cool) that neutralizes dullness without yellowing.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 32.0, "url": "https://global.oliveyoung.com/display/search?query=Clio+Kill+Cover+Mesh+Glow" },
-      { "retailer": "YesStyle", "usd": 24.8, "url": "https://www.yesstyle.com/en/clio-kill-cover-mesh-glow-cushion/info.html/pid.1118456721" },
-      { "retailer": "Amazon US", "usd": 28.0, "url": "https://www.amazon.com/s?k=clio+kill+cover+mesh+glow+cushion+lingerie" }
+    "links": [
+      {
+        "retailer": "Club Clio US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://clubclio.shop/products/clio-kill-cover-mesh-glow-cushion-set-refill?variant=45856715178215",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "CLIO Kill Cover Mesh Glow Essential Cushion Foundation — 21C Lingerie"
+      },
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=clio+kill+cover+mesh+glow+cushion+lingerie",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Clio+Kill+Cover+Mesh+Glow",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -121,10 +286,38 @@
     "subtone": "Summer Cool Mute",
     "swatchHex": "#BFA8B5",
     "whyItFits": "Ashy mauve-taupe matte tones designed specifically for cool-toned contour and shading.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 34.0, "url": "https://global.oliveyoung.com/display/search?query=Dasique+Cool+Blending" },
-      { "retailer": "YesStyle", "usd": 26.2, "url": "https://www.yesstyle.com/en/dasique-shadow-palette/info.html/pid.1098422112" },
-      { "retailer": "Amazon US", "usd": 29.5, "url": "https://www.amazon.com/s?k=dasique+shadow+palette+cool+blending" }
+    "links": [
+      {
+        "retailer": "Dasique US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://dasique.com/products/eye-shadow-palette-cool-blending",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "Dasique Eyeshadow Palette - 13 Cool Blending (SKU EYE-SHAD-13)"
+      },
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=dasique+shadow+palette+cool+blending",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Dasique+Cool+Blending",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -137,10 +330,31 @@
     "subtone": "Autumn Warm Mute",
     "swatchHex": "#A65E53",
     "whyItFits": "Sophisticated roasted red-brown MLBB that adds effortless warmth to autumn mute skin.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 13.0, "url": "https://global.oliveyoung.com/display/search?query=romand+nucadamia" },
-      { "retailer": "YesStyle", "usd": 9.7, "url": "https://www.yesstyle.com/en/romand-juicy-lasting-tint/info.html/pid.1086944732" },
-      { "retailer": "Amazon US", "usd": 12.9, "url": "https://www.amazon.com/s?k=romand+juicy+lasting+tint+nucadamia" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://www.amazon.com/dp/B092426CYY",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "rom&nd Juicy Lasting Tint #23 Nucadamia (0.18oz)"
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=romand+nucadamia",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -153,10 +367,29 @@
     "subtone": "Autumn Warm Mute",
     "swatchHex": "#C88A78",
     "whyItFits": "Iconic earthy rose-terracotta blush that melts smoothly into warm golden skin tones.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 18.0, "url": "https://global.oliveyoung.com/display/search?query=3CE+Rose+Beige" },
-      { "retailer": "YesStyle", "usd": 15.2, "url": "https://www.yesstyle.com/en/3ce-mood-recipe-face-blush/info.html/pid.1066845231" },
-      { "retailer": "Amazon US", "usd": 19.0, "url": "https://www.amazon.com/s?k=3ce+mood+recipe+blush+rose+beige" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=3ce+mood+recipe+blush+rose+beige",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=3CE+Rose+Beige",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -169,10 +402,29 @@
     "subtone": "Autumn Warm Deep",
     "swatchHex": "#DFB895",
     "whyItFits": "Rich neutral-golden beige with high-adherence velvet matte finish for autumn depth.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 36.0, "url": "https://global.oliveyoung.com/display/search?query=Espoir+Be+Velvet+Cushion" },
-      { "retailer": "YesStyle", "usd": 28.9, "url": "https://www.yesstyle.com/en/espoir-be-velvet-cover-cushion/info.html/pid.1114567890" },
-      { "retailer": "Amazon US", "usd": 33.0, "url": "https://www.amazon.com/s?k=espoir+be+velvet+cushion+23" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=espoir+be+velvet+cushion+23",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Espoir+Be+Velvet+Cushion",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -185,10 +437,29 @@
     "subtone": "Autumn Warm Mute",
     "swatchHex": "#B8846B",
     "whyItFits": "Balanced toasted almond and warm brown mattes for sculpted daily autumn eye looks.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 32.0, "url": "https://global.oliveyoung.com/display/search?query=Clio+Pro+Eye+Palette+Air" },
-      { "retailer": "YesStyle", "usd": 23.9, "url": "https://www.yesstyle.com/en/clio-pro-eye-palette-air/info.html/pid.1123456781" },
-      { "retailer": "Amazon US", "usd": 27.5, "url": "https://www.amazon.com/s?k=clio+pro+eye+palette+air+coral+studio" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=clio+pro+eye+palette+air+coral+studio",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Clio+Pro+Eye+Palette+Air",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -201,10 +472,29 @@
     "subtone": "Winter Cool Deep",
     "swatchHex": "#9E2A4B",
     "whyItFits": "High-contrast cool berry-rose gloss that sharpens winter cool facial features.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 13.0, "url": "https://global.oliveyoung.com/display/search?query=romand+glasting+water+tint" },
-      { "retailer": "YesStyle", "usd": 9.9, "url": "https://www.yesstyle.com/en/romand-glasting-water-tint/info.html/pid.1086944740" },
-      { "retailer": "Amazon US", "usd": 12.9, "url": "https://www.amazon.com/s?k=romand+glasting+water+tint+rose+stream" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=romand+glasting+water+tint+rose+stream",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=romand+glasting+water+tint",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -217,10 +507,38 @@
     "subtone": "Winter Cool Bright",
     "swatchHex": "#B63A64",
     "whyItFits": "Crisp cool plum-magenta tint that delivers clean, editorial contrast on winter skin.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 18.0, "url": "https://global.oliveyoung.com/display/search?query=fwee+pudding+pot" },
-      { "retailer": "YesStyle", "usd": 15.9, "url": "https://www.yesstyle.com/en/fwee-lip-cheek-blurry-pudding-pot/info.html/pid.1127890123" },
-      { "retailer": "Amazon US", "usd": 18.0, "url": "https://www.amazon.com/s?k=fwee+blurry+pudding+pot+rs04" }
+    "links": [
+      {
+        "retailer": "fwee US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://fwee.us/products/pudding-pot?variant=45907151224981",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "fwee Blurry Pudding Pot — RS04 Memories (Deep Rose)"
+      },
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=fwee+blurry+pudding+pot+rs04",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=fwee+pudding+pot",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -233,10 +551,29 @@
     "subtone": "Winter Cool Bright",
     "swatchHex": "#EED2CE",
     "whyItFits": "Clean cool-undertone matte cushion that locks in sharp contrast all day without oxidizing.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 42.0, "url": "https://global.oliveyoung.com/display/search?query=Laneige+Neo+Cushion+Matte" },
-      { "retailer": "YesStyle", "usd": 33.4, "url": "https://www.yesstyle.com/en/laneige-neo-cushion-matte/info.html/pid.1101234567" },
-      { "retailer": "Amazon US", "usd": 38.0, "url": "https://www.amazon.com/s?k=laneige+neo+cushion+matte+21C1" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=laneige+neo+cushion+matte+21C1",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Laneige+Neo+Cushion+Matte",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -249,10 +586,29 @@
     "subtone": "Winter Cool Deep",
     "swatchHex": "#8E7A9E",
     "whyItFits": "16-pan cool lavender, plum, and charcoal shades tailored for crisp winter cool definition.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 30.0, "url": "https://global.oliveyoung.com/display/search?query=Wakemake+Lavender+Blurring" },
-      { "retailer": "YesStyle", "usd": 22.8, "url": "https://www.yesstyle.com/en/wakemake-soft-blurring-eye-palette/info.html/pid.1112345678" },
-      { "retailer": "Amazon US", "usd": 26.5, "url": "https://www.amazon.com/s?k=wakemake+lavender+blurring+eye+palette" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=wakemake+lavender+blurring+eye+palette",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Wakemake+Lavender+Blurring",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -265,10 +621,38 @@
     "subtone": "Spring Warm Light",
     "swatchHex": "#ECCDB2",
     "whyItFits": "Viral 72-hour glass-skin cushion in warm ivory that stays luminous without oxidizing orange.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 25.0, "url": "https://global.oliveyoung.com/display/search?query=TIRTIR+Mask+Fit+Red+Cushion" },
-      { "retailer": "YesStyle", "usd": 19.9, "url": "https://www.yesstyle.com/en/tirtir-mask-fit-red-cushion/info.html/pid.1114567890" },
-      { "retailer": "Amazon US", "usd": 22.5, "url": "https://www.amazon.com/s?k=tirtir+mask+fit+red+cushion+21W" }
+    "links": [
+      {
+        "retailer": "TIRTIR US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://tirtir.us/products/mask-fit-red-cushion?variant=45774728364251",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "TIRTIR Mask Fit Red Cushion (Full Size) — 21W Natural Ivory"
+      },
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=tirtir+mask+fit+red+cushion+21W",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=TIRTIR+Mask+Fit+Red+Cushion",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -281,10 +665,38 @@
     "subtone": "Spring Warm Bright",
     "swatchHex": "#E78C7A",
     "whyItFits": "Whipped coral-apricot cloud formula that melts seamlessly onto warm cheeks and lips.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 18.0, "url": "https://global.oliveyoung.com/display/search?query=fwee+pudding+pot+my" },
-      { "retailer": "YesStyle", "usd": 14.8, "url": "https://www.yesstyle.com/en/fwee-lip-cheek-blurry-pudding-pot/info.html/pid.1127890123" },
-      { "retailer": "Amazon US", "usd": 17.5, "url": "https://www.amazon.com/s?k=fwee+blurry+pudding+pot+nd04+my" }
+    "links": [
+      {
+        "retailer": "fwee US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://fwee.us/products/pudding-pot?variant=45907150405781",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "fwee Blurry Pudding Pot — ND04 My (Peachy Nude)"
+      },
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=fwee+blurry+pudding+pot+nd04+my",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=fwee+pudding+pot+my",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -297,10 +709,29 @@
     "subtone": "Spring Warm Light",
     "swatchHex": "#EED3BA",
     "whyItFits": "High-coverage semi-matte Korean bestseller with balanced warm yellow undertone.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 32.0, "url": "https://global.oliveyoung.com/display/search?query=Clio+Kill+Cover+Founwear+Cushion" },
-      { "retailer": "YesStyle", "usd": 24.5, "url": "https://www.yesstyle.com/en/clio-kill-cover-founwear-cushion/info.html/pid.1118901234" },
-      { "retailer": "Amazon US", "usd": 27.9, "url": "https://www.amazon.com/s?k=clio+kill+cover+founwear+cushion+ivory" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=clio+kill+cover+founwear+cushion+ivory",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Clio+Kill+Cover+Founwear+Cushion",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -313,10 +744,29 @@
     "subtone": "Summer Cool Mute",
     "swatchHex": "#C8879D",
     "whyItFits": "Sheer rosy-mauve butter balm that adds effortless Seoul cool-tone gloss without harshness.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 13.5, "url": "https://global.oliveyoung.com/display/search?query=Romand+Glasting+Melting+Balm+Mauve+Whip" },
-      { "retailer": "YesStyle", "usd": 9.9, "url": "https://www.yesstyle.com/en/romand-glasting-melting-balm/info.html/pid.1117654321" },
-      { "retailer": "Amazon US", "usd": 11.9, "url": "https://www.amazon.com/s?k=romand+glasting+melting+balm+mauve+whip" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=romand+glasting+melting+balm+mauve+whip",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Romand+Glasting+Melting+Balm+Mauve+Whip",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -329,10 +779,38 @@
     "subtone": "Summer Cool Light",
     "swatchHex": "#DFBCC5",
     "whyItFits": "4-pan pastel pink-lavender blush quad that diffuses redness on light cool complexions.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 26.0, "url": "https://global.oliveyoung.com/display/search?query=Dasique+Blending+Mood+Cheek" },
-      { "retailer": "YesStyle", "usd": 19.4, "url": "https://www.yesstyle.com/en/dasique-blending-mood-cheek/info.html/pid.1115432109" },
-      { "retailer": "Amazon US", "usd": 23.0, "url": "https://www.amazon.com/s?k=dasique+blending+mood+cheek" }
+    "links": [
+      {
+        "retailer": "Dasique US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://dasique.com/products/blending-mood-cheek-beige-knit",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "Dasique Blending Mood Cheek - 04 Beige Knit"
+      },
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=dasique+blending+mood+cheek",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Dasique+Blending+Mood+Cheek",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -345,10 +823,29 @@
     "subtone": "Summer Cool Light",
     "swatchHex": "#E9A9BE",
     "whyItFits": "Milky strawberry-pink powder blush beloved in Seoul studios for brightening Summer Light skin.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 9.5, "url": "https://global.oliveyoung.com/display/search?query=Peripera+Pure+Blushed+Sunshine+Cheek" },
-      { "retailer": "YesStyle", "usd": 7.2, "url": "https://www.yesstyle.com/en/peripera-pure-blushed-sunshine-cheek/info.html/pid.1099876543" },
-      { "retailer": "Amazon US", "usd": 8.9, "url": "https://www.amazon.com/s?k=peripera+pure+blushed+sunshine+cheek+picnic+pink" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=peripera+pure+blushed+sunshine+cheek+picnic+pink",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Peripera+Pure+Blushed+Sunshine+Cheek",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -361,10 +858,29 @@
     "subtone": "Autumn Warm Mute",
     "swatchHex": "#A66E5E",
     "whyItFits": "Iconic 9-pan warm rosewood and toasted caramel palette engineered for Autumn Warm eyes.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 38.0, "url": "https://global.oliveyoung.com/display/search?query=3CE+Overtake+Palette" },
-      { "retailer": "YesStyle", "usd": 28.9, "url": "https://www.yesstyle.com/en/3ce-mood-recipe-multi-eye-color-palette/info.html/pid.1066543210" },
-      { "retailer": "Amazon US", "usd": 33.5, "url": "https://www.amazon.com/s?k=3ce+overtake+eye+palette" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=3ce+overtake+eye+palette",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=3CE+Overtake+Palette",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -377,10 +893,29 @@
     "subtone": "Autumn Warm Deep",
     "swatchHex": "#A4493D",
     "whyItFits": "Editorial brick-fig glaze with rich depth that flatters Autumn Deep undertones effortlessly.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 19.0, "url": "https://global.oliveyoung.com/display/search?query=Hince+Water+Liquid+Glow" },
-      { "retailer": "YesStyle", "usd": 15.2, "url": "https://www.yesstyle.com/en/hince-mood-enhancer-water-liquid-glow/info.html/pid.1113210987" },
-      { "retailer": "Amazon US", "usd": 18.0, "url": "https://www.amazon.com/s?k=hince+mood+enhancer+water+liquid+glow" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=hince+mood+enhancer+water+liquid+glow",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Hince+Water+Liquid+Glow",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -393,10 +928,29 @@
     "subtone": "Autumn Warm Mute",
     "swatchHex": "#B97574",
     "whyItFits": "Bouncy vegan jelly tint in muted mauve-brown that pairs cleanly with soft autumn makeup.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 20.0, "url": "https://global.oliveyoung.com/display/search?query=Amuse+Jel+Fit+Tint" },
-      { "retailer": "YesStyle", "usd": 15.6, "url": "https://www.yesstyle.com/en/amuse-jel-fit-tint/info.html/pid.1119876543" },
-      { "retailer": "Amazon US", "usd": 18.5, "url": "https://www.amazon.com/s?k=amuse+jel+fit+tint+seoul+girl" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=amuse+jel+fit+tint+seoul+girl",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Amuse+Jel+Fit+Tint",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -409,10 +963,29 @@
     "subtone": "Winter Cool Bright",
     "swatchHex": "#BC3D67",
     "whyItFits": "High-shine vegan berry-rose stain with cool blue undertones that pops against Winter skin.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 16.0, "url": "https://global.oliveyoung.com/display/search?query=Laka+Fruity+Glam+Tint" },
-      { "retailer": "YesStyle", "usd": 12.4, "url": "https://www.yesstyle.com/en/laka-fruity-glam-tint/info.html/pid.1112233445" },
-      { "retailer": "Amazon US", "usd": 14.9, "url": "https://www.amazon.com/s?k=laka+fruity+glam+tint" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=laka+fruity+glam+tint",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Laka+Fruity+Glam+Tint",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -425,10 +998,38 @@
     "subtone": "Winter Cool Bright",
     "swatchHex": "#F3DFDC",
     "whyItFits": "Crisp cool-pink porcelain shade designed for fair Winter Cool skin without yellow cast.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 25.0, "url": "https://global.oliveyoung.com/display/search?query=TIRTIR+Mask+Fit+Red+Cushion+17C" },
-      { "retailer": "YesStyle", "usd": 19.9, "url": "https://www.yesstyle.com/en/tirtir-mask-fit-red-cushion/info.html/pid.1114567890" },
-      { "retailer": "Amazon US", "usd": 22.5, "url": "https://www.amazon.com/s?k=tirtir+mask+fit+red+cushion+17C" }
+    "links": [
+      {
+        "retailer": "TIRTIR US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://tirtir.us/products/mask-fit-red-cushion?variant=45774728200411",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "TIRTIR Mask Fit Red Cushion (Full Size) — 17C Porcelain"
+      },
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=tirtir+mask+fit+red+cushion+17C",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=TIRTIR+Mask+Fit+Red+Cushion+17C",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -441,10 +1042,29 @@
     "subtone": "Winter Cool Deep",
     "swatchHex": "#A05E7C",
     "whyItFits": "12-pan cool berry, silver-glitter, and deep cocoa shadow edit made for high-contrast Winter eyes.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 34.0, "url": "https://global.oliveyoung.com/display/search?query=Clio+Pro+Eye+Palette+Air+Pink+Pairing" },
-      { "retailer": "YesStyle", "usd": 24.9, "url": "https://www.yesstyle.com/en/clio-pro-eye-palette-air/info.html/pid.1124567890" },
-      { "retailer": "Amazon US", "usd": 28.5, "url": "https://www.amazon.com/s?k=clio+pro+eye+palette+air+pink+pairing" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=clio+pro+eye+palette+air+pink+pairing",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Clio+Pro+Eye+Palette+Air+Pink+Pairing",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -457,10 +1077,38 @@
     "subtone": "Summer Cool Light",
     "swatchHex": "#F3B6C8",
     "whyItFits": "Sheer cotton-candy pink overnight glaze that leaves cool-toned lips plump and luminous.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 24.0, "url": "https://global.oliveyoung.com/display/search?query=Laneige+Lip+Sleeping+Mask+Sweet+Candy" },
-      { "retailer": "YesStyle", "usd": 17.8, "url": "https://www.yesstyle.com/en/laneige-lip-sleeping-mask-ex/info.html/pid.1098765432" },
-      { "retailer": "Amazon US", "usd": 24.0, "url": "https://www.amazon.com/s?k=laneige+lip+sleeping+mask+sweet+candy" }
+    "links": [
+      {
+        "retailer": "Laneige US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.laneige.com/products/lip-sleeping-mask?variant=31851430641716",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "Laneige Lip Sleeping Mask — Sweet Candy"
+      },
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=laneige+lip+sleeping+mask+sweet+candy",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Laneige+Lip+Sleeping+Mask+Sweet+Candy",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -473,10 +1121,38 @@
     "subtone": "Spring Warm Light",
     "swatchHex": "#F5DFC6",
     "whyItFits": "Olive Young #1 organic jojoba-ceramide lip essence that preps glass-skin lip tints cleanly.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 11.0, "url": "https://global.oliveyoung.com/display/search?query=Torriden+Solid+In+Lip+Essence" },
-      { "retailer": "YesStyle", "usd": 8.4, "url": "https://www.yesstyle.com/en/torriden-solid-in-ceramide-lip-essence/info.html/pid.1112349876" },
-      { "retailer": "Amazon US", "usd": 9.9, "url": "https://www.amazon.com/s?k=torriden+solid+in+ceramide+lip+essence" }
+    "links": [
+      {
+        "retailer": "Torriden US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://torriden.us/products/solid-in-lip-essence-set?variant=52326237077870",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "Torriden SOLID IN Lip Essence — Single"
+      },
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=torriden+solid+in+ceramide+lip+essence",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Torriden+Solid+In+Lip+Essence",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -489,10 +1165,29 @@
     "subtone": "Spring Warm Light",
     "swatchHex": "#F2D7BC",
     "whyItFits": "Celebrity makeup artist formula delivering sheer luminous Seoul glow for fair warm skin.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 45.0, "url": "https://global.oliveyoung.com/display/search?query=Jung+Saem+Mool+Essential+Skin+Nuder" },
-      { "retailer": "YesStyle", "usd": 36.5, "url": "https://www.yesstyle.com/en/jung-saem-mool-essential-skin-nuder-cushion/info.html/pid.1076543210" },
-      { "retailer": "Amazon US", "usd": 42.0, "url": "https://www.amazon.com/s?k=jung+saem+mool+essential+skin+nuder+cushion" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=jung+saem+mool+essential+skin+nuder+cushion",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Jung+Saem+Mool+Essential+Skin+Nuder",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -505,10 +1200,29 @@
     "subtone": "Autumn Warm Mute",
     "swatchHex": "#E8C7A9",
     "whyItFits": "Thin matte-velvet cushion that neutralizes redness on warm muted undertones all day.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 36.0, "url": "https://global.oliveyoung.com/display/search?query=Espoir+Be+Velvet+Cushion" },
-      { "retailer": "YesStyle", "usd": 27.9, "url": "https://www.yesstyle.com/en/espoir-pro-tailor-be-velvet-cover-cushion/info.html/pid.1114561234" },
-      { "retailer": "Amazon US", "usd": 31.5, "url": "https://www.amazon.com/s?k=espoir+be+velvet+cover+cushion+ivory" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=espoir+be+velvet+cover+cushion+ivory",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Espoir+Be+Velvet+Cushion",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified",
+        "url": null,
+        "visible": false,
+        "reason": "Unverified YesStyle PID; hidden due to prior mislink audit"
+      }
     ]
   },
   {
@@ -521,10 +1235,29 @@
     "subtone": "Autumn Warm Mute",
     "swatchHex": "#B8786C",
     "whyItFits": "Classical literary-inspired muted rose-apricot tint that melts into soft autumn undertones.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 17.0, "url": "https://global.oliveyoung.com/display/search?query=Dinto+Blur+Glowy+Lip+Tint" },
-      { "retailer": "YesStyle", "usd": 13.2, "url": "https://www.yesstyle.com/en/dinto-blur-glowy-lip-tint/info.html/pid.1115678901" },
-      { "retailer": "Amazon US", "usd": 15.9, "url": "https://www.amazon.com/s?k=dinto+blur+glowy+lip+tint+214" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=dinto+blur+glowy+lip+tint+214",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Dinto+Blur+Glowy+Lip+Tint",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -537,10 +1270,29 @@
     "subtone": "Summer Cool Mute",
     "swatchHex": "#C18D97",
     "whyItFits": "Transfer-proof hydro-matte mauve-beige tint famous in Korea for Summer Mute daily wear.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 13.0, "url": "https://global.oliveyoung.com/display/search?query=Etude+Fixing+Tint+Dusty+Beige" },
-      { "retailer": "YesStyle", "usd": 9.4, "url": "https://www.yesstyle.com/en/etude-fixing-tint/info.html/pid.1103456789" },
-      { "retailer": "Amazon US", "usd": 11.5, "url": "https://www.amazon.com/s?k=etude+fixing+tint+dusty+beige" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=etude+fixing+tint+dusty+beige",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Etude+Fixing+Tint+Dusty+Beige",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -553,10 +1305,29 @@
     "subtone": "Autumn Warm Mute",
     "swatchHex": "#B6736E",
     "whyItFits": "Soft MLBB fig-dust shade that bridges neutral-warm muted undertones without drying lips.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 13.0, "url": "https://global.oliveyoung.com/display/search?query=Etude+Fixing+Tint+Midnight+Mauve" },
-      { "retailer": "YesStyle", "usd": 9.4, "url": "https://www.yesstyle.com/en/etude-fixing-tint/info.html/pid.1103456789" },
-      { "retailer": "Amazon US", "usd": 11.5, "url": "https://www.amazon.com/s?k=etude+fixing+tint+midnight+mauve" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=etude+fixing+tint+midnight+mauve",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Etude+Fixing+Tint+Midnight+Mauve",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -569,10 +1340,29 @@
     "subtone": "Summer Cool Light",
     "swatchHex": "#E3AFC5",
     "whyItFits": "Pore-blurring cool lavender-pink blush that instantly cools yellow cast on Summer skin.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 12.0, "url": "https://global.oliveyoung.com/display/search?query=Romand+Better+Than+Cheek+Blueberry+Chip" },
-      { "retailer": "YesStyle", "usd": 8.6, "url": "https://www.yesstyle.com/en/romand-better-than-cheek/info.html/pid.1074567890" },
-      { "retailer": "Amazon US", "usd": 10.8, "url": "https://www.amazon.com/s?k=romand+better+than+cheek+blueberry+chip" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=romand+better+than+cheek+blueberry+chip",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Romand+Better+Than+Cheek+Blueberry+Chip",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -585,10 +1375,29 @@
     "subtone": "Summer Cool Mute",
     "swatchHex": "#CFA5B4",
     "whyItFits": "Muted dried-grape pastel blush calibrated for subtle, editorial Summer Mute shading.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 12.0, "url": "https://global.oliveyoung.com/display/search?query=Romand+Better+Than+Cheek+Vine+Nude" },
-      { "retailer": "YesStyle", "usd": 8.6, "url": "https://www.yesstyle.com/en/romand-better-than-cheek/info.html/pid.1074567890" },
-      { "retailer": "Amazon US", "usd": 10.8, "url": "https://www.amazon.com/s?k=romand+better+than+cheek+vine+nude" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=romand+better+than+cheek+vine+nude",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Romand+Better+Than+Cheek+Vine+Nude",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified",
+        "url": null,
+        "visible": false,
+        "reason": "Unverified YesStyle PID; hidden due to prior mislink audit"
+      }
     ]
   },
   {
@@ -601,10 +1410,38 @@
     "subtone": "Spring Warm Light",
     "swatchHex": "#E5A58E",
     "whyItFits": "Seongsu-dong viral syrup gloss in warm vanilla-apricot that creates 3D glass-lip volume.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 17.5, "url": "https://global.oliveyoung.com/display/search?query=fwee+3d+voluming+gloss+vanilla" },
-      { "retailer": "YesStyle", "usd": 14.2, "url": "https://www.yesstyle.com/en/fwee-3d-voluming-gloss/info.html/pid.1128901234" },
-      { "retailer": "Amazon US", "usd": 16.9, "url": "https://www.amazon.com/s?k=fwee+3d+voluming+gloss+vanilla" }
+    "links": [
+      {
+        "retailer": "fwee US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://fwee.us/products/3d-voluming-gloss?variant=45908932067477",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "fwee 3D Voluming Gloss — Vanilla 70%"
+      },
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=fwee+3d+voluming+gloss+vanilla",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=fwee+3d+voluming+gloss+vanilla",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -617,10 +1454,38 @@
     "subtone": "Winter Cool Deep",
     "swatchHex": "#8E2949",
     "whyItFits": "Deep blackcurrant berry syrup gloss that delivers high-contrast drama on Winter Deep lips.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 17.5, "url": "https://global.oliveyoung.com/display/search?query=fwee+3d+voluming+gloss+currant" },
-      { "retailer": "YesStyle", "usd": 14.2, "url": "https://www.yesstyle.com/en/fwee-3d-voluming-gloss/info.html/pid.1128901234" },
-      { "retailer": "Amazon US", "usd": 16.9, "url": "https://www.amazon.com/s?k=fwee+3d+voluming+gloss+currant" }
+    "links": [
+      {
+        "retailer": "fwee US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://fwee.us/products/3d-voluming-gloss?variant=45908931870869",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "fwee 3D Voluming Gloss — Currant 70%"
+      },
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=fwee+3d+voluming+gloss+currant",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=fwee+3d+voluming+gloss+currant",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -633,26 +1498,38 @@
     "subtone": "Autumn Warm Deep",
     "swatchHex": "#7A4B3A",
     "whyItFits": "Rich cocoa, espresso, and warm gold shimmer 9-pan palette crafted for Autumn Deep eyes.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 34.0, "url": "https://global.oliveyoung.com/display/search?query=Dasique+Chocolate+Fudge" },
-      { "retailer": "YesStyle", "usd": 25.4, "url": "https://www.yesstyle.com/en/dasique-shadow-palette/info.html/pid.1107654321" },
-      { "retailer": "Amazon US", "usd": 29.0, "url": "https://www.amazon.com/s?k=dasique+chocolate+fudge+shadow+palette" }
-    ]
-  },
-  {
-    "id": "kb-41",
-    "brand": "Dasique",
-    "name": "Shadow Palette",
-    "shade": "#13 Cool Blending",
-    "category": "Eye Palette",
-    "season": "Summer Cool",
-    "subtone": "Summer Cool Mute",
-    "swatchHex": "#B39AA8",
-    "whyItFits": "All-matte taupe, cool ash-pink, and soft mauve quad designed for effortless cool contour.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 34.0, "url": "https://global.oliveyoung.com/display/search?query=Dasique+Cool+Blending" },
-      { "retailer": "YesStyle", "usd": 25.4, "url": "https://www.yesstyle.com/en/dasique-shadow-palette/info.html/pid.1107654321" },
-      { "retailer": "Amazon US", "usd": 29.0, "url": "https://www.amazon.com/s?k=dasique+cool+blending+shadow+palette" }
+    "links": [
+      {
+        "retailer": "Dasique US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://dasique.com/products/eye-shadow-palette-chocolate-fudge",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "Dasique Eyeshadow Palette - 11 Chocolate Fudge"
+      },
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=dasique+chocolate+fudge+shadow+palette",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Dasique+Chocolate+Fudge",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_404",
+        "url": null,
+        "visible": false,
+        "reason": "Confirmed HTTP 404 in audit"
+      }
     ]
   },
   {
@@ -665,10 +1542,29 @@
     "subtone": "Autumn Warm Deep",
     "swatchHex": "#965845",
     "whyItFits": "Slim 8-pan roasted cinnamon and terracotta eye bar for travel-friendly warm looks.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 22.0, "url": "https://global.oliveyoung.com/display/search?query=Peripera+All+Take+Mood+Palette" },
-      { "retailer": "YesStyle", "usd": 16.5, "url": "https://www.yesstyle.com/en/peripera-all-take-mood-palette/info.html/pid.1095432109" },
-      { "retailer": "Amazon US", "usd": 18.9, "url": "https://www.amazon.com/s?k=peripera+all+take+mood+palette" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=peripera+all+take+mood+palette",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Peripera+All+Take+Mood+Palette",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -681,10 +1577,29 @@
     "subtone": "Autumn Warm Mute",
     "swatchHex": "#B06C5D",
     "whyItFits": "Jennie's signature luxury cinnamon-nude plumping gloss with mirror-like Seoul sheen.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 34.0, "url": "https://global.oliveyoung.com/display/search?query=Hera+Sensual+Nude+Gloss+Speechless" },
-      { "retailer": "YesStyle", "usd": 29.8, "url": "https://www.yesstyle.com/en/hera-sensual-nude-gloss/info.html/pid.1116543210" },
-      { "retailer": "Amazon US", "usd": 33.0, "url": "https://www.amazon.com/s?k=hera+sensual+nude+gloss+462+speechless" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=hera+sensual+nude+gloss+462+speechless",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Hera+Sensual+Nude+Gloss+Speechless",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified",
+        "url": null,
+        "visible": false,
+        "reason": "Unverified YesStyle PID; hidden due to prior mislink audit"
+      }
     ]
   },
   {
@@ -697,10 +1612,29 @@
     "subtone": "Winter Cool Deep",
     "swatchHex": "#8C2D47",
     "whyItFits": "Velvety cool burgundy-wine mousse that creates sharp couture focus on Winter skin.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 35.0, "url": "https://global.oliveyoung.com/display/search?query=Hera+Sensual+Powder+Matte+Liquid" },
-      { "retailer": "YesStyle", "usd": 30.2, "url": "https://www.yesstyle.com/en/hera-sensual-powder-matte-liquid/info.html/pid.1112345601" },
-      { "retailer": "Amazon US", "usd": 34.0, "url": "https://www.amazon.com/s?k=hera+sensual+powder+matte+liquid" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=hera+sensual+powder+matte+liquid",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Hera+Sensual+Powder+Matte+Liquid",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -713,10 +1647,29 @@
     "subtone": "Spring Warm Light",
     "swatchHex": "#EBABA4",
     "whyItFits": "Neutral-warm rosy peach powder blush that harmonizes effortlessly with light spring skin.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 19.0, "url": "https://global.oliveyoung.com/display/search?query=3CE+Face+Blush+Mono+Pink" },
-      { "retailer": "YesStyle", "usd": 14.9, "url": "https://www.yesstyle.com/en/3ce-mood-recipe-face-blush/info.html/pid.1066549876" },
-      { "retailer": "Amazon US", "usd": 17.5, "url": "https://www.amazon.com/s?k=3ce+face+blush+mono+pink" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=3ce+face+blush+mono+pink",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=3CE+Face+Blush+Mono+Pink",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -729,10 +1682,29 @@
     "subtone": "Winter Cool Deep",
     "swatchHex": "#B67C92",
     "whyItFits": "Sophisticated cool dusty-rose blush that adds sleek editorial structure to Winter cheeks.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 19.0, "url": "https://global.oliveyoung.com/display/search?query=3CE+Face+Blush+City+Mauve" },
-      { "retailer": "YesStyle", "usd": 14.9, "url": "https://www.yesstyle.com/en/3ce-mood-recipe-face-blush/info.html/pid.1066549876" },
-      { "retailer": "Amazon US", "usd": 17.5, "url": "https://www.amazon.com/s?k=3ce+face+blush+city+mauve" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=3ce+face+blush+city+mauve",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=3CE+Face+Blush+City+Mauve",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified",
+        "url": null,
+        "visible": false,
+        "reason": "Unverified YesStyle PID; hidden due to prior mislink audit"
+      }
     ]
   },
   {
@@ -745,10 +1717,38 @@
     "subtone": "Summer Cool Mute",
     "swatchHex": "#C77D92",
     "whyItFits": "Honey-like crystal glaze in wearable cool mauve that stays glossy without stickiness.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 16.0, "url": "https://global.oliveyoung.com/display/search?query=Clio+Crystal+Glam+Tint+Daily+Mauve" },
-      { "retailer": "YesStyle", "usd": 12.1, "url": "https://www.yesstyle.com/en/clio-crystal-glam-tint/info.html/pid.1121234567" },
-      { "retailer": "Amazon US", "usd": 14.5, "url": "https://www.amazon.com/s?k=clio+crystal+glam+tint+daily+mauve" }
+    "links": [
+      {
+        "retailer": "Club Clio US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://clubclio.shop/products/clio-crystal-glam-tint?variant=47257961398503",
+        "visible": true,
+        "verifiedAt": "2026-12-03",
+        "verifiedSpec": "CLIO Crystal Glam Tint — 006 Daily Mauve"
+      },
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=clio+crystal+glam+tint+daily+mauve",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Clio+Crystal+Glam+Tint+Daily+Mauve",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -761,10 +1761,29 @@
     "subtone": "Autumn Warm Mute",
     "swatchHex": "#BC786D",
     "whyItFits": "Water-to-velvet featherweight stain in soft autumn muhly rose-brown.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 15.0, "url": "https://global.oliveyoung.com/display/search?query=Wakemake+Water+Blurring+Fixing+Tint" },
-      { "retailer": "YesStyle", "usd": 11.4, "url": "https://www.yesstyle.com/en/wakemake-water-blurring-fixing-tint/info.html/pid.1113456789" },
-      { "retailer": "Amazon US", "usd": 13.8, "url": "https://www.amazon.com/s?k=wakemake+water+blurring+fixing+tint" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=wakemake+water+blurring+fixing+tint",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Wakemake+Water+Blurring+Fixing+Tint",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   },
   {
@@ -777,10 +1796,29 @@
     "subtone": "Winter Cool Bright",
     "swatchHex": "#F5F2F6",
     "whyItFits": "Transparent dew highlighter stick for crisp, glass-skin cheekbone shine on Winter skin.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 29.0, "url": "https://global.oliveyoung.com/display/search?query=Hince+True+Dimension+Radiance+Balm" },
-      { "retailer": "YesStyle", "usd": 23.4, "url": "https://www.yesstyle.com/en/hince-true-dimension-radiance-balm/info.html/pid.1108765432" },
-      { "retailer": "Amazon US", "usd": 27.0, "url": "https://www.amazon.com/s?k=hince+true+dimension+radiance+balm+clear" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=hince+true+dimension+radiance+balm+clear",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Hince+True+Dimension+Radiance+Balm",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified",
+        "url": null,
+        "visible": false,
+        "reason": "Unverified YesStyle PID; hidden due to prior mislink audit"
+      }
     ]
   },
   {
@@ -793,10 +1831,29 @@
     "subtone": "Spring Warm Bright",
     "swatchHex": "#F4DAC5",
     "whyItFits": "43% birch-sap vegan jelly cushion delivering fresh, bouncy radiance for Spring Bright skin.",
-    "prices": [
-      { "retailer": "Olive Young Global", "usd": 34.0, "url": "https://global.oliveyoung.com/display/search?query=Amuse+Dew+Jelly+Vegan+Cushion" },
-      { "retailer": "YesStyle", "usd": 26.8, "url": "https://www.yesstyle.com/en/amuse-dew-jelly-vegan-cushion/info.html/pid.1106543210" },
-      { "retailer": "Amazon US", "usd": 30.5, "url": "https://www.amazon.com/s?k=amuse+dew+jelly+vegan+cushion" }
+    "links": [
+      {
+        "retailer": "Amazon US",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://www.amazon.com/s?k=amuse+dew+jelly+vegan+cushion",
+        "visible": true
+      },
+      {
+        "retailer": "Olive Young Global",
+        "kind": "search",
+        "status": "verified_search",
+        "url": "https://global.oliveyoung.com/display/search?query=Amuse+Dew+Jelly+Vegan+Cushion",
+        "visible": true
+      },
+      {
+        "retailer": "YesStyle",
+        "kind": "product",
+        "status": "hidden_unverified_rate_limited",
+        "url": null,
+        "visible": false,
+        "reason": "HTTP 429 rate-limited; unverified (not classified as OK or 404)"
+      }
     ]
   }
 ]
