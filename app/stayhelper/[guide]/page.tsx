@@ -17,7 +17,7 @@ export function generateMetadata({ params }: PageProps): Metadata {
     return { title: 'Luxury Hotel Guide | StayHelper' };
   }
 
-  const canonical = `https://thestayhelper.com/stayhelper/${guide.slug}`;
+  const canonical = `https://www.thestayhelper.com/stayhelper/${guide.slug}`;
 
   return {
     title: guide.seoTitle,

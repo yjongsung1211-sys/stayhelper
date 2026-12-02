@@ -31,11 +31,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   if (host.includes('thestayhelper') || host.includes('stayhelper')) {
     return [
-      { url: 'https://thestayhelper.com', lastModified: now, changeFrequency: 'daily', priority: 1.0 },
-      { url: 'https://thestayhelper.com/stayhelper/best-luxury-hotels-kyoto', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
-      { url: 'https://thestayhelper.com/stayhelper/amalfi-coast-luxury-hotels-2026', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
-      { url: 'https://thestayhelper.com/stayhelper/maldives-overwater-villas-guide', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
-      { url: 'https://thestayhelper.com/stayhelper/luxury-hotel-vip-perks-guide', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
+      { url: 'https://www.thestayhelper.com', lastModified: now, changeFrequency: 'daily', priority: 1.0 },
+      { url: 'https://www.thestayhelper.com/stayhelper/best-luxury-hotels-kyoto', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
+      { url: 'https://www.thestayhelper.com/stayhelper/amalfi-coast-luxury-hotels-2026', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
+      { url: 'https://www.thestayhelper.com/stayhelper/maldives-overwater-villas-guide', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
+      { url: 'https://www.thestayhelper.com/stayhelper/luxury-hotel-vip-perks-guide', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     ];
   }
 

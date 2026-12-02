@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.thestayhelper.com"),
+  alternates: {
+    canonical: "https://www.thestayhelper.com",
+  },
   title: "StayHelper · The Private Luxury Stay Dossier & Master Reels",
   description:
     "Curated editorial collection of the world's most extraordinary 5-star sanctuaries and pavilions. Direct reservation with verified VIP perks via Fora Reserve.",
@@ -49,7 +52,7 @@ const stayJsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "StayHelper",
-  url: "https://thestayhelper.com",
+  url: "https://www.thestayhelper.com",
   applicationCategory: "TravelApplication",
   operatingSystem: "Web",
   description: "Curated editorial collection of the world's finest 5-star luxury sanctuaries with verified VIP perks.",
