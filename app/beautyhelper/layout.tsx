@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'BeautyHelper — Free 12-Season K-Beauty Shade Finder',
+  title: 'BeautyHelper — Find Korean Makeup Shades That Suit You',
   description:
-    'Match your exact 12-season Seoul personal color to curated K-Beauty lip tints, cushions, blushes, and eye palettes—100% free forever.',
+    'Choose your color season to see matching Korean lip tints, blushes, eyeshadows, and cushions—or browse all curated K-Beauty shades without knowing your season. 100% free.',
 };
 
 const jsonLd = {
@@ -15,7 +15,7 @@ const jsonLd = {
   operatingSystem: 'Web',
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   description:
-    '100% free 12-season K-Beauty shade finder matching Korean makeup shades to 12-season personal color undertones.',
+    'Free K-Beauty shade finder to browse Korean lip tints, blushes, eyeshadows, and cushions by color season or without knowing your season.',
 };
 
 export default function BeautyHelperLayout({ children }: { children: React.ReactNode }) {
