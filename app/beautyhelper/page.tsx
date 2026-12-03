@@ -16,7 +16,7 @@ function track(target: Window & { dataLayer?: IArguments[] }, id: string, retail
     if (target.localStorage.getItem('beautyhelper.analytics') !== 'granted') return false;
     const doc = target.document;
     const queue = target.dataLayer ??= [];
-    function tag(..._args: unknown[]) { queue.push(arguments); }
+    const tag = function (..._args: unknown[]) { queue.push(arguments); };
     if (!doc.getElementById('beautyhelper-ga')) {
       const script = doc.createElement('script');
       script.id = 'beautyhelper-ga';
