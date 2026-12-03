@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import productsData from '@/data/beautyhelper_products.json';
 import {
@@ -9,6 +9,28 @@ import {
   getVisibleRetailerLinks,
 } from '@/lib/beautyhelper';
 
+function track(target: Window & { dataLayer?: IArguments[] }, id: string, retailer: string, kind: string, sku: string) {
+  const seller = retailer === 'Amazon US' ? 'amazon_us' : retailer === 'Olive Young Global' ? 'olive_young_global' : undefined;
+  if (typeof seller !== 'string' || !/^G-[A-Z0-9]+$/.test(id) || !/^(product|search)$/.test(kind) || !/^[a-zA-Z0-9_-]{1,70}$/.test(sku)) return false;
+  try {
+    if (target.localStorage.getItem('beautyhelper.analytics') !== 'granted') return false;
+    const doc = target.document;
+    const queue = target.dataLayer ??= [];
+    function tag(..._args: unknown[]) { queue.push(arguments); }
+    if (!doc.getElementById('beautyhelper-ga')) {
+      const script = doc.createElement('script');
+      script.id = 'beautyhelper-ga';
+      script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id);
+      tag('js', new Date());
+      tag('config', id, { send_page_view: false, allow_google_signals: false, allow_ad_personalization_signals: false });
+      doc.head.appendChild(script);
+    }
+    tag('event', 'beauty_retailer_click', { send_to: id, page_location: 'https://personalcolorhelper.com/beautyhelper', page_referrer: '', retailer: seller, link_kind: kind, sku_id: sku });
+    return true;
+  } catch { return false; }
+}
+
 const PRODUCTS: BeautyProduct[] = productsData as BeautyProduct[];
 const SEASONS = ['All', 'Spring Warm', 'Summer Cool', 'Autumn Warm', 'Winter Cool'] as const;
 
@@ -16,6 +38,17 @@ export default function BeautyHelperPage() {
   const [selectedSeason, setSelectedSeason] = useState<string>('All');
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [query, setQuery] = useState<string>('');
+  const rawAnalyticsId = process.env.NEXT_PUBLIC_BEAUTY_GA_ID ?? '';
+  const analyticsId = /^G-[A-Z0-9]+$/.test(rawAnalyticsId) ? rawAnalyticsId : '';
+  const [analyticsEnabled, setAnalyticsEnabled] = useState(false);
+  useEffect(() => {
+    if (!analyticsId) return;
+    try {
+      const enabled = window.localStorage.getItem('beautyhelper.analytics') === 'granted';
+      Object.assign(window, { ['ga-disable-' + analyticsId]: !enabled });
+      setAnalyticsEnabled(enabled);
+    } catch { /* Analytics stays off. */ }
+  }, [analyticsId]);
 
   // Dynamic DB aggregation (Zero phantom counts)
   const categories = useMemo(() => {
@@ -85,7 +118,19 @@ export default function BeautyHelperPage() {
             by your 12-season undertone and jump to verified product pages or retailer search.
           </p>
 
-          {/* Season Filter Bar */}
+          {analyticsId && <label className="mb-3 inline-flex items-center gap-2 text-xs text-neutral-600">
+          <input type="checkbox" checked={analyticsEnabled} onChange={(event) => {
+            const enabled = event.currentTarget.checked;
+            try {
+              window.localStorage.setItem('beautyhelper.analytics', enabled ? 'granted' : 'denied');
+              Object.assign(window, { ['ga-disable-' + analyticsId]: !enabled });
+              setAnalyticsEnabled(enabled);
+            } catch { setAnalyticsEnabled(false); }
+          }} />
+          Allow optional retailer-click analytics (Google Analytics)
+        </label>}
+
+        {/* Season Filter Bar */}
           <div className="mt-8 flex flex-wrap items-center gap-2">
             {SEASONS.map((season) => {
               const active = selectedSeason === season;
@@ -195,6 +240,8 @@ export default function BeautyHelperPage() {
                           <a
                             key={`${link.retailer}-${link.kind}`}
                             href={link.url as string}
+                            onClick={() => { track(window, analyticsId, link.retailer, link.kind, item.id); }}
+                            onAuxClick={(event) => { if (event.button === 1) track(window, analyticsId, link.retailer, link.kind, item.id); }}
                             target="_blank"
                             rel="noopener noreferrer"
                             className={`flex items-center justify-between rounded-xl px-3 py-2 text-xs transition ${
@@ -215,6 +262,8 @@ export default function BeautyHelperPage() {
                         <a
                           key={`${link.retailer}-${link.kind}`}
                           href={link.url as string}
+                          onClick={() => { track(window, analyticsId, link.retailer, link.kind, item.id); }}
+                          onAuxClick={(event) => { if (event.button === 1) track(window, analyticsId, link.retailer, link.kind, item.id); }}
                           target="_blank"
                           rel="noopener noreferrer"
                           className="flex items-center justify-between rounded-xl border border-neutral-200 bg-neutral-50 px-3 py-2 text-xs text-neutral-700 transition hover:border-neutral-400 hover:bg-white"
