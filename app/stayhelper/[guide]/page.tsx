@@ -70,7 +70,7 @@ export default function StayHelperGuidePage({ params }: PageProps) {
             href="/stayhelper"
             className="rounded-full bg-[#0F172A] px-4 py-2 text-xs font-semibold text-white transition hover:bg-slate-800"
           >
-            Let&apos;s Book Your Stay &#8599;
+            Explore &amp; Request VIP Consultation &#8599;
           </Link>
         </div>
       </header>
@@ -92,7 +92,7 @@ export default function StayHelperGuidePage({ params }: PageProps) {
               href="/stayhelper"
               className="rounded-full bg-[#0F172A] px-6 py-3 text-sm font-semibold text-white transition hover:bg-slate-800"
             >
-              Let&apos;s Book Your Stay &#8599;
+              Explore &amp; Request VIP Consultation &#8599;
             </Link>
           </div>
         </div>
@@ -132,7 +132,7 @@ export default function StayHelperGuidePage({ params }: PageProps) {
               href="/stayhelper"
               className="rounded-full bg-white px-6 py-3 text-sm font-semibold text-[#0F172A] transition hover:bg-slate-100"
             >
-              Let&apos;s Book Your Stay &#8599;
+              Explore &amp; Request VIP Consultation &#8599;
             </Link>
           </div>
         </section>

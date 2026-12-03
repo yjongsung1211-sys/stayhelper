@@ -53,8 +53,8 @@ const UI_TEXT = {
     cameraBtn: "카메라 촬영",
     cameraShootBtn: "지금 찰칵 촬영!",
     cameraGuide: "원 안에 얼굴을 맞춰주세요",
-    presetTitle: "사계절 4대 대표 모델 1초 즉시 체험 (무료):",
-    presetSub: "클릭 즉시 결과 진단",
+    presetTitle: "사계절 4대 샘플 모델 미리보기 (무료 데모 · 내 개인 진단 아님):",
+    presetSub: "샘플 드레이핑 미리보기",
     drapingTitle: "인터랙티브 가상 드레이핑 (Virtual Draping)",
     drapingDesc: "실제 퍼스널컬러 진단실처럼 얼굴 아래에 천(Drape)을 실시간으로 대보며 안색이 화사해지는지 확인하세요.",
     splitToggle: "웜 vs 쿨 반반 비교",
@@ -490,8 +490,8 @@ const UI_TEXT = {
     cameraBtn: "カメラで撮影",
     cameraShootBtn: "今すぐ撮影！",
     cameraGuide: "円の中にお顔を合わせてください",
-    presetTitle: "4シーズン代表モデル 1秒即時診断 (無料):",
-    presetSub: "クリックですぐに結果を表示",
+    presetTitle: "4シーズンサンプルモデル試着プレビュー (無料デモ・ご本人の診断ではありません):",
+    presetSub: "サンプルドレープを見る",
     drapingTitle: "インタラクティブ・バーチャルドレープ (Virtual Draping)",
     drapingDesc: "実際のパーソナルカラーサロンのように、お顔の下に診断布（ドレープ）をリアルタイムで当てて顔色の変化を体験できます。",
     splitToggle: "イエベ vs ブルベ 半々比較",
@@ -531,7 +531,7 @@ const UI_TEXT = {
     eyeTitle: "👁️ 陰影アイシャドウパレット",
     lockTitle: "あなただけの12タイプ精密診断書＆神リップ処方箋",
     lockDesc: "お顔写真に基づき、ベストカラー5選・苦手カラー・似合うデパコス神リップ3選の分析が完了しました。わずか $1 ですぐにロック解除できます！",
-    unlockBtn: "150円で結果を今すぐ見る (PayPal / カード)",
+    unlockBtn: "$1で結果を今すぐ見る (PayPal / カード)",
     modalTitle: "1回精密診断レポートの決済",
     modalSubtitle: "登録された写真の12タイプ詳細診断書＆パーソナル処方箋をわずか $1 で即時閲覧できます。",
     singlePlanTag: "1回即時アクセス",
@@ -1720,7 +1720,8 @@ export default function ColorHelperPage() {
   // ── 결제 승인 & 1회 정밀 진단서 즉시 해금 처리 ──────────────────
   const executePayment = async (planType: "single" | "triple", details?: any) => {
     setPaymentProcessing(true);
-    const amount = planType === "single" ? (lang === "ja" ? 120 : lang === "en" ? 0.79 : 1000) : (lang === "ja" ? 280 : lang === "en" ? 1.89 : 2500);
+    const amount = 1;
+    const currency = "USD";
 
     try {
       const res = await fetch("/api/checkout/colorhelper", {
@@ -1730,7 +1731,7 @@ export default function ColorHelperPage() {
           orderId: details?.id || `PAYPAL_${Date.now()}`,
           payerEmail: details?.payer?.email_address || "guest@personalcolorhelper.com",
           amount,
-          currency: lang === "ja" ? "JPY" : lang === "en" ? "USD" : "KRW",
+          currency,
           ticketType: planType,
           paymentMethod: "paypal",
         }),
@@ -2011,7 +2012,7 @@ export default function ColorHelperPage() {
       </header>
 
       {/* ── STEP 1: 사진 등록 & 1초 프리셋 모델 선택 ──────────────── */}
-      <section className="relative bg-[linear-gradient(145deg,#FFFFFF_0%,#FFFAF7_58%,#FFF2EA_100%)] rounded-3xl p-4 sm:p-7 lg:p-8 shadow-[0_18px_48px_rgba(103,64,49,0.10)] border border-[#F2D9D0] mb-8 overflow-hidden max-w-full box-border">
+      <section id="portrait-upload-section" className="relative bg-[linear-gradient(145deg,#FFFFFF_0%,#FFFAF7_58%,#FFF2EA_100%)] rounded-3xl p-4 sm:p-7 lg:p-8 shadow-[0_18px_48px_rgba(103,64,49,0.10)] border border-[#F2D9D0] mb-8 overflow-hidden max-w-full box-border">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 sm:gap-6 mb-7 pb-6 border-b border-gray-100">
           <div className="flex items-center gap-3.5 sm:gap-4 min-w-0">
             <div className="w-11 h-11 sm:w-13 sm:h-13 rounded-2xl bg-gradient-to-tr from-amber-100 to-[#E07A5F]/20 text-[#E07A5F] flex items-center justify-center shadow-inner flex-shrink-0">
@@ -2225,6 +2226,15 @@ export default function ColorHelperPage() {
 
       {hasStartedDiagnosis && (
         <div id="interactive-comparison-section" className="mb-10 p-5 sm:p-8 rounded-3xl bg-gradient-to-b from-purple-50/50 via-white to-gray-50 border border-purple-100 shadow-xl animate-fade-in">
+        {!isCustomPhoto && (
+          <div className="mb-5 rounded-2xl border border-amber-300 bg-amber-50 px-4 py-3 text-center text-xs font-semibold text-amber-950">
+            {lang === "ko"
+              ? "샘플 모델 데모 미리보기 — 회원님의 개인 진단 결과가 아닙니다. 본인 사진으로 $1 개인 진단 리포트를 이용하려면 위에서 사진을 업로드해 주세요."
+              : lang === "ja"
+              ? "サンプルモデルのデモ試着です — ご本人の診断結果ではありません。$1の個人診断レポートは上部の写真アップロード後にご利用いただけます。"
+              : "Sample Model Demo Preview — Not Your Personal Diagnosis. Upload your own photo above before purchasing a $1 personal report."}
+          </div>
+        )}
         {/* Stepper Dots (1 ~ 5) */}
         <div className="flex items-center justify-center gap-2 mb-6">
           {[1, 2, 3, 4, 5].map((stepNum) => (
@@ -2291,7 +2301,7 @@ export default function ColorHelperPage() {
                     <div className="absolute inset-x-0 bottom-4 pointer-events-none flex items-center justify-center z-20">
                       <span className="bg-black/75 text-emerald-400 text-[10px] font-black px-3 py-1 rounded-full border border-emerald-500/40 backdrop-blur-md shadow-lg flex items-center gap-1.5">
                         <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping" />
-                        AI FACIAL LANDMARKS DETECTED (100% FIT)
+                        {isCustomPhoto ? "AI FACIAL LANDMARKS DETECTED (100% FIT)" : "SAMPLE MODEL DEMO · NOT YOUR PHOTO"}
                       </span>
                     </div>
                   </div>
@@ -2566,6 +2576,33 @@ export default function ColorHelperPage() {
               <span>{comparisonStep === 1 ? t.step1Btn : t.step2Btn}</span>
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </button>
+          ) : !isCustomPhoto ? (
+            <div className="w-full max-w-[360px] text-center space-y-2">
+              <button
+                type="button"
+                onClick={() => {
+                  const el = document.getElementById("portrait-upload-section");
+                  if (el) el.scrollIntoView({ behavior: "smooth" });
+                }}
+                className="w-full py-4 px-4 rounded-2xl bg-gradient-to-r from-[#FF6B6B] to-[#FF8C00] hover:from-[#F45B61] hover:to-[#F47A00] text-white font-black text-sm shadow-xl transition flex items-center justify-center gap-2 cursor-pointer"
+              >
+                <Upload className="w-4 h-4" />
+                <span>
+                  {lang === "ko"
+                    ? "내 사진 올리고 $1 개인 진단 시작하기"
+                    : lang === "ja"
+                    ? "ご自身の写真をアップして$1個人診断へ"
+                    : "Upload Your Photo for $1 Personal Report"}
+                </span>
+              </button>
+              <p className="text-[11px] text-gray-500 leading-relaxed">
+                {lang === "ko"
+                  ? "프리셋 모델 체험은 샘플 데모입니다. 내 얼굴 사진을 등록해야 $1 개인 리포트 결제가 활성화됩니다."
+                  : lang === "ja"
+                  ? "プリセットはサンプル試着デモです。ご自身の写真をアップロードすると$1個人レポート決済が有効になります。"
+                  : "Preset previews are demo-only. Upload your own photo before purchasing the $1 personal report."}
+              </p>
+            </div>
           ) : !isUnlocked ? (
             <button
               onClick={() => setIsPayModalOpen(true)}
@@ -3142,7 +3179,29 @@ export default function ColorHelperPage() {
               </div>
             </div>
 
-            {/* 공식 페이팔 100% 라이브 결제 버튼 영역 (Sandbox 오류 원천 차단) */}
+            {/* 공식 페이팔 100% 라이브 결제 버튼 영역 (사진 미업로드 시 차단) */}
+            {!isCustomPhoto ? (
+              <div className="mb-4 rounded-2xl border border-amber-300 bg-amber-50 p-4 text-center space-y-3">
+                <p className="text-xs font-semibold text-amber-950 leading-relaxed">
+                  {lang === "ko"
+                    ? "샘플 프리셋 상태에서는 결제를 진행하지 않습니다. 먼저 본인 사진을 업로드해 주세요."
+                    : lang === "ja"
+                    ? "サンプルプリセットのままでは決済できません。先にご自身の写真をアップロードしてください。"
+                    : "Preset previews are demo-only. Please upload your own portrait photo before completing the $1 personal report checkout."}
+                </p>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setIsPayModalOpen(false);
+                    const el = document.getElementById("portrait-upload-section");
+                    if (el) el.scrollIntoView({ behavior: "smooth" });
+                  }}
+                  className="w-full py-3 rounded-xl bg-[#0F172A] text-white font-bold text-xs cursor-pointer"
+                >
+                  {lang === "ko" ? "사진 업로드하러 가기" : lang === "ja" ? "写真アップロードへ戻る" : "Upload My Portrait First"}
+                </button>
+              </div>
+            ) : (
             <div className="mb-4 space-y-2.5">
               <div className="flex items-center justify-between text-[11px] text-gray-500 font-medium px-1">
                 <span>{lang === "ko" ? "공식 페이팔 & 글로벌 카드 결제" : lang === "ja" ? "公式PayPal＆クレジットカード決済" : "Official PayPal & Card Checkout"}</span>
@@ -3211,6 +3270,7 @@ export default function ColorHelperPage() {
                 </button>
               </div>
             </div>
+            )}
 
 
 

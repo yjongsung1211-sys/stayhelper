@@ -108,7 +108,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "Good American",
         "price": 229,
         "retailer": "Shopbop",
-        "buyUrl": "https://www.shopbop.com/essential-suiting-belted-blazer-good/vp/v=1/1533639687.htm",
+        "buyUrl": "",
         "kStyleTip": "Slightly oversized shoulders frame the neckline with architectural poise."
       },
       {
@@ -244,7 +244,7 @@ const MASTER_EDITORIAL_LOOKS: EditorialMasterLook[] = [
         "brand": "STAUD",
         "price": 285,
         "retailer": "Shopbop",
-        "buyUrl": "https://www.shopbop.com/harlow-bag-staud/vp/v=1/1550755117.htm",
+        "buyUrl": "",
         "kStyleTip": "Geometric hardware acts as wearable jewelry."
       }
     ]

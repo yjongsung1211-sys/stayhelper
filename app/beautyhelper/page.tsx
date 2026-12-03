@@ -64,7 +64,7 @@ export default function BeautyHelperPage() {
               href="/colorhelper"
               className="rounded-full border border-neutral-900 bg-neutral-900 px-3.5 py-1.5 text-xs font-semibold text-white transition hover:bg-neutral-800"
             >
-              Free 12-Season Color Test &rarr;
+              Free Color Drape Preview &rarr;
             </Link>
           </div>
         </div>
@@ -259,7 +259,7 @@ export default function BeautyHelperPage() {
               className="group rounded-2xl border border-neutral-200 bg-neutral-50/70 p-5 transition hover:border-neutral-900 hover:bg-white"
             >
               <span className="text-[10px] font-bold uppercase tracking-wider text-neutral-400">
-                100% FREE WEB TOOL
+                FREE PREVIEW &middot; $1 FULL REPORT
               </span>
               <h4 className="mt-1.5 text-sm font-bold text-neutral-950 group-hover:underline">
                 PersonalColorHelper &rarr;
@@ -310,13 +310,13 @@ export default function BeautyHelperPage() {
               className="group rounded-2xl border border-neutral-200 bg-neutral-50/70 p-5 transition hover:border-neutral-900 hover:bg-white"
             >
               <span className="text-[10px] font-bold uppercase tracking-wider text-neutral-400">
-                4K LUXURY HOTEL VIP PERKS
+                LUXURY STAY CONSULTATIONS
               </span>
               <h4 className="mt-1.5 text-sm font-bold text-neutral-950 group-hover:underline">
                 StayHelper &rarr;
               </h4>
               <p className="mt-1.5 text-xs leading-relaxed text-neutral-600">
-                Compare complimentary room upgrades and $100–$200 VIP credits at Aman &amp; Four Seasons.
+                Explore 5-star sanctuaries and request Fora Travel stay consultations (rates &amp; perks confirmed upon inquiry).
               </p>
             </a>
           </div>

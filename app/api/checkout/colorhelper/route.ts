@@ -8,9 +8,9 @@ export async function POST(request: NextRequest) {
     const {
       orderId,
       payerEmail,
-      amount = 1000,
-      currency = "KRW",
-      ticketType = "single", // "single" (1회 1,000원) | "triple" (3회 2,500원)
+      amount = 1,
+      currency = "USD",
+      ticketType = "single", // "single" ($1 USD 1-time report) | "triple"
       paymentMethod = "paypal",
     } = body;
 

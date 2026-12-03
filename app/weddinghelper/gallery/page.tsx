@@ -443,13 +443,22 @@ function GalleryContent() {
       const res = await fetch(`/api/weddinghelper/member?email=${encodeURIComponent(email)}`);
       const data = await res.json();
       if (data?.isVip) {
-        const vipRecord = { email, isVip: true, plan: data.plan || ('grand' as const) };
+        const resolvedPlan = data.plan || ('grand' as const);
+        const vipRecord = {
+          email,
+          isVip: true,
+          plan: resolvedPlan,
+          selectedTheme: data.selectedTheme,
+        };
         setUser(vipRecord);
         localStorage.setItem('weddinghelper_user', JSON.stringify(vipRecord));
+        if (resolvedPlan === 'classic' && data.selectedTheme) {
+          setActiveTab(data.selectedTheme);
+        }
         setIsCheckoutOpen(false);
         showToast('🎉 VIP Pass Restored successfully! Welcome back.');
       } else {
-        alert('No active $19 VIP Pass found for this email. Please complete payment via PayPal to unlock.');
+        alert('No active VIP Pass ($15 Classic / $29 Grand VIP) found for this email. Please complete payment via PayPal to unlock.');
       }
     } catch (err) {
       alert('Verification error. Please check your internet connection.');
@@ -494,7 +503,7 @@ function GalleryContent() {
         localStorage.removeItem('weddinghelper_user');
         setUser(null);
         setIsCheckoutOpen(true);
-        showToast('🔒 $19 VIP Pass required. Please complete payment via PayPal.');
+        showToast('🔒 VIP Pass ($15 Classic / $29 Grand VIP) required. Please complete payment via PayPal.');
         return;
       }
 
@@ -542,7 +551,7 @@ function GalleryContent() {
     }
 
     const targetScenes = WEDDING_240_SCENES.filter(
-      (s) => activeTab === 'all' || s.themeId === activeTab
+      (s) => (effectiveTab === 'all' && !isClassicPlan) || s.themeId === effectiveTab
     );
     if (targetScenes.length === 0) return;
 
@@ -584,7 +593,7 @@ function GalleryContent() {
           localStorage.removeItem('weddinghelper_user');
           setUser(null);
           setIsCheckoutOpen(true);
-          showToast('🔒 $19 VIP Pass required. Please complete payment via PayPal.');
+          showToast('🔒 VIP Pass ($15 Classic / $29 Grand VIP) required. Please complete payment via PayPal.');
           break;
         }
 
@@ -805,8 +814,8 @@ function GalleryContent() {
             {isUnlocked ? (
               <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#C5A059]/20 border border-[#C5A059]/40 text-[#EAD8B1] text-xs font-bold uppercase tracking-wider">
                 <Gem className="w-3.5 h-3.5 text-[#C5A059]" />
-                <span className="hidden sm:inline">VIP All-Access Active</span>
-                <span className="sm:hidden">VIP</span>
+                <span className="hidden sm:inline">{isClassicPlan ? 'Classic Pass Active' : 'Grand VIP All-Access Active'}</span>
+                <span className="sm:hidden">{isClassicPlan ? 'Classic' : 'VIP'}</span>
               </div>
             ) : (
               <button
@@ -833,7 +842,7 @@ function GalleryContent() {
               ) : (
                 <>
                   <Download className="w-4 h-4 text-[#C5A059]" />
-                  <span className="hidden sm:inline">Download All 240 (ZIP)</span>
+                  <span className="hidden sm:inline">{isClassicPlan ? 'Download 20 Photos (ZIP)' : 'Download All 240 (ZIP)'}</span>
                   <span className="sm:hidden">ZIP</span>
                 </>
               )}

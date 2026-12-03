@@ -130,7 +130,12 @@ export default function WeddingHelperPage() {
               .then((res) => res.json())
               .then((data) => {
                 if (data?.isVip) {
-                  setUser({ email: parsed.email, isVip: true, plan: data.plan || 'grand' });
+                  setUser({
+                    email: parsed.email,
+                    isVip: true,
+                    plan: data.plan || 'grand',
+                    selectedTheme: data.selectedTheme || parsed.selectedTheme,
+                  });
                 } else {
                   localStorage.removeItem('weddinghelper_user');
                   setUser(null);
@@ -592,6 +597,8 @@ export default function WeddingHelperPage() {
     }
 
     // If already VIP: Create server order and navigate
+    const resolvedPlan = user?.plan === 'classic' ? 'classic' : 'grand';
+    const targetTheme = resolvedPlan === 'classic' ? (user?.selectedTheme || 'theme_01_bali') : 'theme_01_bali';
     let orderIdParam = '';
     try {
       const orderRes = await fetch('/api/weddinghelper/order', {
@@ -599,8 +606,8 @@ export default function WeddingHelperPage() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           email: user.email,
-          plan: 'grand',
-          selectedTheme: 'theme_01_bali',
+          plan: resolvedPlan,
+          selectedTheme: targetTheme,
           proportions: { groomHeight, groomWeight, brideHeight, brideWeight },
           clientImages: imagesToUse,
         }),
@@ -611,7 +618,7 @@ export default function WeddingHelperPage() {
       }
     } catch (e) {}
 
-    router.push(`/weddinghelper/gallery?dest=theme_01_bali&autoSynthesize=true${orderIdParam}`);
+    router.push(`/weddinghelper/gallery?dest=${targetTheme}&autoSynthesize=true${orderIdParam}`);
   };
 
   // Handle VIP Activation with verified PayPal Email & Transaction ID
@@ -706,7 +713,12 @@ export default function WeddingHelperPage() {
       const res = await fetch(`/api/weddinghelper/member?email=${encodeURIComponent(email)}`);
       const data = await res.json();
       if (data?.isVip) {
-        const vipRecord = { email, isVip: true, plan: data.plan || ('grand' as const) };
+        const vipRecord = {
+          email,
+          isVip: true,
+          plan: data.plan || ('grand' as const),
+          selectedTheme: data.selectedTheme,
+        };
         setUser(vipRecord);
         localStorage.setItem('weddinghelper_user', JSON.stringify(vipRecord));
         setIsCheckoutOpen(false);
