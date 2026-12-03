@@ -1,0 +1,17 @@
+.next/
+node_modules/
+out/
+public/
+remotion_studio/
+android/
+enterprise/
+youtube_paper_studio/
+scripts/
+scratch/
+tools/
+auditor/
+blender_bridge/
+src/
+*.bak*
+verify_*.js
+run_night_inspection.js
