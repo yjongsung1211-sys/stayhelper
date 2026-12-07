@@ -10,7 +10,14 @@ import {
 } from '@/lib/beautyhelper';
 
 function track(target: Window & { dataLayer?: IArguments[] }, id: string, retailer: string, kind: string, sku: string) {
-  const seller = retailer === 'Amazon US' ? 'amazon_us' : retailer === 'Olive Young Global' ? 'olive_young_global' : undefined;
+  const seller =
+    retailer === 'Amazon US'
+      ? 'amazon_us'
+      : retailer === 'Olive Young US'
+        ? 'olive_young_us'
+        : retailer === 'Olive Young Global'
+          ? 'olive_young_global'
+          : undefined;
   if (typeof seller !== 'string' || !/^G-[A-Z0-9]+$/.test(id) || !/^(product|search)$/.test(kind) || !/^[a-zA-Z0-9_-]{1,70}$/.test(sku)) return false;
   try {
     if (target.localStorage.getItem('beautyhelper.analytics') !== 'granted') return false;

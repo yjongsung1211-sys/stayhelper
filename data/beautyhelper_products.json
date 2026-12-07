@@ -20,12 +20,13 @@
         "verifiedSpec": "rom&nd Juicy Lasting Tint #22 Pomelo Skin (5.5g / 0.2 oz)"
       },
       {
-        "retailer": "Olive Young Global",
+        "retailer": "Olive Young US",
         "kind": "product",
-        "status": "hidden_invalid_redirect",
-        "url": null,
-        "visible": false,
-        "reason": "Redirected to partner/gate?url=null"
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA66355696",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[25colors] rom&nd The Juicy Lasting Tint 0.12 oz.(3.5g)"
       },
       {
         "retailer": "YesStyle",
@@ -56,11 +57,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Peripera+Ink+Mood+Glowy+Tint",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA15554105",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[20colors] PERIPERA Mood Glowy Tint 0.14 oz.(4g)"
       },
       {
         "retailer": "YesStyle",
@@ -93,11 +96,12 @@
         "verifiedSpec": "[Hera] Black Cushion 15g+15g(Refill) #21N1 Vanilla"
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Hera+Black+Cushion",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "hidden_unverified",
+        "url": null,
+        "visible": false,
+        "reason": "Not carried in stock on Olive Young US (us.oliveyoung.com); legacy Olive Young Global search removed due to blank results and no US shipping"
       },
       {
         "retailer": "YesStyle",
@@ -137,11 +141,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Dasique+Milk+Latte",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA50161155",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[10colors] dasique Shadow Palette"
       },
       {
         "retailer": "YesStyle",
@@ -174,11 +180,13 @@
         "verifiedSpec": "rom&nd Juicy Lasting Tint #25 Bare Grape (5.5g / 0.2 oz)"
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=romand+bare+grape",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA66355696",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[25colors] rom&nd The Juicy Lasting Tint 0.12 oz.(3.5g)"
       },
       {
         "retailer": "YesStyle",
@@ -218,11 +226,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=fwee+pudding+pot",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA88174791",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[35colors] fwee Lip&cheek Blurry Pudding Pot 0.17 oz.(5g)"
       },
       {
         "retailer": "YesStyle",
@@ -262,11 +272,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Clio+Kill+Cover+Mesh+Glow",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA65059038",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[5shades] CLIO Kill Cover Mesh Glow Essential Cushion 0.52 oz.(15g)"
       },
       {
         "retailer": "YesStyle",
@@ -306,11 +318,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Dasique+Cool+Blending",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA50161155",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[10colors] dasique Shadow Palette"
       },
       {
         "retailer": "YesStyle",
@@ -343,11 +357,13 @@
         "verifiedSpec": "rom&nd Juicy Lasting Tint #23 Nucadamia (0.18oz)"
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=romand+nucadamia",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA66355696",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[25colors] rom&nd The Juicy Lasting Tint 0.12 oz.(3.5g)"
       },
       {
         "retailer": "YesStyle",
@@ -378,11 +394,12 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=3CE+Rose+Beige",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "hidden_unverified",
+        "url": null,
+        "visible": false,
+        "reason": "Not carried in stock on Olive Young US (us.oliveyoung.com); legacy Olive Young Global search removed due to blank results and no US shipping"
       },
       {
         "retailer": "YesStyle",
@@ -413,11 +430,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Espoir+Be+Velvet+Cushion",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA79593396",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[31shades] espoir Be Velvet Cover Cushion 0.46 oz.(13g)"
       },
       {
         "retailer": "YesStyle",
@@ -448,11 +467,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Clio+Pro+Eye+Palette+Air",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA52271115",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[5colors] CLIO Pro Eye Palette Air 0.25 oz.(7g)"
       },
       {
         "retailer": "YesStyle",
@@ -483,11 +504,12 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=romand+glasting+water+tint",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "hidden_unverified",
+        "url": null,
+        "visible": false,
+        "reason": "Not carried in stock on Olive Young US (us.oliveyoung.com); legacy Olive Young Global search removed due to blank results and no US shipping"
       },
       {
         "retailer": "YesStyle",
@@ -527,11 +549,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=fwee+pudding+pot",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA88174791",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[35colors] fwee Lip&cheek Blurry Pudding Pot 0.17 oz.(5g)"
       },
       {
         "retailer": "YesStyle",
@@ -562,11 +586,12 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Laneige+Neo+Cushion+Matte",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "hidden_unverified",
+        "url": null,
+        "visible": false,
+        "reason": "Not carried in stock on Olive Young US (us.oliveyoung.com); legacy Olive Young Global search removed due to blank results and no US shipping"
       },
       {
         "retailer": "YesStyle",
@@ -597,11 +622,12 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Wakemake+Lavender+Blurring",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "hidden_unverified",
+        "url": null,
+        "visible": false,
+        "reason": "Not carried in stock on Olive Young US (us.oliveyoung.com); legacy Olive Young Global search removed due to blank results and no US shipping"
       },
       {
         "retailer": "YesStyle",
@@ -641,11 +667,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=TIRTIR+Mask+Fit+Red+Cushion",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA40448254",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[20shades] TIRTIR Mask Fit Red Cushion 0.63 oz.(18g)"
       },
       {
         "retailer": "YesStyle",
@@ -685,11 +713,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=fwee+pudding+pot+my",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA88174791",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[35colors] fwee Lip&cheek Blurry Pudding Pot 0.17 oz.(5g)"
       },
       {
         "retailer": "YesStyle",
@@ -720,11 +750,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Clio+Kill+Cover+Founwear+Cushion",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA37857802",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[5shades] CLIO Kill Cover Founwear Cushion 0.52 oz.(15g)"
       },
       {
         "retailer": "YesStyle",
@@ -757,11 +789,13 @@
         "verifiedSpec": "rom&nd Glasting Melting Balm #07 Mauve Whip (0.12oz)"
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Romand+Glasting+Melting+Balm+Mauve+Whip",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA32842534",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[8colors] rom&nd Glasting Melting Balm 0.12 oz.(3.5g)"
       },
       {
         "retailer": "YesStyle",
@@ -801,11 +835,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Dasique+Blending+Mood+Cheek",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA94121150",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[6colors] dasique Blending Mood Cheek"
       },
       {
         "retailer": "YesStyle",
@@ -836,11 +872,12 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Peripera+Pure+Blushed+Sunshine+Cheek",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "hidden_unverified",
+        "url": null,
+        "visible": false,
+        "reason": "Not carried in stock on Olive Young US (us.oliveyoung.com); legacy Olive Young Global search removed due to blank results and no US shipping"
       },
       {
         "retailer": "YesStyle",
@@ -873,11 +910,12 @@
         "verifiedSpec": "3CE Multi Eye Color Palette #OVERTAKE"
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=3CE+Overtake+Palette",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "hidden_unverified",
+        "url": null,
+        "visible": false,
+        "reason": "Not carried in stock on Olive Young US (us.oliveyoung.com); legacy Olive Young Global search removed due to blank results and no US shipping"
       },
       {
         "retailer": "YesStyle",
@@ -908,11 +946,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Hince+Water+Liquid+Glow",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA18961198",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[6color] hince Mood Enhancer Water Liquid Glow 0.13 oz.(4ml)"
       },
       {
         "retailer": "YesStyle",
@@ -945,11 +985,13 @@
         "verifiedSpec": "Amuse SEOUL Jel-Fit Tint #06 Seoul Girl"
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Amuse+Jel+Fit+Tint",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA58100346",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[9colors] AMUSE Jel-fit Tint 0.13 oz.(3.8g)"
       },
       {
         "retailer": "YesStyle",
@@ -980,11 +1022,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Laka+Fruity+Glam+Tint",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA37121981",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[20colors] Laka Fruity Glam Tint 0.15 oz.(4.5g)"
       },
       {
         "retailer": "YesStyle",
@@ -1024,11 +1068,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=TIRTIR+Mask+Fit+Red+Cushion+17C",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA40448254",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[20shades] TIRTIR Mask Fit Red Cushion 0.63 oz.(18g)"
       },
       {
         "retailer": "YesStyle",
@@ -1059,11 +1105,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Clio+Pro+Eye+Palette+Air+Pink+Pairing",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA52271115",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[5colors] CLIO Pro Eye Palette Air 0.25 oz.(7g)"
       },
       {
         "retailer": "YesStyle",
@@ -1103,11 +1151,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Laneige+Lip+Sleeping+Mask+Sweet+Candy",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA37129317",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[4colors] LANEIGE Lip Sleeping Mask 0.70 oz.(20g)"
       },
       {
         "retailer": "YesStyle",
@@ -1147,11 +1197,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Torriden+Solid+In+Lip+Essence",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA50777971",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "Torriden Solid In Ceramide Lip Essence Duo Set 0.37 fl. oz.(11ml) x2"
       },
       {
         "retailer": "YesStyle",
@@ -1191,11 +1243,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Jung+Saem+Mool+Essential+Skin+Nuder",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA97366320",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[30shades] JUNG SAEM MOOL Essential Skin Nuder Cushion 0.49 oz.(14g)"
       },
       {
         "retailer": "YesStyle",
@@ -1226,11 +1280,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Espoir+Be+Velvet+Cushion",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA79593396",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[31shades] espoir Be Velvet Cover Cushion 0.46 oz.(13g)"
       },
       {
         "retailer": "YesStyle",
@@ -1261,11 +1317,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Dinto+Blur+Glowy+Lip+Tint",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA30949239",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[30colors] Dinto Blur-glowy Lip Tint 0.12 oz.(3.5g)"
       },
       {
         "retailer": "YesStyle",
@@ -1298,11 +1356,13 @@
         "verifiedSpec": "ETUDE Fixing Tint #08 Dusty Beige (4g)"
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Etude+Fixing+Tint+Dusty+Beige",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA46857080",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[10colors] ETUDE Fixing Tint 0.14 oz.(4g)"
       },
       {
         "retailer": "YesStyle",
@@ -1333,11 +1393,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Etude+Fixing+Tint+Midnight+Mauve",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA46857080",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[10colors] ETUDE Fixing Tint 0.14 oz.(4g)"
       },
       {
         "retailer": "YesStyle",
@@ -1370,11 +1432,13 @@
         "verifiedSpec": "rom&nd Better Than Cheek C02 Blueberry Chip"
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Romand+Better+Than+Cheek+Blueberry+Chip",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA88133557",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[4colors] rom&nd Better Than Cheek 0.14 oz.(4.0g)"
       },
       {
         "retailer": "YesStyle",
@@ -1407,11 +1471,13 @@
         "verifiedSpec": "rom&nd Better Than Cheek N02 Vine Nude (4g)"
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Romand+Better+Than+Cheek+Vine+Nude",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA88133557",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[4colors] rom&nd Better Than Cheek 0.14 oz.(4.0g)"
       },
       {
         "retailer": "YesStyle",
@@ -1451,11 +1517,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=fwee+3d+voluming+gloss+vanilla",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA64020889",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[21colors] fwee 3D Voluming Gloss 0.18 oz.(5.3g)"
       },
       {
         "retailer": "YesStyle",
@@ -1495,11 +1563,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=fwee+3d+voluming+gloss+currant",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA64020889",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[21colors] fwee 3D Voluming Gloss 0.18 oz.(5.3g)"
       },
       {
         "retailer": "YesStyle",
@@ -1539,11 +1609,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Dasique+Chocolate+Fudge",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA50161155",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[10colors] dasique Shadow Palette"
       },
       {
         "retailer": "YesStyle",
@@ -1574,11 +1646,12 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Peripera+All+Take+Mood+Palette",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "hidden_unverified",
+        "url": null,
+        "visible": false,
+        "reason": "Not carried in stock on Olive Young US (us.oliveyoung.com); legacy Olive Young Global search removed due to blank results and no US shipping"
       },
       {
         "retailer": "YesStyle",
@@ -1609,11 +1682,12 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Hera+Sensual+Nude+Gloss+Speechless",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "hidden_unverified",
+        "url": null,
+        "visible": false,
+        "reason": "US listing UA99578199 (HERA Sensual Nude Gloss) was out of stock on 2026-12-07; legacy Olive Young Global search removed due to blank results and no US shipping"
       },
       {
         "retailer": "YesStyle",
@@ -1644,11 +1718,12 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Hera+Sensual+Powder+Matte+Liquid",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "hidden_unverified",
+        "url": null,
+        "visible": false,
+        "reason": "Not carried in stock on Olive Young US (us.oliveyoung.com); legacy Olive Young Global search removed due to blank results and no US shipping"
       },
       {
         "retailer": "YesStyle",
@@ -1679,11 +1754,12 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=3CE+Face+Blush+Mono+Pink",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "hidden_unverified",
+        "url": null,
+        "visible": false,
+        "reason": "Not carried in stock on Olive Young US (us.oliveyoung.com); legacy Olive Young Global search removed due to blank results and no US shipping"
       },
       {
         "retailer": "YesStyle",
@@ -1714,11 +1790,12 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=3CE+Face+Blush+City+Mauve",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "hidden_unverified",
+        "url": null,
+        "visible": false,
+        "reason": "Not carried in stock on Olive Young US (us.oliveyoung.com); legacy Olive Young Global search removed due to blank results and no US shipping"
       },
       {
         "retailer": "YesStyle",
@@ -1758,11 +1835,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Clio+Crystal+Glam+Tint+Daily+Mauve",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA95538309",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[25colors] CLIO Crystal Glam Tint 0.11 oz.(3.4g)"
       },
       {
         "retailer": "YesStyle",
@@ -1793,11 +1872,12 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Wakemake+Water+Blurring+Fixing+Tint",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "hidden_unverified",
+        "url": null,
+        "visible": false,
+        "reason": "Not carried in stock on Olive Young US (us.oliveyoung.com); legacy Olive Young Global search removed due to blank results and no US shipping"
       },
       {
         "retailer": "YesStyle",
@@ -1828,11 +1908,13 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Hince+True+Dimension+Radiance+Balm",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "verified_product",
+        "url": "https://us.oliveyoung.com/products/UA51793220",
+        "visible": true,
+        "verifiedAt": "2026-12-07",
+        "verifiedSpec": "[7colors] hince True Dimension Radiance Balm 0.35 oz.(10g)"
       },
       {
         "retailer": "YesStyle",
@@ -1863,11 +1945,12 @@
         "visible": true
       },
       {
-        "retailer": "Olive Young Global",
-        "kind": "search",
-        "status": "verified_search",
-        "url": "https://global.oliveyoung.com/display/search?query=Amuse+Dew+Jelly+Vegan+Cushion",
-        "visible": true
+        "retailer": "Olive Young US",
+        "kind": "product",
+        "status": "hidden_unverified",
+        "url": null,
+        "visible": false,
+        "reason": "Not carried in stock on Olive Young US (us.oliveyoung.com); legacy Olive Young Global search removed due to blank results and no US shipping"
       },
       {
         "retailer": "YesStyle",
