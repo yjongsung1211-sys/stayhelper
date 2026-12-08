@@ -75,6 +75,7 @@ export interface AntigravityBridgeState {
   chatHistory: AntigravityChatMessage[];
   commandQueue: AntigravityCommandItem[];
   quickSnapshots: Record<string, { title: string; content: string; updatedAt: string }>;
+  clearedAt?: string;
 }
 
 const DEFAULT_BRIDGE_STATE: AntigravityBridgeState = {
@@ -176,6 +177,37 @@ function isHeartbeatFresh(lastHeartbeat?: string, maxAgeMs = 5 * 60 * 1000): boo
   return Date.now() - ts <= maxAgeMs;
 }
 
+async function forwardToLivePcTunnel(
+  state: AntigravityBridgeState,
+  method: 'GET' | 'POST',
+  body?: Record<string, any>,
+  timeoutMs = 15000
+): Promise<any | null> {
+  if (!isCloudEnvironment() || body?.fromTunnel === true) return null;
+  const tunnelUrl = state.pcStatus?.tunnelUrl || '';
+  if (!tunnelUrl.startsWith('https://')) return null;
+  if (!isHeartbeatFresh(state.pcStatus?.lastHeartbeat, 10 * 60 * 1000)) return null;
+
+  try {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), timeoutMs);
+    const res = await fetch(`${tunnelUrl}/api/antigravity`, {
+      method,
+      headers: method === 'POST' ? { 'Content-Type': 'application/json' } : undefined,
+      body: method === 'POST' ? JSON.stringify({ ...(body || {}), fromTunnel: true }) : undefined,
+      cache: 'no-store',
+      signal: controller.signal,
+    });
+    clearTimeout(timer);
+    if (!res.ok) return null;
+    const data = await res.json();
+    if (!data || typeof data !== 'object') return null;
+    return data;
+  } catch {
+    return null;
+  }
+}
+
 async function saveBridgeToCloud(state: AntigravityBridgeState, knownSha?: string): Promise<boolean> {
   try {
     const token = getCloudToken();
@@ -270,14 +302,15 @@ async function saveBridgeState(state: AntigravityBridgeState, sha?: string): Pro
       fs.writeFileSync(LOCAL_BRIDGE_FILE, JSON.stringify(state, null, 2), 'utf8');
       localSaved = true;
     } catch {}
+    // Running 6s PC mobile daemon merges & pushes LOCAL_BRIDGE_FILE safely without git lock contention.
+    return localSaved;
   } else {
     try {
       fs.writeFileSync(TMP_BRIDGE_FILE, JSON.stringify(state, null, 2), 'utf8');
     } catch {}
   }
 
-  const cloudSaved = await saveBridgeToCloud(state, sha);
-  return isCloudEnvironment() ? cloudSaved : localSaved || cloudSaved;
+  return await saveBridgeToCloud(state, sha);
 }
 
 function runLocalPythonAction(action: string, query: string): string | null {
@@ -465,23 +498,33 @@ async function generateQuickActionReport(action: string, topic: string, contextB
 export async function GET() {
   try {
     const { state } = await loadBridgeState();
+    const liveTunnelState = await forwardToLivePcTunnel(state, 'GET', undefined, 2500);
+    if (liveTunnelState && Array.isArray(liveTunnelState.chatHistory)) {
+      return NextResponse.json(liveTunnelState, {
+        headers: { 'Cache-Control': 'no-store, max-age=0' },
+      });
+    }
+
     const privateNotes = await loadPrivateAntigravityNotes();
 
     // Check if PC heartbeat is within last 5 minutes (or always true if running locally)
     const lastBeatMs = new Date(state.pcStatus.lastHeartbeat || Date.now()).getTime();
     const isFresh = !isCloudEnvironment() || Date.now() - lastBeatMs < 5 * 60 * 1000;
 
-    return NextResponse.json({
-      success: true,
-      pcStatus: {
-        ...state.pcStatus,
-        online: isFresh || Boolean(state.pcStatus.tunnelUrl),
-        notesCount: privateNotes.length,
+    return NextResponse.json(
+      {
+        success: true,
+        pcStatus: {
+          ...state.pcStatus,
+          online: isFresh || Boolean(state.pcStatus.tunnelUrl),
+          notesCount: privateNotes.length,
+        },
+        chatHistory: state.chatHistory || [],
+        commandQueue: state.commandQueue || [],
+        quickSnapshots: state.quickSnapshots || {},
       },
-      chatHistory: state.chatHistory || [],
-      commandQueue: state.commandQueue || [],
-      quickSnapshots: state.quickSnapshots || {},
-    });
+      { headers: { 'Cache-Control': 'no-store, max-age=0' } }
+    );
   } catch (e: any) {
     return NextResponse.json(
       {
@@ -502,6 +545,18 @@ export async function POST(request: Request) {
     const body = await request.json();
     const mode = String(body.mode || 'chat'); // 'chat' | 'quick_action' | 'memo' | 'pc_sync' | 'clear_chat'
     const { state, sha } = await loadBridgeState();
+
+    // 0) When running on Vercel cloud, forward interactive modes directly to live PC tunnel
+    if (isCloudEnvironment() && mode !== 'pc_sync' && body?.fromTunnel !== true) {
+      const tunData = await forwardToLivePcTunnel(state, 'POST', body, 18000);
+      if (tunData && tunData.success) {
+        return NextResponse.json({
+          ...tunData,
+          savedToCloud: true,
+          viaTunnel: true,
+        });
+      }
+    }
 
     // 1) PC Daemon Heartbeat & Command Queue Sync
     if (mode === 'pc_sync') {
@@ -554,8 +609,9 @@ export async function POST(request: Request) {
     // 2) Clear Chat History
     if (mode === 'clear_chat') {
       state.chatHistory = [DEFAULT_BRIDGE_STATE.chatHistory[0]];
-      await saveBridgeState(state, sha);
-      return NextResponse.json({ success: true, chatHistory: state.chatHistory });
+      state.clearedAt = new Date().toISOString();
+      const savedToCloud = await saveBridgeState(state, sha);
+      return NextResponse.json({ success: true, savedToCloud, chatHistory: state.chatHistory });
     }
 
     // 2-1) File / Photo Upload from CellHana (셀하나)
