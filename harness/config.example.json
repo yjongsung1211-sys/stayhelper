@@ -1,0 +1,79 @@
+{
+  "project_name": "SoloHarness",
+  "monthly_cost_usd": 0.0,
+  "default_max_retries": 2,
+  "default_backoff_sec": 1.5,
+  "default_timeout_sec": 120,
+  "public_allowlist": [
+    "showrooms_integrity",
+    "showrooms_live_qa",
+    "youtube_health",
+    "reels_preflight",
+    "cellhana_health"
+  ],
+  "private_block_keywords": [
+    "센컴",
+    "샘컴",
+    "퀀텀테크놀로지",
+    "AIDC",
+    "화천퍼스트",
+    "일진전기",
+    "나인테크",
+    "다쓰테크",
+    "동양산전",
+    "이지트로닉스"
+  ],
+  "track_a_keywords": [
+    "센컴",
+    "샘컴",
+    "퀀텀",
+    "퀀텀테크놀로지"
+  ],
+  "track_b_keywords": [
+    "AIDC",
+    "화천퍼스트",
+    "일진전기",
+    "나인테크",
+    "다쓰테크",
+    "동양산전",
+    "이지트로닉스"
+  ],
+  "blocked_names": [],
+  "jobs": {
+    "showrooms_integrity": {
+      "division": "div1_commerce",
+      "gate_id": "showrooms_integrity",
+      "max_retries": 2,
+      "description": "Helper 쇼룸 DB·링크·카피 무결성 정적 게이트",
+      "public_label": "Showrooms Integrity (DB & Links)"
+    },
+    "showrooms_live_qa": {
+      "division": "div6_design",
+      "gate_id": "showrooms_live_qa",
+      "max_retries": 2,
+      "description": "9대 라이브 웹사이트 HTTP 200·디자인·TS 무결성 QA",
+      "public_label": "Showrooms Live QA (9 Sites)"
+    },
+    "youtube_health": {
+      "division": "div2_media",
+      "gate_id": "youtube_health",
+      "max_retries": 1,
+      "description": "유튜브 5채널 OAuth 잔여일·예약 버퍼 건강도 점검",
+      "public_label": "YouTube Buffer & OAuth (5 ch)"
+    },
+    "reels_preflight": {
+      "division": "external_content",
+      "gate_id": "reels_preflight",
+      "max_retries": 1,
+      "description": "외부 릴스 9:16 규격·정책·AI 레이블 사전 검수",
+      "public_label": "Reels Pre-Flight Gate (9:16)"
+    },
+    "cellhana_health": {
+      "division": "secretariat",
+      "gate_id": "cellhana_health",
+      "max_retries": 1,
+      "description": "셀하나 웹(:3000)·Ollama·모바일 데몬·터널·인박스 24/7 건강도",
+      "public_label": "CellHana 24/7 Command Hub"
+    }
+  }
+}

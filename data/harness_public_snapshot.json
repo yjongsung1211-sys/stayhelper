@@ -1,0 +1,148 @@
+{
+  "project": "SoloHarness",
+  "generated_at": "2026-12-07T23:31:12+00:00",
+  "public_mode": true,
+  "kpis": {
+    "window_days": 7,
+    "success_rate_pct": 100.0,
+    "total_public_runs": 7,
+    "policy_blocks_caught": 0,
+    "auto_healed_count": 0,
+    "monthly_ai_cost_usd": 0.0
+  },
+  "pipelines": [
+    {
+      "job_id": "showrooms_integrity",
+      "public_label": "Showrooms Integrity (DB & Links)",
+      "status": "PASS",
+      "duration_ms": 99,
+      "healed": false,
+      "finished_at": "2026-12-07T09:26:19+00:00",
+      "gate_summary": "Showroom integrity PASSED: BeautyHelper 49 SKUs (61 verified_product, 39 verified_search), StylingHelper/StayHelper/SeoulHelper/Automation clean (0 violations).",
+      "metrics": {
+        "exit_code": 0,
+        "beautyhelper_skus": 49
+      }
+    },
+    {
+      "job_id": "showrooms_live_qa",
+      "public_label": "Showrooms Live QA (9 Sites)",
+      "status": "PASS",
+      "duration_ms": 0,
+      "healed": false,
+      "finished_at": "2026-12-07T09:26:20+00:00",
+      "gate_summary": "9/9 sites HTTP 200, defects=0",
+      "metrics": {
+        "sites_total": 9,
+        "sites_http_200": 9,
+        "dev_issues": 0,
+        "design_issues": 0,
+        "tsc_ok": true,
+        "checked_at": "2026-12-07T06:00:02"
+      }
+    },
+    {
+      "job_id": "youtube_health",
+      "public_label": "YouTube Buffer & OAuth (5 ch)",
+      "status": "WARN",
+      "duration_ms": 0,
+      "healed": false,
+      "finished_at": "2026-12-07T09:26:20+00:00",
+      "gate_summary": "OAuth expiring soon for LanguageLoop (2.0d left); OAuth expiring soon for KoreanLoop (2.0d left); OAuth expiring soon for Hola Coreano (2.0d left)",
+      "metrics": {
+        "oauth_channels": 5,
+        "min_oauth_days_left": 2.0,
+        "buffer_channels": 3,
+        "min_buffer_days_left": 5.9
+      }
+    },
+    {
+      "job_id": "reels_preflight",
+      "public_label": "Reels Pre-Flight Gate (9:16)",
+      "status": "PASS",
+      "duration_ms": 3,
+      "healed": false,
+      "finished_at": "2026-12-07T09:38:41+00:00",
+      "gate_summary": "Reels preflight (props_ai_reels_29_claude_plugins_10k.json): PASS",
+      "metrics": {
+        "slides_count": 6,
+        "ai_label_required": false
+      }
+    },
+    {
+      "job_id": "cellhana_health",
+      "public_label": "CellHana 24/7 Command Hub",
+      "status": "PASS",
+      "duration_ms": 0,
+      "healed": false,
+      "finished_at": "2026-12-07T23:31:12+00:00",
+      "gate_summary": "Web :3000 · Ollama · Mobile Daemon · Tunnel online (24h restarts=3, inbox=4)",
+      "metrics": {
+        "web_ok": true,
+        "ollama_ok": true,
+        "daemon_alive": true,
+        "tunnel_active": true,
+        "restarts_24h": 3,
+        "inbox_managed": 4
+      }
+    }
+  ],
+  "recent_events": [
+    {
+      "job_id": "cellhana_health",
+      "public_label": "CellHana 24/7 Command Hub",
+      "status": "PASS",
+      "healed": false,
+      "finished_at": "2026-12-07T23:31:12+00:00",
+      "summary": "Web :3000 · Ollama · Mobile Daemon · Tunnel online (24h restarts=3, inbox=4)"
+    },
+    {
+      "job_id": "cellhana_health",
+      "public_label": "CellHana 24/7 Command Hub",
+      "status": "PASS",
+      "healed": false,
+      "finished_at": "2026-12-07T22:56:38+00:00",
+      "summary": "Web :3000 · Ollama · Mobile Daemon · Tunnel online (24h restarts=2, inbox=4)"
+    },
+    {
+      "job_id": "reels_preflight",
+      "public_label": "Reels Pre-Flight Gate (9:16)",
+      "status": "PASS",
+      "healed": false,
+      "finished_at": "2026-12-07T09:38:41+00:00",
+      "summary": "Reels preflight (props_ai_reels_29_claude_plugins_10k.json): PASS"
+    },
+    {
+      "job_id": "reels_preflight",
+      "public_label": "Reels Pre-Flight Gate (9:16)",
+      "status": "WARN",
+      "healed": false,
+      "finished_at": "2026-12-07T09:26:20+00:00",
+      "summary": "Reels preflight (props_ai_reels_29_claude_plugins_10k.json): WARN — AI label confirmation flag (ai_label_checked) not set — verify IG 'Add AI label' toggle before upload."
+    },
+    {
+      "job_id": "youtube_health",
+      "public_label": "YouTube Buffer & OAuth (5 ch)",
+      "status": "WARN",
+      "healed": false,
+      "finished_at": "2026-12-07T09:26:20+00:00",
+      "summary": "OAuth expiring soon for LanguageLoop (2.0d left); OAuth expiring soon for KoreanLoop (2.0d left); OAuth expiring soon for Hola Coreano (2.0d left)"
+    },
+    {
+      "job_id": "showrooms_live_qa",
+      "public_label": "Showrooms Live QA (9 Sites)",
+      "status": "PASS",
+      "healed": false,
+      "finished_at": "2026-12-07T09:26:20+00:00",
+      "summary": "9/9 sites HTTP 200, defects=0"
+    },
+    {
+      "job_id": "showrooms_integrity",
+      "public_label": "Showrooms Integrity (DB & Links)",
+      "status": "PASS",
+      "healed": false,
+      "finished_at": "2026-12-07T09:26:19+00:00",
+      "summary": "Showroom integrity PASSED: BeautyHelper 49 SKUs (61 verified_product, 39 verified_search), StylingHelper/StayHelper/SeoulHelper/Automation clean (0 violations)."
+    }
+  ]
+}

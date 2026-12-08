@@ -9,6 +9,8 @@ export function middleware(request: NextRequest) {
   if (
     pathname.startsWith('/antigravity') ||
     pathname.startsWith('/hana') ||
+    pathname.startsWith('/harness') ||
+    pathname.startsWith('/api/harness') ||
     pathname.startsWith('/notehelper') ||
     pathname.startsWith('/secondbrain') ||
     pathname.startsWith('/schedulehelper') ||

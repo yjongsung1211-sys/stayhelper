@@ -51,3 +51,10 @@ client_secret*.json
 !public/videos/seoulhelper/*.mp4
 *.wav
 *.gguf
+
+# SoloHarness local private config & full logs
+harness.local.json
+data/harness_runs.jsonl
+data/cellhana_health.json
+data/cellhana_inbox_status.json
+data/cellhana_web_build_id.txt

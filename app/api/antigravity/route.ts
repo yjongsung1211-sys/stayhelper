@@ -97,10 +97,10 @@ const DEFAULT_BRIDGE_STATE: AntigravityBridgeState = {
     {
       id: 'welcome-msg-1',
       role: 'assistant',
-      text: '윤종성 대표님, 안티그래비티(Antigravity) & 수석 비서 하나(Hana) 전용 모바일 사령탑에 오신 것을 환영합니다.\n\n이제 텔레그램을 거치지 않고 이 전용 앱에서 **음성/텍스트 지시, 210+ 옵시디언 볼트 & 전용 지식베이스 검색, 7대 사업 무인 순찰, 신사업 인큐베이팅, 내 PC 원격 작업 실행**을 언제 어디서나(LTE/5G·Wi-Fi) 즉시 사용하실 수 있습니다.',
+      text: '윤종성 대표님, **셀하나(CellHana)** 리모컨입니다.\n\n사진·파일을 내 PC로 바로 보내거나, **SoloHarness 5대 게이트 점검 · 릴스 소재 초안 생성**을 한 번에 실행할 수 있습니다.',
       timestamp: new Date().toISOString(),
-      tag: 'ANTIGRAVITY CORE',
-      executedBy: 'Antigravity Mobile Engine',
+      tag: 'CELLHANA',
+      executedBy: '하나(Hana)',
     },
   ],
   commandQueue: [],
@@ -347,9 +347,29 @@ async function generateQuickActionReport(action: string, topic: string, contextB
 
   const actionMeta: Record<string, { title: string; tag: string; prompt: string }> = {
     status: {
-      title: '📊 전사 7대 핵심 사업 & 데몬 실시간 관제 보고',
+      title: '📊 전사 실시간 SoloHarness & PC 관제',
       tag: 'SYSTEM STATUS',
-      prompt: `현재 시각(${nowStr}) 기준으로 윤종성 대표님의 1인 기업 전사 7대 사업 트랙(5대 Helper 쇼룸, 생산성 3대 서비스, 4대 글로벌 유튜브 채널, Lab TO Life 과학 다큐, 샘컴-퀀텀테크놀로지 딥테크, 화천퍼스트 연합 AIDC M&A, 로컬 PC 6대 무인 데몬 & 585개 스킬 허브)의 실시간 가동 상태와 오늘 집중해야 할 핵심 우선순위 3가지를 일목요연하게 브리핑하십시오.`,
+      prompt: `현재 시각(${nowStr}) 기준으로 9대 쇼룸 QA, 유튜브 5채널 버퍼·OAuth, 릴스 게이트, 셀하나 24/7 워치독 상태를 간결하게 요약 보고하십시오.`,
+    },
+    harness_check: {
+      title: '🛡️ SoloHarness 5대 게이트 실시간 점검',
+      tag: 'SOLOHARNESS',
+      prompt: `SoloHarness 5대 게이트(showrooms_integrity, showrooms_live_qa, youtube_health, reels_preflight, cellhana_health) 점검 요청을 PC 실행 큐에 전달했습니다. 잠시 후 내 PC에서 실측 결과가 회신됩니다.`,
+    },
+    reel_idea: {
+      title: `🎬 모바일 릴스 소재 초안 (${topic || '1인 기업 무인 운영'})`,
+      tag: 'REEL IDEA',
+      prompt: `주제: "${topic || '1인 기업 비용 0원 AI 하네스 무인 운영'}"\nsolo_enterprise.ai용 9:16 릴스 훅 카피 3안과 6슬라이드 구성을 한국어로 간결하게 작성하십시오. 비공개 기업명(센컴·AIDC 등) 금지.`,
+    },
+    refresh_snapshot: {
+      title: '📸 SoloHarness 공개 스냅샷 갱신',
+      tag: 'SNAPSHOT',
+      prompt: `공개 스냅샷(data/harness_public_snapshot.json) 갱신 명령을 내 PC 실행 큐에 전달했습니다.`,
+    },
+    restart_web: {
+      title: '🔄 셀하나 웹(:3000) 워치독 점검·복구',
+      tag: 'WATCHDOG',
+      prompt: `셀하나 워치독(:3000 + Ollama + 터널) 점검·복구 명령을 내 PC 실행 큐에 전달했습니다.`,
     },
     patrol: {
       title: '🔍 5대 Helper 쇼룸 & 7대 사업 24/7 딥 순찰 리포트',
@@ -394,6 +414,15 @@ async function generateQuickActionReport(action: string, topic: string, contextB
   const localOut = runLocalPythonAction(action, topic);
   if (localOut && localOut.length > 30) {
     return { title: selected.title, reply: localOut, tag: selected.tag };
+  }
+
+  // 1.5) PC-only ops commands queued from cloud
+  if (isCloudEnvironment() && ['harness_check', 'refresh_snapshot', 'restart_web'].includes(action)) {
+    return {
+      title: selected.title,
+      reply: '📡 내 PC 데몬 실행 큐에 전달했습니다. 약 6초 이내 내 PC에서 실제 실행 결과를 회신합니다.',
+      tag: selected.tag,
+    };
   }
 
   // 2) Try Cloud Frontier AI
