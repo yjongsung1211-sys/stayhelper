@@ -158,20 +158,43 @@ export default function CellHanaMobileRemotePage() {
   const chatBottomRef = useRef<HTMLDivElement>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
   const recognitionRef = useRef<any>(null);
+  const isBusyRef = useRef(false);
+
+  useEffect(() => {
+    isBusyRef.current = isLoading || isUploading;
+  }, [isLoading, isUploading]);
 
   const deviceLabel = deviceRole === 'main' ? '[메인폰]' : '[서브폰]';
 
   const fetchBridgeData = async (silent = false) => {
+    if (silent && isBusyRef.current) return;
     if (!silent) setIsSyncing(true);
     try {
       const [bridgeRes, snapRes] = await Promise.all([
         fetch('/api/antigravity', { cache: 'no-store' }),
         fetch('/api/harness/snapshot', { cache: 'no-store' }).catch(() => null),
       ]);
+      if (silent && isBusyRef.current) return;
       if (bridgeRes.ok) {
         const data = await bridgeRes.json();
         if (data.pcStatus) setPcStatus(data.pcStatus);
-        if (Array.isArray(data.chatHistory)) setChatHistory(data.chatHistory);
+        if (Array.isArray(data.chatHistory)) {
+          const serverList = data.chatHistory as ChatMessage[];
+          if (silent) {
+            setChatHistory((prev) => {
+              const serverIds = new Set(serverList.map((m) => m.id));
+              const nowMs = Date.now();
+              const recentLocal = prev.filter((m) => {
+                if (serverIds.has(m.id)) return false;
+                const ts = new Date(m.timestamp).getTime();
+                return !Number.isNaN(ts) && nowMs - ts < 20000;
+              });
+              return recentLocal.length > 0 ? [...serverList, ...recentLocal] : serverList;
+            });
+          } else {
+            setChatHistory(serverList);
+          }
+        }
       }
       if (snapRes && snapRes.ok) {
         const snap = (await snapRes.json()) as HarnessPublicSnapshot;
@@ -396,6 +419,17 @@ export default function CellHanaMobileRemotePage() {
           });
           const data = await res.json();
           if (Array.isArray(data.chatHistory)) setChatHistory(data.chatHistory);
+          if (!res.ok || data.savedToCloud === false) {
+            setChatHistory((prev) => [
+              ...prev,
+              {
+                id: `warn-${Date.now()}`,
+                role: 'assistant',
+                text: `⚠️ 클라우드 저장에 실패했습니다(${res.status}). 네트워크 또는 토큰 상태를 확인해 주세요.`,
+                timestamp: new Date().toISOString(),
+              },
+            ]);
+          }
         }
         setAttachedFiles([]);
         if (!overrideQuery) setInputText('');
@@ -432,13 +466,24 @@ export default function CellHanaMobileRemotePage() {
       });
       const data = await res.json();
       if (Array.isArray(data.chatHistory)) setChatHistory(data.chatHistory);
+      if (!res.ok || data.savedToCloud === false) {
+        setChatHistory((prev) => [
+          ...prev,
+          {
+            id: `warn-${Date.now()}`,
+            role: 'assistant',
+            text: `⚠️ 클라우드 저장이 완료되지 않았습니다(${res.status}). 다시 시도하거나 PC 연결 상태를 확인해 주세요.`,
+            timestamp: new Date().toISOString(),
+          },
+        ]);
+      }
     } catch {
       setChatHistory((prev) => [
         ...prev,
         {
           id: `err-${Date.now()}`,
           role: 'assistant',
-          text: '연결 상태를 확인 중입니다. 잠시 후 다시 시도해 주세요.',
+          text: '⚠️ 서버 응답이 지연되거나 연결이 끊어졌습니다. 잠시 후 새로고침해 주세요.',
           timestamp: new Date().toISOString(),
         },
       ]);
@@ -478,12 +523,33 @@ export default function CellHanaMobileRemotePage() {
       });
       const data = await res.json();
       if (Array.isArray(data.chatHistory)) setChatHistory(data.chatHistory);
+      if (!res.ok || data.savedToCloud === false) {
+        setChatHistory((prev) => [
+          ...prev,
+          {
+            id: `warn-${Date.now()}`,
+            role: 'assistant',
+            text: `⚠️ 클라우드 저장이 완료되지 않았습니다(${res.status}).`,
+            timestamp: new Date().toISOString(),
+          },
+        ]);
+      }
       if (actionId === 'refresh_snapshot' || actionId === 'harness_check') {
         const snapRes = await fetch('/api/harness/snapshot', { cache: 'no-store' }).catch(() => null);
         if (snapRes && snapRes.ok) {
           setHarnessSnap((await snapRes.json()) as HarnessPublicSnapshot);
         }
       }
+    } catch {
+      setChatHistory((prev) => [
+        ...prev,
+        {
+          id: `err-${Date.now()}`,
+          role: 'assistant',
+          text: '⚠️ 원격 명령 전송 중 연결 오류가 발생했습니다.',
+          timestamp: new Date().toISOString(),
+        },
+      ]);
     } finally {
       setIsLoading(false);
     }

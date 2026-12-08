@@ -11,6 +11,7 @@ import {
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
+export const maxDuration = 30;
 
 const CLOUD_REPO = 'yjongsung1211-sys/secondbrain-vault-sync';
 const BRIDGE_FILENAME = 'antigravity_bridge.json';
@@ -168,6 +169,13 @@ async function fetchBridgeFromCloud(): Promise<{ state: AntigravityBridgeState; 
   }
 }
 
+function isHeartbeatFresh(lastHeartbeat?: string, maxAgeMs = 5 * 60 * 1000): boolean {
+  if (!lastHeartbeat) return false;
+  const ts = new Date(lastHeartbeat).getTime();
+  if (Number.isNaN(ts)) return false;
+  return Date.now() - ts <= maxAgeMs;
+}
+
 async function saveBridgeToCloud(state: AntigravityBridgeState, knownSha?: string): Promise<boolean> {
   try {
     const token = getCloudToken();
@@ -177,9 +185,9 @@ async function saveBridgeToCloud(state: AntigravityBridgeState, knownSha?: strin
       sha = existing?.sha;
     }
     const contentB64 = Buffer.from(JSON.stringify(state, null, 2), 'utf8').toString('base64');
-    const res = await fetch(
-      `https://api.github.com/repos/${CLOUD_REPO}/contents/${BRIDGE_FILENAME}`,
-      {
+
+    const putBridge = async (useSha?: string) =>
+      fetch(`https://api.github.com/repos/${CLOUD_REPO}/contents/${BRIDGE_FILENAME}`, {
         method: 'PUT',
         headers: {
           Authorization: `Bearer ${token}`,
@@ -190,10 +198,17 @@ async function saveBridgeToCloud(state: AntigravityBridgeState, knownSha?: strin
         body: JSON.stringify({
           message: `Antigravity Mobile Bridge Sync (${new Date().toISOString()})`,
           content: contentB64,
-          ...(sha ? { sha } : {}),
+          ...(useSha ? { sha: useSha } : {}),
         }),
+      });
+
+    let res = await putBridge(sha);
+    if (res.status === 409) {
+      const refreshed = await fetchBridgeFromCloud();
+      if (refreshed?.sha) {
+        res = await putBridge(refreshed.sha);
       }
-    );
+    }
     return res.ok;
   } catch {
     return false;
@@ -239,7 +254,7 @@ async function loadBridgeState(): Promise<{ state: AntigravityBridgeState; sha?:
   return { state: DEFAULT_BRIDGE_STATE };
 }
 
-async function saveBridgeState(state: AntigravityBridgeState, sha?: string): Promise<void> {
+async function saveBridgeState(state: AntigravityBridgeState, sha?: string): Promise<boolean> {
   // Trim history to keep payload fast
   if (state.chatHistory.length > 60) {
     state.chatHistory = state.chatHistory.slice(-60);
@@ -248,10 +263,12 @@ async function saveBridgeState(state: AntigravityBridgeState, sha?: string): Pro
     state.commandQueue = state.commandQueue.slice(-30);
   }
 
+  let localSaved = false;
   if (!isCloudEnvironment()) {
     try {
       fs.mkdirSync(path.dirname(LOCAL_BRIDGE_FILE), { recursive: true });
       fs.writeFileSync(LOCAL_BRIDGE_FILE, JSON.stringify(state, null, 2), 'utf8');
+      localSaved = true;
     } catch {}
   } else {
     try {
@@ -259,7 +276,8 @@ async function saveBridgeState(state: AntigravityBridgeState, sha?: string): Pro
     } catch {}
   }
 
-  await saveBridgeToCloud(state, sha);
+  const cloudSaved = await saveBridgeToCloud(state, sha);
+  return isCloudEnvironment() ? cloudSaved : localSaved || cloudSaved;
 }
 
 function runLocalPythonAction(action: string, query: string): string | null {
@@ -649,10 +667,11 @@ ${caption ? `- **동봉 메모**: "${caption}"\n` : ''}- **로컬 보관 경로*
         executedBy: 'CellHana Bridge Engine',
       });
 
-      await saveBridgeState(state, sha);
+      const savedToCloud = await saveBridgeState(state, sha);
 
       return NextResponse.json({
         success: true,
+        savedToCloud,
         fileName: cleanFileName,
         fileSize: sizeStr,
         reply: replyText,
@@ -760,10 +779,11 @@ ${caption ? `- **동봉 메모**: "${caption}"\n` : ''}- **로컬 보관 경로*
         executedBy: isCloudEnvironment() ? 'Antigravity Cloud + PC Bridge' : 'Antigravity Local PC Engine',
       };
       state.chatHistory.push(assistantMsg);
-      await saveBridgeState(state, sha);
+      const savedToCloud = await saveBridgeState(state, sha);
 
       return NextResponse.json({
         success: true,
+        savedToCloud,
         title,
         reply,
         tag,
@@ -800,11 +820,15 @@ ${caption ? `- **동봉 메모**: "${caption}"\n` : ''}- **로컬 보관 경로*
         replyText = localOut;
         executedBy = 'Antigravity PC Direct (Hana Brain)';
       }
-    } else if (state.pcStatus?.tunnelUrl && state.pcStatus.tunnelUrl.startsWith('https://')) {
-      // Try forwarding directly to PC Cloudflare tunnel if active
+    } else if (
+      state.pcStatus?.tunnelUrl &&
+      state.pcStatus.tunnelUrl.startsWith('https://') &&
+      isHeartbeatFresh(state.pcStatus.lastHeartbeat)
+    ) {
+      // Try forwarding directly to PC Cloudflare tunnel only if heartbeat is fresh (< 5m)
       try {
         const controller = new AbortController();
-        const timer = setTimeout(() => controller.abort(), 6500);
+        const timer = setTimeout(() => controller.abort(), 2500);
         const tunRes = await fetch(`${state.pcStatus.tunnelUrl}/api/antigravity`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
@@ -865,10 +889,11 @@ ${caption ? `- **동봉 메모**: "${caption}"\n` : ''}- **로컬 보관 경로*
     };
 
     state.chatHistory.push(assistantMsg);
-    await saveBridgeState(state, sha);
+    const savedToCloud = await saveBridgeState(state, sha);
 
     return NextResponse.json({
       success: true,
+      savedToCloud,
       message: assistantMsg,
       chatHistory: state.chatHistory,
       commandQueue: state.commandQueue,

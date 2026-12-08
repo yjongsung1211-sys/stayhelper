@@ -58,3 +58,4 @@ data/harness_runs.jsonl
 data/cellhana_health.json
 data/cellhana_inbox_status.json
 data/cellhana_web_build_id.txt
+data/bridge_sync_repo/
