@@ -1162,7 +1162,7 @@ export default function WeddingHelperPage() {
                 <div className="relative aspect-[3/4] w-full overflow-hidden bg-black/10">
                   <Image
                     src={displayImg}
-                    alt=""
+                    alt={`${dest.title} — ${dest.dest} (${dest.venue})`}
                     aria-label={dest.title}
                     fill
                     unoptimized

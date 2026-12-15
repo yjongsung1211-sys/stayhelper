@@ -160,6 +160,10 @@ export default function SeoulHelperPage() {
       reelHanbokTitle: 'Gyeongbokgung Palace 100% Free in Hanbok',
       reelHanbokDesc: 'Rent a silk Hanbok right outside the palace (from $14) and walk into Gyeongbokgung & Changdeokgung for $0.',
       reelHanbokCta: 'Search Hanbok on Klook →',
+      reelHotelsBadge: '5-STAR VIP · 15S',
+      reelHotelsTitle: 'Seoul 5-Star Hotels: Free Breakfast & $100 Credit',
+      reelHotelsDesc: 'From Namsan sunrise to blue-hour infinity pools—unlock free daily breakfast for 2, $100 credit & priority upgrades via Fora VIP at $0 fee.',
+      reelHotelsCta: 'Explore 5 VIP Hotels →',
       planTitle: `Seoul ${DISTRICTS.length}-District Interactive Budget Planner`,
       planSub: 'Tap neighborhoods to build your custom Seoul itinerary & daily spend estimate.',
       selectedLabel: 'Selected Itinerary',
@@ -209,6 +213,10 @@ export default function SeoulHelperPage() {
       reelHanbokTitle: 'Palacio Gyeongbokgung 100% Gratis con Hanbok',
       reelHanbokDesc: 'Alquila un Hanbok frente al palacio (desde $14) y entra gratis a Gyeongbokgung y Changdeokgung.',
       reelHanbokCta: 'Buscar Hanbok en Klook →',
+      reelHotelsBadge: 'HOTELES 5★ VIP · 15S',
+      reelHotelsTitle: 'Hoteles 5★ en Seúl: Desayuno Gratis y $100',
+      reelHotelsDesc: 'Del amanecer frente a Namsan a piscinas infinitas en hora azul: desayuno gratis para 2, $100 de crédito y upgrade con Fora VIP sin comisión.',
+      reelHotelsCta: 'Ver 5 Hoteles VIP →',
       planTitle: `Planificador de Presupuesto (${DISTRICTS.length} Zonas de Seúl)`,
       planSub: 'Selecciona barrios para calcular tus días y presupuesto estimado en Seúl.',
       selectedLabel: 'Itinerario Seleccionado',
@@ -258,6 +266,10 @@ export default function SeoulHelperPage() {
       reelHanbokTitle: '한복 입고 경복궁·창덕궁 100% 무료 입장',
       reelHanbokDesc: '경복궁 앞 프리미엄 한복 대여($14~)로 입장료 0원 혜택과 인생샷을 동시에 잡으세요.',
       reelHanbokCta: 'Klook에서 한복 대여 검색 →',
+      reelHotelsBadge: '5성급 호텔 VIP · 15초',
+      reelHotelsTitle: '서울 5성급 특급호텔, 무료 조식 + $100 크레딧',
+      reelHotelsDesc: '남산 타워 일출부터 블루아워 인피니티 풀까지 — Fora VIP 파트너 특전으로 2인 무료 조식·$100 크레딧·객실 업그레이드를 수수료 0원으로 누리세요.',
+      reelHotelsCta: '서울 5대 VIP 호텔 보기 →',
       planTitle: `서울 핵심 ${DISTRICTS.length}대 권역 여행 예산 플래너`,
       planSub: '방문할 권역을 클릭하면 추천 일수 및 총 예상 경비가 실시간 합산됩니다.',
       selectedLabel: '선택한 일정',
@@ -595,7 +607,7 @@ export default function SeoulHelperPage() {
           </h2>
           <p className="mt-1 text-xs text-[#6B6256]">{copy.reelsSub}</p>
 
-          <div className="mt-6 grid gap-5 md:grid-cols-2">
+          <div className="mt-6 grid gap-5 md:grid-cols-3">
             {[
               {
                 id: 'arex-esim',
@@ -606,6 +618,7 @@ export default function SeoulHelperPage() {
                 desc: copy.reelArexDesc,
                 cta: copy.reelArexCta,
                 href: 'https://www.klook.com/search/result/?query=AREX+Incheon+Airport+Express+Train',
+                isInternal: false,
                 accentBg: 'bg-[#1F5C4E]',
               },
               {
@@ -617,16 +630,29 @@ export default function SeoulHelperPage() {
                 desc: copy.reelHanbokDesc,
                 cta: copy.reelHanbokCta,
                 href: 'https://www.klook.com/search/result/?query=Gyeongbokgung+Hanbok+Rental',
+                isInternal: false,
                 accentBg: 'bg-[#B83B2A]',
+              },
+              {
+                id: 'seoul-luxury-hotels',
+                src: '/videos/seoulhelper/seoul_luxury_hotels.mp4',
+                poster: '/images/seoulhelper/poster_luxury_hotels.jpg',
+                badge: copy.reelHotelsBadge,
+                title: copy.reelHotelsTitle,
+                desc: copy.reelHotelsDesc,
+                cta: copy.reelHotelsCta,
+                href: '#fora-seoul-hotels',
+                isInternal: true,
+                accentBg: 'bg-[#C6923A]',
               },
             ].map((reel) => {
               const isUnmuted = unmutedReelId === reel.id;
               return (
                 <div
                   key={reel.id}
-                  className="grid items-center gap-4 overflow-hidden rounded-2xl border border-[#DFD2BC] bg-[#FFFDF9] p-4 shadow-sm sm:grid-cols-12"
+                  className="flex flex-col justify-between gap-4 overflow-hidden rounded-2xl border border-[#DFD2BC] bg-[#FFFDF9] p-4 shadow-sm"
                 >
-                  <div className="relative mx-auto w-full max-w-[210px] overflow-hidden rounded-xl border border-[#D8C9AE] bg-[#14181C] shadow-sm sm:col-span-5 sm:max-w-none">
+                  <div className="relative mx-auto w-full max-w-[240px] overflow-hidden rounded-xl border border-[#D8C9AE] bg-[#14181C] shadow-sm">
                     <video
                       src={reel.src}
                       poster={reel.poster}
@@ -646,8 +672,8 @@ export default function SeoulHelperPage() {
                     </button>
                   </div>
 
-                  <div className="flex h-full flex-col justify-between space-y-3 sm:col-span-7 sm:py-1">
-                    <div className="space-y-2.5">
+                  <div className="flex flex-1 flex-col justify-between space-y-3">
+                    <div className="space-y-2">
                       <span className="inline-flex items-center gap-1.5 rounded-full border border-[#D8C9AE] bg-[#FAF6EE] px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-[0.14em] text-[#B83B2A]">
                         <span className={`h-1.5 w-1.5 rounded-full ${reel.accentBg}`} />
                         {reel.badge}
@@ -661,14 +687,23 @@ export default function SeoulHelperPage() {
                       <p className="text-xs leading-relaxed text-[#5F564A]">{reel.desc}</p>
                     </div>
 
-                    <a
-                      href={reel.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className={`inline-flex w-fit items-center justify-center rounded-xl px-4 py-2 text-xs font-semibold text-[#FAF6EE] shadow-sm transition hover:opacity-90 ${reel.accentBg}`}
-                    >
-                      {reel.cta}
-                    </a>
+                    {reel.isInternal ? (
+                      <a
+                        href={reel.href}
+                        className={`inline-flex w-fit items-center justify-center rounded-xl px-4 py-2 text-xs font-semibold text-[#FAF6EE] shadow-sm transition hover:opacity-90 ${reel.accentBg}`}
+                      >
+                        {reel.cta}
+                      </a>
+                    ) : (
+                      <a
+                        href={reel.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={`inline-flex w-fit items-center justify-center rounded-xl px-4 py-2 text-xs font-semibold text-[#FAF6EE] shadow-sm transition hover:opacity-90 ${reel.accentBg}`}
+                      >
+                        {reel.cta}
+                      </a>
+                    )}
                   </div>
                 </div>
               );

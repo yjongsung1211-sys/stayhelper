@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.weddinghelper.love"),
-  title: "WeddingHelper · Where Forever Begins | Curated Luxury Weddings & Master Scenes",
+  alternates: {
+    canonical: "https://www.weddinghelper.love",
+  },
+  title: "WeddingHelper — Luxury Destination Weddings & Invitations",
   description:
     "Curated luxury destination wedding photography, couture bridal styling, and bespoke mobile wedding invitations. 12 global romantic themes & 240 master scenes.",
   keywords: [
@@ -25,6 +28,14 @@ export const metadata: Metadata = {
       "Curated luxury destination wedding photography & bespoke mobile wedding invitations.",
     url: "https://www.weddinghelper.love",
     siteName: "WeddingHelper",
+    images: [
+      {
+        url: "/images/weddings/amalfi-cliff.jpg",
+        width: 1200,
+        height: 630,
+        alt: "WeddingHelper Luxury Destination Wedding Editorial",
+      },
+    ],
     locale: "en_US",
     type: "website",
   },
@@ -33,6 +44,7 @@ export const metadata: Metadata = {
     title: "WeddingHelper · Where Forever Begins | Curated Luxury Weddings",
     description:
       "Curated luxury destination wedding photography & bespoke mobile wedding invitations.",
+    images: ["/images/weddings/amalfi-cliff.jpg"],
   },
 };
 

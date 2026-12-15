@@ -170,6 +170,10 @@ export default function OliveYoungBestSellers2026Page() {
             ))}
           </div>
         </section>
+
+        <p className="mt-8 text-center text-[11px] text-neutral-400">
+          Disclosure: BeautyHelper is completely free to use with no paywalls. Links open verified product pages or retailer search results directly; check each retailer page for current pricing and availability.
+        </p>
       </main>
     </div>
   );

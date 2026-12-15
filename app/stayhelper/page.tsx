@@ -238,9 +238,9 @@ const ALL_STAYS: StayInfo[] = [
       { title: "The Gathering Sanctuary", desc: "Three-story open-air timber dining and astronomical observatory over water" }
     ],
     activeDeal: {
-      title: "Stay inspired · Official Sanctuary Experience",
+      title: "Overwater Lagoon · Official Sanctuary Experience",
       tag: "EXCLUSIVE PACKAGE",
-      desc: "Book through StayHelper VIP for official Stay inspired inclusions + $100 Resort Credit & Daily Breakfast"
+      desc: "Book through StayHelper VIP for official sanctuary inclusions + $100 Resort Credit & Daily Breakfast"
     }
   },
   {
@@ -274,9 +274,9 @@ const ALL_STAYS: StayInfo[] = [
       { title: "Michelin Japanese Gastronomy", desc: "The Japanese Restaurant with an authentic 9-seat Omakase and sake bar" }
     ],
     activeDeal: {
-      title: "Stay in touch with us · Official Sanctuary Experience",
+      title: "Alpine Thermal Spa · Official Sanctuary Experience",
       tag: "EXCLUSIVE PACKAGE",
-      desc: "Book through StayHelper VIP for official Stay in touch with us inclusions + $100 Resort Credit & Daily Breakfast"
+      desc: "Book through StayHelper VIP for official alpine sanctuary inclusions + $100 Resort Credit & Daily Breakfast"
     }
   },
   {
@@ -823,9 +823,9 @@ const ALL_STAYS: StayInfo[] = [
       }
 ],
     activeDeal: {
-      title: "BOOK YOUR STAY · Official Sanctuary Experience",
+      title: "Rainforest Tented Camp · Official Sanctuary Experience",
       tag: "EXCLUSIVE PACKAGE",
-      desc: "Book through StayHelper VIP for official BOOK YOUR STAY inclusions + $100 Resort Credit & Daily Breakfast"
+      desc: "Book through StayHelper VIP for official rainforest camp inclusions + $100 Resort Credit & Daily Breakfast"
     }
   },
   {
@@ -2665,9 +2665,9 @@ export default function StayHelperLuxuryShowcase() {
             </div>
 
             {/* Hotel Title */}
-            <h1 className="text-2xl sm:text-3xl font-luxury-serif font-light text-white tracking-tight leading-tight drop-shadow-2xl">
+            <h2 className="text-2xl sm:text-3xl font-luxury-serif font-light text-white tracking-tight leading-tight drop-shadow-2xl">
               {currentStay.name}
-            </h1>
+            </h2>
 
             {/* Subtitle */}
             <p className="text-xs italic font-luxury-serif text-[#E8D5B5]/95 leading-snug line-clamp-2">

@@ -86,6 +86,12 @@ export default function StayHelperGuidePage({ params }: PageProps) {
           <p className="mt-4 text-sm leading-relaxed text-slate-600 md:text-base">
             {guide.lead}
           </p>
+          {(guide.slug === 'fora-virtuoso-hotel-perks-explained' ||
+            guide.slug === 'luxury-hotel-vip-perks-guide') && (
+            <p className="mt-3 rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2 text-xs text-slate-600">
+              Partner Transparency: StayHelper earns accredited travel advisor commissions through Fora Travel on qualifying bookings at no added cost above official flexible hotel rates.
+            </p>
+          )}
 
           <div className="mt-7 flex flex-wrap gap-3">
             <Link

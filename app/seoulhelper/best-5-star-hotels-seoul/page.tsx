@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import curatedData from '@/data/seoulhelper_curated.json';
+import { LuxuryHotelReelPlayer } from './LuxuryHotelReelPlayer';
 
 export const metadata: Metadata = {
   title: 'Best 5-Star Hotels in Seoul 2026: Free Breakfast & $100 Credit | SeoulHelper',
@@ -71,16 +72,23 @@ export default function BestSeoulHotelsGuidePage() {
       </header>
 
       <main className="mx-auto max-w-5xl px-5 py-12">
-        <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#B83B2A]">
-          SEOUL LUXURY HOTEL GUIDE 2026 · $0 ADVISOR FEE
-        </p>
-        <h1 className="mt-3 text-3xl font-bold tracking-tight text-[#1A1A1A] md:text-5xl md:leading-[1.12]">
-          Best 5-Star Hotels in Seoul 2026: How to Get Free Breakfast &amp; $100 Credit
-        </h1>
-        <p className="mt-4 max-w-3xl text-sm leading-relaxed text-[#4A4640] md:text-base">
-          Most travelers book Seoul’s top 5-star hotels on standard OTAs and leave $250–$400 in complimentary perks on the table.
-          Compare the 5 best luxury hotels in Seoul below—all eligible for official VIP partner perks (Four Seasons Preferred, Hyatt Privé, Marriott STARS) at the exact same hotel rate.
-        </p>
+        <div className="grid gap-8 md:grid-cols-12 md:items-center">
+          <div className="md:col-span-8">
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#B83B2A]">
+              SEOUL LUXURY HOTEL GUIDE 2026 · $0 ADVISOR FEE
+            </p>
+            <h1 className="mt-3 text-3xl font-bold tracking-tight text-[#1A1A1A] md:text-5xl md:leading-[1.12]">
+              Best 5-Star Hotels in Seoul 2026: How to Get Free Breakfast &amp; $100 Credit
+            </h1>
+            <p className="mt-4 max-w-3xl text-sm leading-relaxed text-[#4A4640] md:text-base">
+              Most travelers book Seoul’s top 5-star hotels on standard OTAs and leave $250–$400 in complimentary perks on the table.
+              Compare the 5 best luxury hotels in Seoul below—all eligible for official VIP partner perks (Four Seasons Preferred, Hyatt Privé, Marriott STARS) at the exact same hotel rate.
+            </p>
+          </div>
+          <div className="md:col-span-4">
+            <LuxuryHotelReelPlayer />
+          </div>
+        </div>
 
         {/* Quick Comparison Table */}
         <section className="mt-10 overflow-x-auto rounded-2xl border border-[#E6DDD0] bg-white">

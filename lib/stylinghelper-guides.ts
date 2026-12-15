@@ -219,6 +219,276 @@ export const STYLINGHELPER_GUIDES: StylingGuide[] = [
     ctaCopy:
       'Browse head-to-toe curated outfits with Shopbop & Nordstrom links free on StylingHelper—and preview outfits on your photo with optional Pro ($19/30 days).',
   },
+  {
+    slug: 'seoul-minimalist-street-style-2026',
+    category: 'SEOUL STYLE · 2026 LOOKBOOK',
+    seoTitle: 'Seoul Minimalist Street Style Guide (2026) | StylingHelper',
+    seoDescription:
+      'Master Hannam-dong and Seongsu minimalist outfits—pairing relaxed wool tailoring, structured crossbody bags, and walkable leather loafers.',
+    h1: 'Seoul Minimalist Street Style: How Clean Proportions Look Effortless',
+    lead: 'Contemporary Seoul dressing avoids loud logos in favor of relaxed architectural volume: wide-leg trousers draped cleanly over polished loafers and balanced by sharp jackets.',
+    pointsHeading: 'Four Signatures of Seoul Minimalist Dressing',
+    points: [
+      {
+        title: 'Balance Volume With Cropped or Boxy Jackets',
+        detail:
+          'Pair full-length pleated trousers with a crisp cropped trench or slightly boxy wool blazer so your waist sits higher and legs stay elongated.',
+      },
+      {
+        title: 'Stick to Three Low-Contrast Neutrals',
+        detail:
+          'Combine charcoal, optic white, and espresso—or soft buttercream with warm taupe—so textures like crisp poplin and brushed wool carry the look.',
+      },
+      {
+        title: 'Use One Clean East-West Leather Bag',
+        detail:
+          'A minimalist rectangular shoulder bag or slim leather tote keeps daily silhouettes sharp while holding sunglasses, lip tint, and compact essentials.',
+      },
+      {
+        title: 'Walkable Soles First',
+        detail:
+          'Hilly neighborhoods like Hannam and Bukchon reward soft almond-toe loafers, sleek leather sneakers, or 3cm block-heel boots.',
+      },
+    ],
+    faq: [
+      {
+        q: 'What makes Seoul minimalist style different from European minimalism?',
+        a: 'Seoul styling leans slightly softer around the shoulder and trouser drape while keeping crisp hems and clean monochromatic footwear.',
+      },
+      {
+        q: 'Can I shop verified US retailer pieces in this aesthetic?',
+        a: 'Yes—browse full lookbooks paired with in-stock Shopbop and Nordstrom links directly on StylingHelper.',
+      },
+    ],
+    ctaHeadline: 'Browse Seoul-Inspired Full Lookbooks',
+    ctaCopy:
+      'Compare outerwear, bag, and shoe pairings on StylingHelper with verified US store links.',
+  },
+  {
+    slug: 'smart-casual-office-outfits-women-2026',
+    category: 'WORKWEAR · SMART CASUAL',
+    seoTitle: 'Smart Casual Office Outfits for Women (2026) | StylingHelper',
+    seoDescription:
+      'Look polished in modern offices without stiff suits—combining fluid trousers, fine-gauge knits, structured blazers, and all-day loafers.',
+    h1: 'Smart Casual Office Outfits: Polished Without Stiff Suiting',
+    lead: 'Modern hybrid offices call for pieces that hold crisp presence during client meetings while feeling breathable at your desk and on evening commutes.',
+    pointsHeading: 'Building a Zero-Stress Monday–Friday Rotation',
+    points: [
+      {
+        title: 'Swap Stiff Blazers for Unstructured Tailoring',
+        detail:
+          'Soft-shouldered wool-blend or crepe blazers drape smoothly over fine ribbed knit tanks and silk shells without pulling across the back.',
+      },
+      {
+        title: 'Choose Crease-Resistant Trouser Fabrics',
+        detail:
+          'Double-weave wool, lyocell blends, and tailored ponte knit resist knee bagging through eight-hour desk days and train rides.',
+      },
+      {
+        title: 'Carry a Structured Laptop Tote',
+        detail:
+          'A pebble-grain leather tote with reinforced base studs keeps a 14-inch laptop upright instead of sagging against tailored coats.',
+      },
+      {
+        title: 'Select 2cm–4cm Walkable Heels or Loafers',
+        detail:
+          'Clean almond-toe slingbacks, suede loafers, and cushioned ballet flats finish ankles cleanly under wide or straight hems.',
+      },
+    ],
+    faq: [
+      {
+        q: 'Can sneakers work in a smart casual office outfit?',
+        a: 'Only minimal low-profile leather sneakers in clean white, cream, or espresso paired with tailored ankle-length trousers and a crisp blazer.',
+      },
+      {
+        q: 'How many office anchor outfits cover a full workweek?',
+        a: 'Four proven blazer-trouser-shoe pairings plus two silk or knit tops cleanly remix into ten distinct weekday outfits.',
+      },
+    ],
+    ctaHeadline: 'Explore Curated Workwear Lookbooks',
+    ctaCopy:
+      'See every office look modeled head-to-toe with checked US retailer stock on StylingHelper.',
+  },
+  {
+    slug: 'travel-capsule-wardrobe-10-days',
+    category: 'TRAVEL CAPSULE · CARRY-ON ONLY',
+    seoTitle: '10-Day Carry-On Travel Capsule Wardrobe | StylingHelper',
+    seoDescription:
+      'Pack one carry-on for a 10-day trip with 3 anchor pieces—a packable coat, versatile crossbody, and two pairs of tested walking shoes.',
+    h1: '10-Day Carry-On Capsule Wardrobe: Pack Half, Dress Twice as Well',
+    lead: 'Overpacking ruins airport mornings and leaves half your suitcase untouched. Build around one weather-ready outer layer, wrinkle-resistant trousers, and two comfortable shoe pairs.',
+    pointsHeading: 'Four Packing Rules That Eliminate Suitcase Regret',
+    points: [
+      {
+        title: 'Wear Your Heaviest Outer Layer on the Plane',
+        detail:
+          'A breathable wool coat or water-resistant trench doubles as an in-flight blanket and anchors every street photo without taking suitcase space.',
+      },
+      {
+        title: 'Unify Everything Under One Neutral Base',
+        detail:
+          'When shoes, belt, and bag share one warm (cognac/espresso) or cool (black/slate) family, every top pairs effortlessly with every bottom.',
+      },
+      {
+        title: 'Limit Footwear to Two Proven Pairs',
+        detail:
+          'Pack one all-day walking sneaker and one sleek loafer or low ankle boot you have already broken in for at least 10,000 steps.',
+      },
+      {
+        title: 'Add One Silk Scarf or Fine Cardigan for Dinners',
+        detail:
+          'A lightweight cashmere crew or tonal silk square transitions daytime sightseeing outfits directly to Michelin or hotel dining.',
+      },
+    ],
+    faq: [
+      {
+        q: 'How many tops and bottoms do I need for 10 days?',
+        a: 'Five breathable tops, three bottoms (two tailored trousers plus one dark jean or midi skirt), one outer coat, and one knit layer comfortably cover 10 days.',
+      },
+      {
+        q: 'How do I plan travel outfits by personal color?',
+        a: 'Match your trip palette to your undertone on PersonalColorHelper, then save matching head-to-toe travel looks on StylingHelper.',
+      },
+    ],
+    ctaHeadline: 'Plan Your Next Trip Lookbook Free',
+    ctaCopy:
+      'Browse cohesive coat-bag-shoe combinations ready to pack on StylingHelper.',
+  },
+  {
+    slug: 'petite-quiet-luxury-proportions-guide',
+    category: 'PROPORTIONS · PETITE STYLING',
+    seoTitle: 'Petite Quiet Luxury Proportions Guide (2026) | StylingHelper',
+    seoDescription:
+      'Elevate petite quiet luxury silhouettes—choosing high-rise hem lengths, mid-hip coat cuts, and streamlined pointed flats that lengthen.',
+    h1: 'Petite Quiet Luxury Proportions: Length, Rise & Shoe Line Rules',
+    lead: 'Quiet luxury looks sharpest when hems and sleeve cuffs frame your frame intentionally. Two centimeters of hem tailoring often creates a bigger upgrade than spending twice as much.',
+    pointsHeading: 'Four Proportion Tweaks That Instantly Lengthen',
+    points: [
+      {
+        title: 'Keep Coat Hems Above Mid-Thigh or Mid-Calf',
+        detail:
+          'Avoid jackets that cut right at the widest hip line unless worn open over a tonal column of matching top and trousers.',
+      },
+      {
+        title: 'Match Shoe Color to Trouser Hem',
+        detail:
+          'Black trousers with sleek black ankle boots—or ecru denim with cream loafers—create an unbroken vertical leg line.',
+      },
+      {
+        title: 'Select Compact Bag Scale Over Oversized Totes',
+        detail:
+          'Medium top-handle bags (26–32cm wide) hold daily essentials without overwhelming petite shoulders and waistlines.',
+      },
+      {
+        title: 'Tailor Sleeve & Trouser Cuffs to Show Wrist and Ankle',
+        detail:
+          'Showing a clean sliver of wrist bone or tailoring trousers to kiss the top of your shoe prevents fabric pooling.',
+      },
+    ],
+    faq: [
+      {
+        q: 'Can petite frames wear wide-leg trousers?',
+        a: 'Yes—choose high-rise pleated styles in fluid draped fabrics hemmed 1cm off the ground with a 2–3cm sole shoe.',
+      },
+      {
+        q: 'Which coat neckline flatters shorter torsos?',
+        a: 'Single-breasted notched lapels and clean collarless V-fronts visually open the collarbone area.',
+      },
+    ],
+    ctaHeadline: 'Explore Balanced Full-Outfit Proportions',
+    ctaCopy:
+      'See how outerwear, bags, and shoes align in curated StylingHelper lookbooks.',
+  },
+  {
+    slug: 'spring-transitional-trench-coat-outfits',
+    category: 'SEASONAL · SPRING LAYERING',
+    seoTitle: 'Spring Trench Coat Outfit Formulas (2026) | StylingHelper',
+    seoDescription:
+      'Style classic khaki, stone, and navy trench coats for unpredictable spring weather—with striped knits, relaxed denim, and loafers.',
+    h1: 'Spring Trench Coat Outfit Formulas for Rain, Sun & Cool Mornings',
+    lead: 'A well-cut water-repellent gabardine trench handles crisp 10°C mornings and sunny afternoon walks alike when layered over lightweight breathable knits.',
+    pointsHeading: 'Four Easy Ways to Wear a Classic Trench This Spring',
+    points: [
+      {
+        title: 'Crisp White Tee + Straight Ecru Denim + Penny Loafers',
+        detail:
+          'Lightening your base layer under warm stone or khaki gabardine keeps spring mornings fresh rather than wintry.',
+      },
+      {
+        title: 'Fine Striped Knit + Navy Trousers + Minimal Leather Tote',
+        detail:
+          'Drape a fine cotton cardigan over your shoulders or tuck clean ribbing into relaxed navy tailoring for effortless café-to-office flow.',
+      },
+      {
+        title: 'Push Up Sleeves With Clean Cuffs',
+        detail:
+          'Buckling sleeve tabs slightly up the forearm adds structure and prevents stiff new coats from looking overly rigid.',
+      },
+      {
+        title: 'Choose Water-Friendly Leather or Rubberized Soles',
+        detail:
+          'Spring showers turn thin leather soles slippery; lug-lite loafers and treated calfskin boots protect your pace all season.',
+      },
+    ],
+    faq: [
+      {
+        q: 'What trench coat color works for cool undertones?',
+        a: 'Cool stone grey, slate navy, pale mushroom taupe, or crisp black flatter cool skin tones far better than yellowing camel.',
+      },
+      {
+        q: 'Should a spring trench be belted or worn open?',
+        a: 'Tying the belt loosely at the back keeps an effortless A-line drape when walking, while fastening cleanly shields against wind.',
+      },
+    ],
+    ctaHeadline: 'Shop Curated Spring Trench Lookbooks',
+    ctaCopy:
+      'Discover vetted trench, bag, and loafer combinations with verified US links on StylingHelper.',
+  },
+  {
+    slug: 'monochrome-outfit-color-formulas',
+    category: 'COLOR HARMONY · STYLING',
+    seoTitle: 'Monochrome Outfit Color Formulas (2026) | StylingHelper',
+    seoDescription:
+      'Dress in tonal ivory, espresso, charcoal, or navy monochrome without looking flat—using texture contrast and personal undertone harmony.',
+    h1: 'Monochrome Outfit Formulas: Why Single-Tone Dressing Always Looks Rich',
+    lead: 'Wearing variations of one cohesive shade removes morning color clashing and reads unmistakably intentional—as long as you mix matte and tactile fabrics.',
+    pointsHeading: 'Four Rules for Non-Flat Monochrome Outfits',
+    points: [
+      {
+        title: 'Contrast Three Textures Within One Color Family',
+        detail:
+          'Pair smooth poplin shirting, brushed wool outerwear, and grain leather accessories in matching espresso or slate so light catches every piece differently.',
+      },
+      {
+        title: 'Vary Lightness by One or Two Steps',
+        detail:
+          'Combine warm oat knitwear with caramel suiting and dark espresso boots for effortless depth without introducing competing hues.',
+      },
+      {
+        title: 'Anchor With Clean Metallic Hardware',
+        detail:
+          'Stick consistently to brushed gold on warm ivory/brown columns and crisp silver on charcoal, cool grey, or navy looks.',
+      },
+      {
+        title: 'Match Your Monochrome Anchor to Your Season',
+        detail:
+          'Warm Autumn/Spring skins glow in camel, cream, and chocolate; Cool Winter/Summer skins shine in charcoal, crisp optic white, and icy taupe.',
+      },
+    ],
+    faq: [
+      {
+        q: 'Does black head-to-toe count as monochrome?',
+        a: 'Yes—and it looks sharpest when pairing matte wool, crisp cotton or silk, and semi-gloss leather shoes rather than identical synthetic blacks.',
+      },
+      {
+        q: 'How can I verify which monochrome neutral flatters my skin?',
+        a: 'Test virtual gold vs. silver and warm vs. cool neutrals free on PersonalColorHelper before choosing your capsule base.',
+      },
+    ],
+    ctaHeadline: 'Browse Tonal Monochrome Lookbooks',
+    ctaCopy:
+      'Explore full tonal outfits curated with Shopbop & Nordstrom links on StylingHelper.',
+  },
 ];
 
 export function getStylingGuide(slug: string): StylingGuide | undefined {

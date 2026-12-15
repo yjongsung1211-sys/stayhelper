@@ -2,7 +2,10 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://stylinghelper.com'),
-  title: 'StylingHelper US — Click Any Look, Shop the Outfit | Curated Seoul K-Styling',
+  alternates: {
+    canonical: 'https://stylinghelper.com',
+  },
+  title: 'StylingHelper US — Shop Curated Seoul K-Fashion Lookbooks',
   description:
     'Explore curated Seoul street aesthetics & Korean styling formulas across 89 full-outfit lookbooks. Check current stock, pricing, and sizing directly on retailer sites.',
   keywords: [
@@ -27,7 +30,7 @@ export const metadata: Metadata = {
     siteName: 'StylingHelper US',
     images: [
       {
-        url: '/images/looks/look_seongsu_leather_01.jpg',
+        url: '/images/looks/look_01_quiet_luxury_final.jpg',
         width: 1200,
         height: 630,
         alt: 'StylingHelper Seoul K-Fashion Editorial Lookbook',
@@ -41,7 +44,7 @@ export const metadata: Metadata = {
     title: 'StylingHelper US — Click Any Look, Shop the Outfit',
     description:
       'Curated Seoul K-Fashion aesthetics across 89 full-outfit lookbooks. Inspect garment pins and open curated Shopbop & Nordstrom links.',
-    images: ['/images/looks/look_seongsu_leather_01.jpg'],
+    images: ['/images/looks/look_01_quiet_luxury_final.jpg'],
   },
 };
 

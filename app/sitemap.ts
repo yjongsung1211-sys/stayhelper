@@ -1,6 +1,9 @@
 import { MetadataRoute } from 'next';
 import { headers } from 'next/headers';
 import { COLORHELPER_SEASONS } from '@/lib/colorhelper-seasons';
+import { STAYHELPER_GUIDES } from '@/lib/stayhelper-guides';
+import { STYLINGHELPER_GUIDES } from '@/lib/stylinghelper-guides';
+import { BEAUTYHELPER_GUIDES } from '@/lib/beautyhelper-guides';
 
 export const dynamic = 'force-dynamic';
 
@@ -20,28 +23,41 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }
 
   if (host.includes('stylinghelper')) {
+    const stylingGuideEntries: MetadataRoute.Sitemap = STYLINGHELPER_GUIDES.map((g) => ({
+      url: `https://www.stylinghelper.com/stylinghelper/${g.slug}`,
+      lastModified: now,
+      changeFrequency: 'weekly',
+      priority: 0.95,
+    }));
     return [
       { url: 'https://www.stylinghelper.com', lastModified: now, changeFrequency: 'daily', priority: 1.0 },
-      { url: 'https://www.stylinghelper.com/stylinghelper/quiet-luxury-capsule-wardrobe-2026', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
-      { url: 'https://www.stylinghelper.com/stylinghelper/three-anchor-pieces-outfit-formula', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
-      { url: 'https://www.stylinghelper.com/stylinghelper/work-to-dinner-minimalist-outfits', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
-      { url: 'https://www.stylinghelper.com/stylinghelper/stop-impulse-fashion-buys-guide', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
+      ...stylingGuideEntries,
     ];
   }
 
   if (host.includes('thestayhelper') || host.includes('stayhelper')) {
+    const stayGuideEntries: MetadataRoute.Sitemap = STAYHELPER_GUIDES.map((g) => ({
+      url: `https://www.thestayhelper.com/stayhelper/${g.slug}`,
+      lastModified: now,
+      changeFrequency: 'weekly',
+      priority: 0.95,
+    }));
     return [
       { url: 'https://www.thestayhelper.com', lastModified: now, changeFrequency: 'daily', priority: 1.0 },
-      { url: 'https://www.thestayhelper.com/stayhelper/best-luxury-hotels-kyoto', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
-      { url: 'https://www.thestayhelper.com/stayhelper/amalfi-coast-luxury-hotels-2026', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
-      { url: 'https://www.thestayhelper.com/stayhelper/maldives-overwater-villas-guide', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
-      { url: 'https://www.thestayhelper.com/stayhelper/luxury-hotel-vip-perks-guide', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
+      ...stayGuideEntries,
     ];
   }
 
   // Default: personalcolorhelper.com (ColorHelper + BeautyHelper + LoopShadow + SeoulHelper)
   const colorHelperEntries: MetadataRoute.Sitemap = COLORHELPER_SEASONS.map((season) => ({
     url: `https://personalcolorhelper.com/colorhelper/${season.slug}`,
+    lastModified: now,
+    changeFrequency: 'weekly',
+    priority: 0.95,
+  }));
+
+  const beautyGuideEntries: MetadataRoute.Sitemap = BEAUTYHELPER_GUIDES.map((g) => ({
+    url: `https://personalcolorhelper.com/beautyhelper/${g.slug}`,
     lastModified: now,
     changeFrequency: 'weekly',
     priority: 0.95,
@@ -58,6 +74,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: 'https://personalcolorhelper.com/seoulhelper/seongsu-dong-guide-2026', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     { url: 'https://personalcolorhelper.com/beautyhelper', lastModified: now, changeFrequency: 'daily', priority: 1.0 },
     { url: 'https://personalcolorhelper.com/beautyhelper/olive-young-best-sellers-2026', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
+    ...beautyGuideEntries,
     { url: 'https://personalcolorhelper.com/loopshadow', lastModified: now, changeFrequency: 'daily', priority: 1.0 },
     { url: 'https://personalcolorhelper.com/loopshadow/kr', lastModified: now, changeFrequency: 'daily', priority: 0.9 },
     { url: 'https://personalcolorhelper.com/enterprise', lastModified: now, changeFrequency: 'weekly', priority: 0.9 },

@@ -33,7 +33,7 @@ export interface BeautyProduct {
   links: RetailerLink[];
 }
 
-/** Returns only verified, visible retailer links with direct product links ordered first. */
+/** Returns only verified, visible retailer links with direct product links and Amazon US ordered first. */
 export function getVisibleRetailerLinks(product: BeautyProduct): RetailerLink[] {
   const visible = product.links.filter(
     (l) =>
@@ -43,9 +43,34 @@ export function getVisibleRetailerLinks(product: BeautyProduct): RetailerLink[] 
   );
 
   return visible.sort((a, b) => {
-    if (a.kind === b.kind) return 0;
-    return a.kind === 'product' ? -1 : 1;
+    if (a.kind !== b.kind) {
+      return a.kind === 'product' ? -1 : 1;
+    }
+    const aAmz = a.retailer === 'Amazon US' ? 0 : 1;
+    const bAmz = b.retailer === 'Amazon US' ? 0 : 1;
+    return aAmz - bAmz;
   });
+}
+
+/** Builds retailer destination URL, attaching Amazon Associate tag when configured in env. */
+export function buildRetailerUrl(link: RetailerLink): string {
+  const baseUrl = link.url || '#';
+  if (link.retailer !== 'Amazon US' || !baseUrl.startsWith('https://')) {
+    return baseUrl;
+  }
+  const tag = (process.env.NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG || '').trim();
+  if (!tag || !/^[a-zA-Z0-9-]{3,40}$/.test(tag)) {
+    return baseUrl;
+  }
+  try {
+    const parsed = new URL(baseUrl);
+    if (!parsed.searchParams.has('tag')) {
+      parsed.searchParams.set('tag', tag);
+    }
+    return parsed.toString();
+  } catch {
+    return baseUrl;
+  }
 }
 
 /** Formats user-facing button labels without claiming unverified prices. */

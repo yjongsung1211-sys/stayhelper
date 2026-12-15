@@ -1,9 +1,36 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'SeoulHelper — 100% Free Seoul Trip Budget, Tax-Free Refund & District Planner',
+  metadataBase: new URL('https://personalcolorhelper.com'),
+  alternates: {
+    canonical: 'https://personalcolorhelper.com/seoulhelper',
+  },
+  title: 'SeoulHelper — Free Seoul Budget, Tax-Free & Trip Planner',
   description:
-    'Calculate instant Korea VAT tax-free refunds, plan your Seoul itinerary across Seongsu, Myeongdong, Hongdae & Gangnam, and compare eSIM & AREX essentials—100% free forever.',
+    'Calculate instant Korea VAT tax-free refunds, plan your Seoul itinerary across Seongsu, Myeongdong, Hongdae & Gangnam, and compare eSIM & AREX essentials—100% free.',
+  openGraph: {
+    title: 'SeoulHelper — Free Seoul Budget, Tax-Free & Trip Planner',
+    description:
+      'Instant Korea VAT tax-free refund calculator, 6-district Seoul itinerary planner, and eSIM/AREX essentials.',
+    url: 'https://personalcolorhelper.com/seoulhelper',
+    siteName: 'SeoulHelper',
+    images: [
+      {
+        url: '/images/seoulhelper/hero_gyeongbokgung.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'SeoulHelper Free Seoul Trip & Tax-Free Refund Planner',
+      },
+    ],
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'SeoulHelper — Free Seoul Budget, Tax-Free & Trip Planner',
+    description:
+      'Instant Korea VAT tax-free refund calculator and 6-district Seoul itinerary planner.',
+    images: ['/images/seoulhelper/hero_gyeongbokgung.jpg'],
+  },
 };
 
 const jsonLd = {
