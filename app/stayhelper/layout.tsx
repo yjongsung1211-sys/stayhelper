@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   },
   title: "StayHelper · The Private Luxury Stay Dossier & Master Reels",
   description:
-    "Curated editorial collection of the world's most extraordinary 5-star sanctuaries and pavilions with Fora Travel stay consultations (rates and amenities confirmed after inquiry).",
+    "Curated collection of extraordinary 5-star hotels with Fora Travel stay consultations (rates and perks confirmed after inquiry).",
   keywords: [
     "Luxury Hotels",
     "StayHelper",
