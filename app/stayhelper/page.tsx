@@ -224,7 +224,7 @@ const ALL_STAYS: StayInfo[] = [
     forbesTier: "World's 50 Best Luxury Hotels",
     image: "/images/stayhelper/soneva_jani_wide_hero.jpg",
     wideHero: "/images/stayhelper/soneva_jani_wide_hero.jpg",
-    videoSrc: "/videos/StayHelperSonevaJani_Master_Reel.mp4",
+    videoSrc: "/videos/StayHelperSonevaJani_v1_CinematicMaster.mp4",
     posterSrc: "/images/stayhelper/soneva_jani_poster.jpg",
     bookingUrl: "https://soneva.com/resorts/soneva-jani/",
     status: "STREAMING",
@@ -260,7 +260,7 @@ const ALL_STAYS: StayInfo[] = [
     forbesTier: "Forbes Travel Guide 5-Star Hotel",
     image: "/images/stayhelper/chedi_andermatt_wide_hero.jpg",
     wideHero: "/images/stayhelper/chedi_andermatt_wide_hero.jpg",
-    videoSrc: "/videos/StayHelperChediAndermatt_Master_Reel.mp4",
+    videoSrc: "/videos/StayHelperChediAndermatt_v1_CinematicMaster.mp4",
     posterSrc: "/images/stayhelper/chedi_andermatt_poster.jpg",
     bookingUrl: "https://www.thechediandermatt.com/",
     status: "STREAMING",
@@ -296,7 +296,7 @@ const ALL_STAYS: StayInfo[] = [
     forbesTier: "Condé Nast Traveler Readers' Choice #1 Hotel",
     image: "/images/stayhelper/monastero_santa_rosa_wide_hero.jpg",
     wideHero: "/images/stayhelper/monastero_santa_rosa_wide_hero.jpg",
-    videoSrc: "/videos/StayHelperMonastero_Master_Reel.mp4",
+    videoSrc: "/videos/StayHelperMonastero_v1_CinematicMaster.mp4",
     posterSrc: "/stays/monastero_santa_rosa/act1.jpg",
     bookingUrl: "https://monasterosantarosa.com/",
     status: "STREAMING",
@@ -332,7 +332,7 @@ const ALL_STAYS: StayInfo[] = [
     forbesTier: "Architectural Digest World Architectural Triumph",
     image: "/images/stayhelper/aman_kyoto_wide_hero.jpg",
     wideHero: "/images/stayhelper/aman_kyoto_wide_hero.jpg",
-    videoSrc: "/videos/StayHelperAmanKyoto_Master_Reel.mp4",
+    videoSrc: "/videos/StayHelperAmanKyoto_v1_CinematicMaster.mp4",
     posterSrc: "/stays/aman_kyoto/act1.jpg",
     bookingUrl: "https://www.aman.com/resorts/aman-kyoto",
     status: "STREAMING",
@@ -404,7 +404,7 @@ const ALL_STAYS: StayInfo[] = [
     forbesTier: "Palace Distinction & Condé Nast Gold List",
     image: "/images/stayhelper/eden_roc_wide_hero.jpg",
     wideHero: "/images/stayhelper/eden_roc_wide_hero.jpg",
-    videoSrc: "/videos/StayHelperEdenRoc_Master_Reel.mp4",
+    videoSrc: "/videos/StayHelperEdenRoc_v1_CinematicMaster.mp4",
     posterSrc: "/stays/eden_roc/act1.jpg",
     bookingUrl: "https://www.oetkercollection.com/hotels/hotel-du-cap-eden-roc/",
     status: "STREAMING",
@@ -800,7 +800,7 @@ const ALL_STAYS: StayInfo[] = [
     forbesTier: "Travel + Leisure World's #1 Hotel",
     image: "/images/stayhelper/capella_ubud_wide_hero.jpg",
     wideHero: "/images/stayhelper/capella_ubud_wide_hero.jpg",
-    videoSrc: "/videos/StayHelperCapellaUbud_Master_Reel.mp4",
+    videoSrc: "/videos/StayHelperCapellaUbud_v1_CinematicMaster.mp4",
     posterSrc: "/images/stayhelper/capella_ubud_wide_hero.jpg",
     bookingUrl: "https://capellahotels.com/en/capella-ubud",
     status: "STREAMING",
@@ -2580,6 +2580,7 @@ export default function StayHelperLuxuryShowcase() {
                 preload="auto"
                 muted={isMuted}
                 onEnded={() => handleNextStay()}
+                onError={() => { setIsVideoBuffering(true); const failedStayId = currentStay.id; setTimeout(() => { setSelectedStayId((prev) => prev === failedStayId ? ALL_STAYS[(ALL_STAYS.findIndex((s) => s.id === failedStayId) + 1) % ALL_STAYS.length].id : prev); }, 6000); }}
                 onPlaying={() => setIsVideoBuffering(false)}
                 onWaiting={() => setIsVideoBuffering(true)}
                 onCanPlay={() => setIsVideoBuffering(false)}
@@ -2892,6 +2893,7 @@ export default function StayHelperLuxuryShowcase() {
                         preload="auto"
                         muted={isMuted}
                         onEnded={() => handleNextStay()}
+                        onError={() => { setIsVideoBuffering(true); const failedStayId = currentStay.id; setTimeout(() => { setSelectedStayId((prev) => prev === failedStayId ? ALL_STAYS[(ALL_STAYS.findIndex((s) => s.id === failedStayId) + 1) % ALL_STAYS.length].id : prev); }, 6000); }}
                         onPlaying={() => setIsVideoBuffering(false)}
                         onWaiting={() => setIsVideoBuffering(true)}
                         onCanPlay={() => setIsVideoBuffering(false)}
