@@ -1,6 +1,16 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  outputFileTracingExcludes: {
+    '*': [
+      './public/**/*',
+      './remotion_studio/**/*',
+      './android/**/*',
+      './scratch/**/*',
+      './docs/**/*',
+      './tests/**/*',
+    ],
+  },
   webpack: (config, { dev }) => {
     if (dev) {
       config.cache = false;

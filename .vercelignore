@@ -1,0 +1,33 @@
+# stayhelper .vercelignore (2026-12-18)
+# 주의: data/ 와 scripts/ 는 런타임 참조가 있어 제외하지 않습니다.
+# 주의: 참조 중인 Master_Reel 은 제외하면 영상이 깨집니다. 아래 목록에 없습니다.
+
+# 비실행 폴더 (remotion_studio 약 701MB)
+remotion_studio/
+android/
+scratch/
+reports/
+docs/
+tests/
+.agent/
+.agents/
+harness/
+*.apk
+
+# 참조 없는 public 영상 (약 267MB)
+public/videos/StayHelperFourSeasons_v1_CinematicMaster.mp4
+public/videos/StayHelperKohSamui_Master_Reel.mp4
+public/videos/StayHelperKohSamui_v2_6Act_MasterReels.mp4
+public/videos/StayHelperKohSamui_v2_NaturalClean_Live.mp4
+public/videos/StayHelper_1호_마스터릴스_코사무이.mp4
+public/videos/bulgari/firstmotion_bulgari_dubai_master.mp4
+public/videos/amangiri_kling_suite_walkin.mp4
+public/videos/test_clip.mp4
+
+# videoSrc를 v1 웹용 파일로 교체한 6곳의 Master_Reel (약 447MB)
+public/videos/StayHelperAmanKyoto_Master_Reel.mp4
+public/videos/StayHelperEdenRoc_Master_Reel.mp4
+public/videos/StayHelperCapellaUbud_Master_Reel.mp4
+public/videos/StayHelperMonastero_Master_Reel.mp4
+public/videos/StayHelperSonevaJani_Master_Reel.mp4
+public/videos/StayHelperChediAndermatt_Master_Reel.mp4
