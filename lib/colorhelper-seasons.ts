@@ -530,6 +530,190 @@ export const COLORHELPER_SEASONS: SeasonGuide[] = [
       },
     ],
   },
+  {
+    slug: 'deep-autumn-wardrobe-colors',
+    seasonName: 'Deep Autumn',
+    undertone: 'Warm Undertone',
+    subTones: ['Deep Autumn', 'Dark Autumn', 'High-Depth Warm'],
+    seoTitle: 'Deep Autumn Wardrobe Colors: Rich Neutrals & Coats | ColorHelper',
+    seoDescription:
+      'Build a polished Deep Autumn capsule wardrobe using espresso, forest pine, oxblood, and brushed gold—plus free instant virtual draping.',
+    heroHeadline: 'Deep Autumn Wardrobe Colors: Rich Neutrals That Command Warmth',
+    heroSub:
+      'Deep Autumn blends golden warmth with rich dark depth. Anchor your outfits with espresso brown, dark olive, deep burgundy, and warm antique gold.',
+    bestSwatches: [
+      { name: 'Dark Espresso', hex: '#3B281E', note: 'Sophisticated core dark neutral' },
+      { name: 'Forest Pine', hex: '#2D4739', note: 'Deep warm-neutral coat & knit tone' },
+      { name: 'Warm Oxblood', hex: '#6E2626', note: 'Evening leather & lipstick power color' },
+      { name: 'Burnished Bronze', hex: '#8C6239', note: 'Grounded warm accent tone' },
+      { name: 'Deep Teal', hex: '#1F4E5B', note: 'Crisp balance beside warm skin' },
+      { name: 'Warm Ivory', hex: '#EFE5D1', note: 'Light base without optic-white harshness' },
+    ],
+    worstSwatches: [
+      { name: 'Pastel Baby Pink', hex: '#F7C6D9', note: 'Washes out deep high-contrast warmth' },
+      { name: 'Icy Gray', hex: '#CFD6DC', note: 'Looks flat and cool against golden depth' },
+      { name: 'Bright Neon Yellow', hex: '#FFF000', note: 'Overly stark and acidic' },
+      { name: 'Dusty Lavender', hex: '#C2B7CE', note: 'Too pale and cool-muted' },
+    ],
+    lipShades: [
+      'Deep Brick Red & Rich Oxblood Satin',
+      'Spiced Auburn & Toasted Espresso Rose',
+      'Warm Chestnut Nude with subtle sheen',
+    ],
+    wardrobeTips: {
+      outerwear: 'Espresso wool overcoats, forest green leather jackets, and deep camel trenches.',
+      metals: 'Antique yellow gold, bronze, and brushed copper.',
+      fabrics: 'Heavy cashmere, suede, structured wool, and silk twill.',
+    },
+    faq: [
+      {
+        q: 'Can Deep Autumn wear black?',
+        a: 'Yes—unlike Soft Autumn, Deep Autumn can handle black well when balanced with warm gold jewelry or an espresso/rust scarf.',
+      },
+      {
+        q: 'How is Deep Autumn different from Deep Winter?',
+        a: 'Deep Autumn leans warm and earthy (olive, rust, antique gold), while Deep Winter leans cool and crisp (icy white, sapphire, silver).',
+      },
+    ],
+  },
+  {
+    slug: 'soft-summer-wardrobe-colors',
+    seasonName: 'Soft Summer',
+    undertone: 'Cool Undertone',
+    subTones: ['Soft Summer', 'Muted Cool', 'Neutral-Cool Low Contrast'],
+    seoTitle: 'Soft Summer Wardrobe Colors: Muted Cool Capsule | ColorHelper',
+    seoDescription:
+      'Discover the calm Soft Summer wardrobe palette: dove gray, slate blue, dusty rose, soft cocoa, and effortless neutral outfit pairings.',
+    heroHeadline: 'Soft Summer Wardrobe Colors: Effortless Muted Cool Elegance',
+    heroSub:
+      'Soft Summer shines in hazy, cool, low-contrast hues that look quietly expensive together—dove gray, slate blue, dusty rose, and softened charcoal.',
+    bestSwatches: [
+      { name: 'Slate Blue', hex: '#637A91', note: 'Effortless daily shirting & knitwear neutral' },
+      { name: 'Dusty Rose', hex: '#B88491', note: 'Soft complexion-lifting accent' },
+      { name: 'Dove Gray', hex: '#C3C8CE', note: 'Primary light base over optic white' },
+      { name: 'Soft Charcoal', hex: '#4B525B', note: 'Balanced dark anchor vs. jet black' },
+      { name: 'Muted Eucalyptus', hex: '#7A968E', note: 'Calm cool-green wardrobe bridge' },
+      { name: 'Cool Cocoa', hex: '#6F5D5D', note: 'Understated leather bag & boot tone' },
+    ],
+    worstSwatches: [
+      { name: 'Bright Orange', hex: '#F26419', note: 'Clashes immediately with soft cool undertones' },
+      { name: 'Jet Black', hex: '#080808', note: 'Too harsh near low-contrast features' },
+      { name: 'Warm Mustard', hex: '#C49129', note: 'Makes cool muted skin look sallow' },
+      { name: 'Neon Magenta', hex: '#FF1493', note: 'Overpowers soft muted harmony' },
+    ],
+    lipShades: [
+      'Muted Dusty Rose & Cool Soft Mauve',
+      'Sheer Fig Berry & Soft Plum MLBB',
+      'Velvet Satin Rosewater',
+    ],
+    wardrobeTips: {
+      outerwear: 'Dove gray wool coats, slate navy blazers, and cool taupe trenches.',
+      metals: 'Brushed silver, white gold, and muted satin pewter.',
+      fabrics: 'Cashmere blends, matte silk, washed cotton, and fine merino.',
+    },
+    faq: [
+      {
+        q: 'What is the easiest Soft Summer neutral swap for black?',
+        a: 'Replace jet black blazers and coats with soft charcoal, cool cocoa, or slate navy to brighten your eyes naturally.',
+      },
+      {
+        q: 'Can Soft Summer wear beige?',
+        a: 'Choose cool taupe or greige with a subtle pink/gray cast rather than yellow-based sandy beige.',
+      },
+    ],
+  },
+  {
+    slug: 'true-winter-outfit-colors',
+    seasonName: 'True Winter',
+    undertone: 'Cool Undertone',
+    subTones: ['True Winter', 'Cool Winter', 'Pure High-Contrast'],
+    seoTitle: 'True Winter Outfit Colors: Crisp Neutrals & Jewel Tones | ColorHelper',
+    seoDescription:
+      'Master True Winter outfit colors with crisp optic white, jet black, royal cobalt, icy pink, and sterling silver pairings.',
+    heroHeadline: 'True Winter Outfit Colors: Sharp High-Contrast Essentials',
+    heroSub:
+      'True Winter thrives on icy clarity and unapologetic contrast. Pair optic white with jet black, electric cobalt, pine emerald, and pure cool berry.',
+    bestSwatches: [
+      { name: 'Optic White', hex: '#FFFFFF', note: 'Crispest possible bright base' },
+      { name: 'Jet Black', hex: '#101216', note: 'Tailored structural anchor' },
+      { name: 'Royal Cobalt', hex: '#1E40AF', note: 'High-clarity signature cool blue' },
+      { name: 'Pure Magenta', hex: '#A21CAF', note: 'Crisp statement knit & scarf tone' },
+      { name: 'Icy Blue', hex: '#CFE3F5', note: 'Airy shirt tone paired with charcoal' },
+      { name: 'Deep Pine', hex: '#065F46', note: 'Cold emerald jewel accent' },
+    ],
+    worstSwatches: [
+      { name: 'Warm Camel', hex: '#C68B59', note: 'Looks muddy against icy cool skin' },
+      { name: 'Rust Terracotta', hex: '#B85A3E', note: 'Clashes directly with blue undertones' },
+      { name: 'Olive Drab', hex: '#707348', note: 'Drains crisp Winter brilliance' },
+      { name: 'Butter Cream', hex: '#F3E5AB', note: 'Yellow tint flattens cool clarity' },
+    ],
+    lipShades: [
+      'Blue-Based Ruby Red & Pure Crimson',
+      'Cool Berry Wine & Vivid Fuchsia',
+      'Crisp Rose-Pink Satin',
+    ],
+    wardrobeTips: {
+      outerwear: 'Structured jet black wool, crisp icy gray tailoring, and royal navy coats.',
+      metals: 'Mirror silver, platinum, and white gold.',
+      fabrics: 'Smooth gabardine, crisp poplin, sleek leather, and fine satin.',
+    },
+    faq: [
+      {
+        q: 'Why does camel look dull on True Winter?',
+        a: 'Camel carries warm yellow-brown muting that softens away the sharp icy contrast True Winter needs near the face.',
+      },
+      {
+        q: 'How do I wear gray without looking washed out?',
+        a: 'Choose cool blue-gray or crisp silver-charcoal and pair it with optic white or deep black for contrast.',
+      },
+    ],
+  },
+  {
+    slug: 'light-spring-wardrobe-colors',
+    seasonName: 'Light Spring',
+    undertone: 'Warm Undertone',
+    subTones: ['Light Spring', 'Airy Warm', 'Low-Contrast Luminous'],
+    seoTitle: 'Light Spring Wardrobe Colors: Airy Pastels & Warm Neutrals | ColorHelper',
+    seoDescription:
+      'Build a luminous Light Spring wardrobe with warm ivory, peach, aqua mint, golden sand, and soft clear tones that keep low-contrast skin glowing.',
+    heroHeadline: 'Light Spring Wardrobe Colors: Airy Warmth and Clear Pastels',
+    heroSub:
+      'Light Spring shines in sunlit, lightweight warmth—replacing heavy black and murky browns with warm ivory, soft peach, butter yellow, and fresh aqua.',
+    bestSwatches: [
+      { name: 'Warm Ivory', hex: '#FBF5E8', note: 'Soft luminous everyday neutral' },
+      { name: 'Light Peach', hex: '#F9C5AC', note: 'Brightens warm delicate undertones' },
+      { name: 'Soft Aqua', hex: '#8ED6CC', note: 'Fresh contrasting pastel staple' },
+      { name: 'Warm Sand', hex: '#DFC9A8', note: 'Airy trench and trouser tone' },
+      { name: 'Butter Yellow', hex: '#F8DF8B', note: 'Sunlit spring accent shade' },
+      { name: 'Warm Light Navy', hex: '#3B567D', note: 'Lighter dark anchor instead of black' },
+    ],
+    worstSwatches: [
+      { name: 'Jet Black', hex: '#0A0A0A', note: 'Overpowers airy delicate contrast' },
+      { name: 'Dark Espresso', hex: '#3B281E', note: 'Feels overly heavy near the jaw' },
+      { name: 'Dusty Charcoal', hex: '#585C63', note: 'Mutes natural Spring brightness' },
+      { name: 'Deep Burgundy', hex: '#5B1F31', note: 'Too dark and cool-heavy' },
+    ],
+    lipShades: [
+      'Glossy Peach Coral & Warm Apricot',
+      'Sheer Pink-Coral Balm',
+      'Fresh Strawberry Tint',
+    ],
+    wardrobeTips: {
+      outerwear: 'Warm sand trenches, cream ivory blazers, and soft sky-blue knits.',
+      metals: 'Delicate light gold, champagne gold, and soft rose gold.',
+      fabrics: 'Crisp cotton, silk chiffon, airy linen, and fine-gauge cashmere.',
+    },
+    faq: [
+      {
+        q: 'What should Light Spring wear instead of black trousers?',
+        a: 'Try warm taupe, golden sand, light camel, or soft marine navy to keep the outfit balanced and luminous.',
+      },
+      {
+        q: 'How do I distinguish Light Spring from Light Summer?',
+        a: 'Light Spring glows in warm ivory and peach; Light Summer glows in cool dove gray and soft rose-lavender.',
+      },
+    ],
+  },
 ];
 
 export function getSeasonGuide(slug: string): SeasonGuide | undefined {

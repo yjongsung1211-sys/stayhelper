@@ -4,6 +4,9 @@ import { COLORHELPER_SEASONS } from '@/lib/colorhelper-seasons';
 import { STAYHELPER_GUIDES } from '@/lib/stayhelper-guides';
 import { STYLINGHELPER_GUIDES } from '@/lib/stylinghelper-guides';
 import { BEAUTYHELPER_GUIDES } from '@/lib/beautyhelper-guides';
+import { WEDDINGHELPER_GUIDES } from '@/lib/weddinghelper-guides';
+import { ROOMHELPER_GUIDES } from '@/lib/roomhelper-guides';
+import { SEOULHELPER_GUIDES } from '@/lib/seoulhelper-guides';
 
 export const dynamic = 'force-dynamic';
 
@@ -12,13 +15,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const host = (headers().get('x-forwarded-host') || headers().get('host') || '').toLowerCase();
 
   if (host.includes('weddinghelper')) {
+    const weddingGuideEntries: MetadataRoute.Sitemap = WEDDINGHELPER_GUIDES.map((g) => ({
+      url: `https://www.weddinghelper.love/weddinghelper/${g.slug}`,
+      lastModified: now,
+      changeFrequency: 'weekly',
+      priority: 0.95,
+    }));
     return [
       { url: 'https://www.weddinghelper.love', lastModified: now, changeFrequency: 'daily', priority: 1.0 },
       { url: 'https://www.weddinghelper.love/gallery', lastModified: now, changeFrequency: 'daily', priority: 0.9 },
-      { url: 'https://www.weddinghelper.love/weddinghelper/lake-como-wedding-photo-guide', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
-      { url: 'https://www.weddinghelper.love/weddinghelper/amalfi-coast-elopement-photos', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
-      { url: 'https://www.weddinghelper.love/weddinghelper/destination-wedding-photo-budget', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
-      { url: 'https://www.weddinghelper.love/weddinghelper/ai-wedding-portrait-preview-guide', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
+      ...weddingGuideEntries,
     ];
   }
 
@@ -63,15 +69,32 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.95,
   }));
 
+  const roomGuideEntries: MetadataRoute.Sitemap = ROOMHELPER_GUIDES.map((g) => ({
+    url: `https://personalcolorhelper.com/roomhelper/${g.slug}`,
+    lastModified: now,
+    changeFrequency: 'weekly',
+    priority: 0.95,
+  }));
+
+  const seoulGuideEntries: MetadataRoute.Sitemap = SEOULHELPER_GUIDES.map((g) => ({
+    url: `https://personalcolorhelper.com/seoulhelper/${g.slug}`,
+    lastModified: now,
+    changeFrequency: 'weekly',
+    priority: 0.95,
+  }));
+
   return [
     { url: 'https://personalcolorhelper.com', lastModified: now, changeFrequency: 'weekly', priority: 0.9 },
     ...colorHelperEntries,
+    { url: 'https://personalcolorhelper.com/roomhelper', lastModified: now, changeFrequency: 'daily', priority: 1.0 },
+    ...roomGuideEntries,
     { url: 'https://personalcolorhelper.com/seoulhelper', lastModified: now, changeFrequency: 'daily', priority: 1.0 },
     { url: 'https://personalcolorhelper.com/seoulhelper/best-5-star-hotels-seoul', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     { url: 'https://personalcolorhelper.com/seoulhelper/korea-tax-refund-guide', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     { url: 'https://personalcolorhelper.com/seoulhelper/guia-seul-tax-free', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     { url: 'https://personalcolorhelper.com/seoulhelper/incheon-airport-to-seoul-guide', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     { url: 'https://personalcolorhelper.com/seoulhelper/seongsu-dong-guide-2026', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
+    ...seoulGuideEntries,
     { url: 'https://personalcolorhelper.com/beautyhelper', lastModified: now, changeFrequency: 'daily', priority: 1.0 },
     { url: 'https://personalcolorhelper.com/beautyhelper/olive-young-best-sellers-2026', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     ...beautyGuideEntries,

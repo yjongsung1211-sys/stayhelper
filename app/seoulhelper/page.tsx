@@ -3,6 +3,7 @@
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import curatedData from '@/data/seoulhelper_curated.json';
+import { SEOULHELPER_GUIDES } from '@/lib/seoulhelper-guides';
 
 type Lang = 'en' | 'es' | 'kr';
 
@@ -895,6 +896,23 @@ export default function SeoulHelperPage() {
                 Exact ₩15,000+ refund brackets, instant passport deduction rules &amp; airport kiosk steps.
               </p>
             </Link>
+            {SEOULHELPER_GUIDES.map((g) => (
+              <Link
+                key={g.slug}
+                href={`/seoulhelper/${g.slug}`}
+                className="rounded-xl border border-[#E6DDD0] bg-[#FAF6EE] p-4 transition hover:border-[#B83B2A]"
+              >
+                <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-[#B83B2A]">
+                  {g.category}
+                </p>
+                <h3 className="mt-1 text-sm font-bold text-[#1E242B]">
+                  {g.h1} &rarr;
+                </h3>
+                <p className="mt-1 line-clamp-2 text-xs text-[#5E574D]">
+                  {g.seoDescription}
+                </p>
+              </Link>
+            ))}
           </div>
         </section>
       </main>

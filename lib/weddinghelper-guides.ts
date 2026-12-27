@@ -219,6 +219,166 @@ export const WEDDINGHELPER_GUIDES: WeddingGuide[] = [
     ctaCopy:
       'Explore WeddingHelper’s 12 free AI wedding photo previews to clarify your preferred style and destination before booking your photographer.',
   },
+  {
+    slug: 'paris-wedding-photo-guide',
+    category: 'PARIS · DESTINATION PLANNING',
+    seoTitle: 'Paris Wedding & Elopement Photo Guide: Best Spots & Costs (2026) | WeddingHelper',
+    seoDescription:
+      'Plan timeless Paris wedding portraits across Trocadero, Palais Royal, and Seine bridges with realistic sunrise timing, permits, and cost ranges.',
+    h1: 'Paris Wedding Photo Guide: Iconic Spots, Timing, and Costs',
+    lead: 'Paris rewards early risers—sunrise along the Seine delivers calm limestone arches, soft golden haze, and empty colonnades before daytime crowds arrive.',
+    checklistHeading: 'Four Details to Plan for Paris Portraits',
+    checklist: [
+      {
+        title: 'Start at sunrise for iconic backdrops',
+        detail: 'Schedule Trocadero, Pont Alexandre III, and Palais Royal within the first 90 minutes after sunrise for serene unobstructed framing.',
+      },
+      {
+        title: 'Group nearby stops together',
+        detail: 'Traffic slows cross-river taxis quickly; pair neighboring landmarks on foot so less coverage time disappears in transit.',
+      },
+      {
+        title: 'Confirm private garden rules',
+        detail: 'Public squares differ from private hotel terraces and paid venues—verify commercial photography rules in advance.',
+      },
+      {
+        title: 'Prepare editorial wardrobe layers',
+        detail: 'Chic ivory wraps, umbrellas, and comfortable walking flats keep shoots effortless between cobblestones.',
+      },
+    ],
+    faq: [
+      {
+        q: 'How many hours do we need for Paris wedding photos?',
+        a: 'Two to three focused sunrise hours usually cover 2–3 classic stops comfortably without rushing.',
+      },
+      {
+        q: 'Which season looks softest in Paris?',
+        a: 'Late spring (May) and early autumn (September–October) balance mild morning weather with warm architectural light.',
+      },
+    ],
+    ctaHeadline: 'Preview Classic Paris Portrait Moods Free',
+    ctaCopy: 'Compare editorial Parisian concepts inside WeddingHelper’s 12 free AI wedding previews before briefing your photographer.',
+  },
+  {
+    slug: 'bali-wedding-photo-guide',
+    category: 'BALI · TROPICAL DESTINATION',
+    seoTitle: 'Bali Cliffside & Villa Wedding Photo Guide (2026) | WeddingHelper',
+    seoDescription:
+      'Compare Uluwatu cliffside villas, Ubud jungle terraces, golden-hour timing, humidity tips, and photography planning for Bali weddings.',
+    h1: 'Bali Wedding Photo Guide: Cliffs, Jungle Terraces, and Timing',
+    lead: 'From dramatic Uluwatu ocean cliffs to quiet emerald valleys in Ubud, Bali lets couples mix lush botanicals with golden sunset horizons in a single weekend.',
+    checklistHeading: 'Four Bali Planning Essentials',
+    checklist: [
+      {
+        title: 'Dry season vs. lush green season',
+        detail: 'May–September offers reliable sunset skies; shoulder months deliver dramatic greenery and softer resort rates.',
+      },
+      {
+        title: 'Account for island driving times',
+        detail: 'Allow generous buffers between Ubud and southern cliff resorts—coastal traffic regularly stretches short distances.',
+      },
+      {
+        title: 'Humidity-friendly hair & fabric',
+        detail: 'Breathable silk, light organza, and soft updos photograph cleanly through tropical afternoon warmth.',
+      },
+      {
+        title: 'Confirm resort exclusivity fees',
+        detail: 'Private villas often charge separate event or outside-vendor access fees; confirm terms before signing.',
+      },
+    ],
+    faq: [
+      {
+        q: 'When is golden hour in Bali?',
+        a: 'Bali sits close to the equator, so sunset stays remarkably consistent year-round—typically around 6:00–6:35 PM.',
+      },
+      {
+        q: 'Should we combine Ubud and Uluwatu portraits?',
+        a: 'Split them across two separate days (welcome morning in Ubud, ceremony sunset in Uluwatu) rather than spending hours in traffic.',
+      },
+    ],
+    ctaHeadline: 'Test Tropical Resort Portrait Concepts Free',
+    ctaCopy: 'Explore serene villa and coastal wedding portrait directions with WeddingHelper before locking your venue.',
+  },
+  {
+    slug: 'kyoto-prewedding-photo-guide',
+    category: 'KYOTO · PRE-WEDDING GUIDE',
+    seoTitle: 'Kyoto Pre-Wedding Photography Guide: Seasons & Etiquette (2026) | WeddingHelper',
+    seoDescription:
+      'Plan respectful Kyoto pre-wedding portraits covering cherry blossom timing, autumn foliage, private temple permits, and sunrise street routes.',
+    h1: 'Kyoto Pre-Wedding Photo Guide: Seasons, Routes, and Etiquette',
+    lead: 'Kyoto blends wooden machiya lanes, bamboo groves, and serene moss gardens—requiring thoughtful etiquette and early timing to honor local rules.',
+    checklistHeading: 'Four Kyoto Shoot Rules',
+    checklist: [
+      {
+        title: 'Respect private alley bans',
+        detail: 'Certain historic Gion side streets strictly prohibit tourist and commercial shoots; confirm permitted routes with a local photographer.',
+      },
+      {
+        title: 'Peak sakura vs. autumn momiji',
+        detail: 'Book 6–10 months ahead for late March cherry blossoms or mid-November crimson maple foliage.',
+      },
+      {
+        title: 'Private garden access windows',
+        detail: 'Many temples reserve private morning portrait slots by permit—worth asking about for calm, crowd-free frames.',
+      },
+      {
+        title: 'Minimalist silhouettes work best',
+        detail: 'Clean ivory gowns, sleek dark tailoring, or classic kimono echo Kyoto’s quiet timber architecture gracefully.',
+      },
+    ],
+    faq: [
+      {
+        q: 'What is the calmest month for Kyoto pre-wedding photos?',
+        a: 'Early May (fresh green maple season) and late January (quiet winter clarity) offer gorgeous calm backdrops with fewer crowds.',
+      },
+      {
+        q: 'Do we need a local photographer who knows permits?',
+        a: 'Strongly recommended—local Kyoto studios navigate temple booking rules and restricted residential streets effortlessly.',
+      },
+    ],
+    ctaHeadline: 'Preview Quiet Architectural Portrait Styles Free',
+    ctaCopy: 'Explore 12 AI wedding photo concepts free on WeddingHelper before planning your international shoot.',
+  },
+  {
+    slug: 'santorini-wedding-photo-guide',
+    category: 'SANTORINI · AEGEAN COAST',
+    seoTitle: 'Santorini Wedding & Elopement Photo Guide (2026) | WeddingHelper',
+    seoDescription:
+      'Plan crisp Santorini wedding photos in Oia and Imerovigli: wind strategy, midday shade, terrace privacy, and sunset timing.',
+    h1: 'Santorini Wedding Photo Guide: Whitewashed Terraces & Aegean Light',
+    lead: 'Cycladic white plaster reflects intense Mediterranean sun—smart sunrise timing and sheltered terraces make Santorini portraits feel serene and luminous instead of squinted.',
+    checklistHeading: 'Four Santorini Portrait Tips',
+    checklist: [
+      {
+        title: 'Choose Imerovigli for calmer privacy',
+        detail: 'Compared to packed Oia alleys, Imerovigli cliff terraces deliver sweeping caldera views with far gentler foot traffic.',
+      },
+      {
+        title: 'Plan for Aegean breezes',
+        detail: 'Summer Meltemi winds sweep high ridges—secure veils thoughtfully and pick fabrics that move gracefully.',
+      },
+      {
+        title: 'Shoot early morning for soft white tones',
+        detail: 'Morning side-light preserves gentle plaster texture without harsh midday glare bouncing off white walls.',
+      },
+      {
+        title: 'Pair with neutral linen and cream',
+        detail: 'Soft ivory, champagne, and crisp slate tailoring harmonize effortlessly against cobalt sea and pale stone.',
+      },
+    ],
+    faq: [
+      {
+        q: 'Why do photographers recommend sunrise in Oia?',
+        a: 'By late afternoon, popular blue-dome overlooks fill shoulder-to-shoulder; sunrise gives clean light and quiet steps.',
+      },
+      {
+        q: 'Is Santorini good for intimate elopements?',
+        a: 'Yes—private caldera villa terraces are designed specifically for small ceremonies and seamless golden-hour portraits.',
+      },
+    ],
+    ctaHeadline: 'Compare Coastal & Cliffside Concepts Free',
+    ctaCopy: 'Preview 12 destination wedding portrait directions free on WeddingHelper—no subscription required.',
+  },
 ];
 
 export function getWeddingGuide(slug: string): WeddingGuide | undefined {
