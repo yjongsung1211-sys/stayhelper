@@ -153,6 +153,12 @@ export default function WeddingHelperGuidePage({ params }: PageProps) {
             >
               View Sample Gallery
             </Link>
+            <Link
+              href="/weddinghelper/budget-calculator"
+              className="rounded-full border border-slate-600 px-6 py-3 text-sm font-semibold text-white transition hover:border-white"
+            >
+              Budget Calculator
+            </Link>
           </div>
         </section>
 

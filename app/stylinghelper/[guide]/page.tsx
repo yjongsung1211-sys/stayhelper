@@ -145,6 +145,12 @@ export default function StylingHelperGuidePage({ params }: PageProps) {
             >
               Explore Lookbooks Free &rarr;
             </Link>
+            <Link
+              href="/stylinghelper/capsule-builder"
+              className="rounded-full border border-slate-600 px-6 py-3 text-sm font-semibold text-white transition hover:border-white"
+            >
+              Open Capsule Builder
+            </Link>
           </div>
         </section>
 

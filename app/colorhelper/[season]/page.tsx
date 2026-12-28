@@ -238,6 +238,12 @@ export default function ColorHelperSeasonPage({ params }: PageProps) {
             >
               Launch Free Virtual Draping &rarr;
             </Link>
+            <Link
+              href="/colorhelper/season-quiz"
+              className="rounded-full border border-slate-600 px-6 py-3 text-sm font-semibold text-white transition hover:border-white"
+            >
+              Take Free 6-Question Quiz
+            </Link>
             <a
               href="https://www.stylinghelper.com"
               target="_blank"

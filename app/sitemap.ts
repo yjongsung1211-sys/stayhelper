@@ -24,6 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     return [
       { url: 'https://www.weddinghelper.love', lastModified: now, changeFrequency: 'daily', priority: 1.0 },
       { url: 'https://www.weddinghelper.love/gallery', lastModified: now, changeFrequency: 'daily', priority: 0.9 },
+      { url: 'https://www.weddinghelper.love/weddinghelper/budget-calculator', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
       ...weddingGuideEntries,
     ];
   }
@@ -37,6 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }));
     return [
       { url: 'https://www.stylinghelper.com', lastModified: now, changeFrequency: 'daily', priority: 1.0 },
+      { url: 'https://www.stylinghelper.com/stylinghelper/capsule-builder', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
       ...stylingGuideEntries,
     ];
   }
@@ -86,6 +88,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     { url: 'https://personalcolorhelper.com', lastModified: now, changeFrequency: 'weekly', priority: 0.9 },
+    { url: 'https://personalcolorhelper.com/colorhelper/season-quiz', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     ...colorHelperEntries,
     { url: 'https://personalcolorhelper.com/roomhelper', lastModified: now, changeFrequency: 'daily', priority: 1.0 },
     ...roomGuideEntries,
