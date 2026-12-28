@@ -140,6 +140,12 @@ export default function StayHelperGuidePage({ params }: PageProps) {
             >
               Explore &amp; Request VIP Consultation &#8599;
             </Link>
+            <Link
+              href="/stayhelper/vip-value-calculator"
+              className="rounded-full border border-white/40 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
+            >
+              Calculate VIP Perks vs. OTA &#8594;
+            </Link>
           </div>
         </section>
 

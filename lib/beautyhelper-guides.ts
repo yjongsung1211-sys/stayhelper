@@ -367,6 +367,87 @@ export const BEAUTYHELPER_GUIDES: BeautyGuide[] = [
       },
     ],
   },
+  {
+    slug: 'korean-sunscreen-guide-by-skin-type',
+    category: 'K-BEAUTY SKINCARE · SPF GUIDE',
+    seoTitle: 'Korean Sunscreen Guide by Skin Type (2026): Lightweight No-Cast Picks | BeautyHelper',
+    seoDescription:
+      'Match Korean SPF textures cleanly to oily, dry, sensitive, or combination skin—chemical vs. mineral filters, zero white cast, and makeup layering.',
+    h1: 'Korean Sunscreen Guide by Skin Type: Find Your Zero-Cast Daily SPF',
+    lead: 'Korean sunscreens lead globally for serum-like textures that wear invisibly under makeup—matching the right finish to your skin barrier makes daily SPF effortless.',
+    sectionsHeading: 'Four Skin-Type Matching Rules',
+    sections: [
+      { title: 'Oily & Humid-Climate Skin', detail: 'Choose fluid gel-water sunscreens labeled matte-fresh or sebum-balancing without heavy occlusive oils.' },
+      { title: 'Dry & Dehydrated Skin', detail: 'Look for hyaluronic, rice-extract, or ceramide serum creams that double cleanly as morning moisturizer.' },
+      { title: 'Sensitive & Redness-Prone Skin', detail: 'Opt for fragrance-free tone-up mineral filters or centella-calming hybrid formulas tested on sensitive skin.' },
+      { title: 'Seamless Cushion Layering', detail: 'Let SPF settle for 2–3 minutes before pressing cushion makeup thinly to avoid pilling along the jawline.' },
+    ],
+    faq: [
+      { q: 'How much sunscreen should I apply to my face?', a: 'Roughly two full finger-lengths covers the face and neck comfortably for stated SPF protection.' },
+      { q: 'Where should I compare Seoul vs. US sunscreen prices?', a: 'Check BeautyHelper price comparisons before packing extra heavy tubes in checked luggage.' },
+    ],
+  },
+  {
+    slug: 'korean-glass-skin-minimal-routine',
+    category: 'K-BEAUTY SKINCARE · MINIMALIST',
+    seoTitle: 'Minimalist Korean Glass Skin Routine (4 Steps, No 10-Step Clutter) | BeautyHelper',
+    seoDescription:
+      'Achieve calm hydrated glass skin with just four evidence-minded daily steps: gentle cleanse, hydrating toner/essence, barrier moisturizer, and SPF.',
+    h1: 'Minimalist Korean Glass Skin: Four Clean Steps Instead of Ten',
+    lead: 'Healthy luminous skin rarely requires ten conflicting serums. Consistent hydration, barrier lipid support, and daily UV defense drive 90% of visible glow.',
+    sectionsHeading: 'The Four-Step Daily Blueprint',
+    sections: [
+      { title: 'Step 1: Low-pH Gentle Cleanser', detail: 'Cleanse gently without tight squeaky stripping so your natural acid mantle stays balanced morning and night.' },
+      { title: 'Step 2: Layered Humectant Toner', detail: 'Pat one or two thin layers of lightweight panthenol, glycerin, or birch-sap toner onto damp skin.' },
+      { title: 'Step 3: Ceramide Barrier Cream', detail: 'Seal hydration in with a breathable cream matched to indoor AC or dry winter heating.' },
+      { title: 'Step 4: Consistent Morning SPF', detail: 'Daily broad-spectrum sunscreen preserves clarity and prevents uneven tone better than any brightening serum.' },
+    ],
+    faq: [
+      { q: 'Can sensitive skin combine retinoids and exfoliating acids nightly?', a: 'Avoid stacking strong actives on the same night—alternate recovery barrier evenings to protect calm luminosity.' },
+      { q: 'How long until hydration looks visibly smoother?', a: 'Plump surface bounce improves within days, while calm even tone typically compounds over 4 to 8 weeks.' },
+    ],
+  },
+  {
+    slug: 'warm-vs-cool-korean-contour-shades',
+    category: 'MAKEUP TECHNIQUE · UNDERTONES',
+    seoTitle: 'Warm vs. Cool Korean Contour Shades: Stop Muddy Orange Shadows | BeautyHelper',
+    seoDescription:
+      'Learn why Korean grey-taupe contours look dramatically more natural on cool skin while soft cocoa-beige flatters warm undertones.',
+    h1: 'Warm vs. Cool Korean Contour: How to Pick Natural Bone-Structure Shadows',
+    lead: 'Real facial shadows carry muted grey-brown coolness—picking a bronzer-warm contour creates orange stripes under daylight.',
+    filterCategory: 'Eye Palette',
+    sectionsHeading: 'Four Natural Contour Rules',
+    sections: [
+      { title: 'Cool Undertones (Summer & Winter)', detail: 'Reach for sheer ash-taupe, cool greige, or dusty cocoa powders that mimic natural shadow without yellow cast.' },
+      { title: 'Warm Undertones (Spring & Autumn)', detail: 'Select soft toasted oat, muted walnut, or neutral khaki-brown rather than reddish bronzers.' },
+      { title: 'Use Half the Product You Think', detail: 'Tap off excess powder and build feather-light shadow beneath the cheekbone hollow and jawline edge.' },
+      { title: 'Match Nose Contour With Eye Shadow Base', detail: 'Blending soft matte eye contour smoothly through the brow start keeps side lighting cohesive in photos.' },
+    ],
+    faq: [
+      { q: 'Is contour the same as bronzer?', a: 'No—contour sculpts muted natural shadow, whereas bronzer adds warm sun-kissed tone across high points.' },
+      { q: 'How do I check my undertone free before buying?', a: 'Run free virtual color draping on PersonalColorHelper to confirm warm vs. cool neutrality in daylight.' },
+    ],
+  },
+  {
+    slug: 'olive-young-travel-mini-essentials',
+    category: 'TRAVEL BEAUTY · CARRY-ON EDIT',
+    seoTitle: 'Olive Young Travel Mini Essentials (2026): Under 100ml Flight Picks | BeautyHelper',
+    seoDescription:
+      'Pack smart carry-on K-beauty favorites under 100ml: balm cleansers, mist toners, soothing patches, and compact lip/cheek tints.',
+    h1: 'Smart K-Beauty Carry-On Edit: High-Impact Minis Under 100ml',
+    lead: 'Skip bulky glass bottles on flights—compact Korean travel sizes preserve cabin hydration and fit effortlessly through airport security.',
+    sectionsHeading: 'Four Cabin-Ready Categories',
+    sections: [
+      { title: 'Solid Cleansing Balms or Stick Cleansers', detail: 'Spill-proof solid formats clear sunscreen cleanly without counting heavily against your clear liquids pouch.' },
+      { title: 'Hydrocolloid Patches & Spot Pads', detail: 'Weightless overnight blemish patches rescue travel breakouts cleanly without packing extra serums.' },
+      { title: 'Compact Lip-and-Cheek Tints', detail: 'One neutral rose or peach tint tailored to your season simplifies hotel touch-ups in seconds.' },
+      { title: 'Keep Refills Under 100ml', detail: 'Double-check printed bottle ml markings—even half-empty 150ml toner bottles are stopped at security.' },
+    ],
+    faq: [
+      { q: 'Should I buy travel sheet-mask packs in Seoul?', a: 'Sheet masks count sparingly toward weight—buy singles to test first, then pack only proven favorites home.' },
+      { q: 'Do travel minis qualify for instant Tax Refund?', a: 'Yes, when your single qualifying receipt reaches the participating store minimum with your physical passport.' },
+    ],
+  },
 ];
 
 export function getBeautyGuide(slug: string): BeautyGuide | undefined {

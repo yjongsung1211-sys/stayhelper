@@ -489,6 +489,95 @@ export const STYLINGHELPER_GUIDES: StylingGuide[] = [
     ctaCopy:
       'Explore full tonal outfits curated with Shopbop & Nordstrom links on StylingHelper.',
   },
+  {
+    slug: 'summer-linen-quiet-luxury-outfits',
+    category: 'SEASONAL CAPSULE · SUMMER LINEN',
+    seoTitle: 'Summer Linen Quiet Luxury Outfits (2026): Breathable Tailoring Guide | StylingHelper',
+    seoDescription:
+      'Style relaxed linen trousers, crisp cotton shirting, and woven leather sandals without looking rumpled—curated anchor formulas for warm weather.',
+    h1: 'Summer Linen Quiet Luxury: How to Stay Crisp in High Humidity',
+    lead: 'Heavyweight European flax linen, airy woven textures, and structured leather anchors keep summer dressing calm and elevated rather than beach-casual.',
+    pointsHeading: 'Four Summer Proportion Rules',
+    points: [
+      { title: 'Pick Mid-to-Heavyweight Linen Blends', detail: 'Slightly denser linen-cotton weaves drape cleanly over trousers and crease in softer, intentional folds.' },
+      { title: 'Balance Relaxed Width With Clean Footwear', detail: 'Structured flat leather slides or minimalist slingbacks sharpen wide drawstring trousers instantly.' },
+      { title: 'Anchor Warm Whites With Espresso or Cognac', detail: 'Swap stark black summer bags for chocolate suede, tan raffia-leather, or warm ivory.' },
+      { title: 'Stick to Natural Fiber Base Layers', detail: 'Ribbed cotton tanks and lightweight poplin shirts stay breathable through city walks and evening dinners.' },
+    ],
+    faq: [
+      { q: 'How do you keep linen looking neat while traveling?', a: 'Hang pieces immediately in steamy hotel bathrooms and fold loosely rather than rolling tightly.' },
+      { q: 'Are linen sets worth buying?', a: 'Yes—matching shirt-and-trouser columns double as three distinct outfits when split over denim or knitwear.' },
+    ],
+    ctaHeadline: 'Shop Curated Warm-Weather Lookbooks',
+    ctaCopy: 'Preview complete summer outfits paired with real retailer links on StylingHelper.',
+  },
+  {
+    slug: 'autumn-cashmere-layering-formula',
+    category: 'SEASONAL CAPSULE · AUTUMN LAYERS',
+    seoTitle: 'Autumn Cashmere Layering Formula (2026): Rich Neutrals & Texture | StylingHelper',
+    seoDescription:
+      'Master clean fall layering with fine-gauge cashmere, draped knits, suede totes, and tailored wool trousers—zero bulk, effortless polish.',
+    h1: 'Autumn Cashmere Layering: Three Thin Layers Beat One Heavy Coat',
+    lead: 'Transitional weather demands breathable warmth that moves gracefully from crisp mornings to heated interiors.',
+    pointsHeading: 'Four Fall Texture Combinations',
+    points: [
+      { title: 'Base: Crisp White or Cream Cotton Tee', detail: 'A subtle clean neckline edge beneath knitwear brightens your face and preserves structure.' },
+      { title: 'Mid: Fine-Gauge Crewneck or Cardigan', detail: 'Choose oatmeal, espresso, camel, or slate navy knits thin enough to layer cleanly beneath blazers.' },
+      { title: 'Outer: Unstructured Wool Trench or Blazer', detail: 'Soft shoulder pads and generous sleeve width keep layered arms comfortable all day.' },
+      { title: 'Finish With Brushed Suede Textures', detail: 'A chocolate suede tote or ankle boot ties matte wool together with rich seasonal depth.' },
+    ],
+    faq: [
+      { q: 'How should I store cashmere between wears?', a: 'Rest knitwear 24 hours on a flat shelf after wearing and brush gently with a cedar garment comb to reduce pilling.' },
+      { q: 'What scarf color pairs with both camel and black coats?', a: 'Soft heather grey, cream ivory, or deep espresso bridges both warm and dark outerwear effortlessly.' },
+    ],
+    ctaHeadline: 'Browse Fall Layering Lookbooks',
+    ctaCopy: 'Explore complete outerwear, bag, and shoe pairings curated on StylingHelper.',
+  },
+  {
+    slug: 'weekend-smart-minimalist-outfits',
+    category: 'EVERYDAY EDIT · WEEKEND STYLE',
+    seoTitle: 'Weekend Smart Minimalist Outfits: Polished Errands to Brunch | StylingHelper',
+    seoDescription:
+      'Upgrade relaxed jeans, sneakers, and cotton knits into put-together weekend looks using three intentional anchor upgrades.',
+    h1: 'Weekend Smart Minimalist: Look Put Together in Five Minutes',
+    lead: 'Polished weekend dressing never means stiff trousers—just clean washes, proportional outerwear, and intentional everyday leather goods.',
+    pointsHeading: 'Four Easy Weekend Upgrades',
+    points: [
+      { title: 'Swap Oversized Hoodies for Heavyweight Knitwear', detail: 'Structured cotton crewnecks feel equally cozy while framing the collar cleanly.' },
+      { title: 'Choose Straight Mid-Rise Denim', detail: 'Clean indigo, ecru, or washed charcoal hems pair smoothly with loafers and sleek sneakers alike.' },
+      { title: 'Carry a Structured Crossbody or Tote', detail: 'A minimalist leather bag elevates simple tees and denim immediately.' },
+      { title: 'Repeat One Polished Shoe Silhouette', detail: 'Low-profile ivory leather sneakers or soft suede loafers cover markets, travel, and casual dinner seamlessly.' },
+    ],
+    faq: [
+      { q: 'Can weekend capsules stay affordable?', a: 'Yes—invest selectively in your coat, everyday bag, and shoes while rotating affordable crisp cotton base layers.' },
+      { q: 'How do I test which neutrals brighten my skin?', a: 'Try free virtual color draping on PersonalColorHelper before choosing your core coat and knit tones.' },
+    ],
+    ctaHeadline: 'Explore Everyday Lookbooks Free',
+    ctaCopy: 'Discover wearable weekend formulas anchored with verified retail links.',
+  },
+  {
+    slug: 'how-to-build-capsule-shoe-wardrobe',
+    category: 'FOOTWEAR GUIDE · 5-PAIR CAPSULE',
+    seoTitle: '5-Pair Capsule Shoe Wardrobe (2026): Every Season & Dress Code | StylingHelper',
+    seoDescription:
+      'Stop cluttering your closet with painful impulse heels. Five versatile shoe silhouettes carry 95% of office, travel, and dinner outfits.',
+    h1: 'How to Build a 5-Pair Capsule Shoe Wardrobe That Actually Gets Worn',
+    lead: 'Shoes anchor both comfort and formality. Five thoughtful silhouettes in harmonious neutrals outperform twenty rarely worn trend pairs.',
+    pointsHeading: 'The Five Essential Silhouettes',
+    points: [
+      { title: '1. Cushioned Leather Everyday Sneakers', detail: 'Clean off-white, taupe, or espresso leather carries walking days, flights, and casual denim.' },
+      { title: '2. Classic Almond-Toe Loafers', detail: 'Instantly sharpens trousers, trench coats, and relaxed socks from office to weekend.' },
+      { title: '3. Sleek Ankle Boots (Autumn/Winter)', detail: 'Low block heels in black or dark chocolate slip cleanly beneath straight-leg denim and wool skirts.' },
+      { title: '4. Minimalist Slingback Flats or Low Heels', detail: 'Delivers effortless evening elegance without painful arch height.' },
+      { title: '5. Structured Summer Leather Slides', detail: 'Breathable open profiles ground linen trousers and warm-weather dresses cleanly.' },
+    ],
+    faq: [
+      { q: 'Should I pick black or brown loafers first?', a: 'If you wear mostly navy, camel, and cream, espresso brown looks softer; if your closet leans charcoal and optic white, start with black.' },
+      { q: 'How do I make leather shoes last twice as long?', a: 'Alternate wear days with cedar shoe trees and apply subtle waterproofing spray before rainy commutes.' },
+    ],
+    ctaHeadline: 'See Complete Shoe-Anchored Outfits',
+    ctaCopy: 'Browse curated head-to-toe StylingHelper lookbooks paired with verified retail stock.',
+  },
 ];
 
 export function getStylingGuide(slug: string): StylingGuide | undefined {

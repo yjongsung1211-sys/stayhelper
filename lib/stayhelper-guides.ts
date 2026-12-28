@@ -489,6 +489,226 @@ export const STAYHELPER_GUIDES: StayGuide[] = [
     ctaCopy:
       'Compare European mountain retreats with verified thermal spa highlights and VIP perks.',
   },
+  {
+    slug: 'best-luxury-hotels-singapore-2026',
+    category: 'SINGAPORE · ISLAND & CITY RETREATS',
+    seoTitle: 'Best Luxury Hotels in Singapore (2026): Sentosa Sanctuary vs. City Icons | StayHelper',
+    seoDescription:
+      'Compare Singapore’s finest resort and heritage city hotels—weighing Sentosa beach calm, skyline pools, family perks, and eligible free-night offers.',
+    h1: 'Best Luxury Hotels in Singapore: Sentosa Calm vs. Heritage City Living',
+    lead: 'Singapore gives luxury travelers two distinct moods within twenty minutes: lush tropical beachfront pavilions on Sentosa Island and storied heritage suites downtown.',
+    sectionsHeading: 'Four Standards to Compare in Singapore',
+    sections: [
+      { title: 'Island Resort vs. Downtown Hub', detail: 'Sentosa Island suits families and slow mornings beneath rainforest canopies, while Orchard and Marina districts keep Michelin dining and galleries minutes away.' },
+      { title: 'Pool Architecture & Shade', detail: 'In equatorial heat, prioritize multi-tiered lap pools with natural canopy shade, attentive poolside cooling towels, and early-morning lap hours.' },
+      { title: 'Complimentary Airport & City Transfers', detail: 'Check whether suites include Changi chauffeur pickups or private buggy transfers between beach and resort buildings.' },
+      { title: 'Eligible Free-Night Promotions', detail: 'On select shoulder-season dates, look for Stay 3 Pay 2 or Stay 4 Pay 3 promotions paired with daily breakfast for two.' },
+    ],
+    faq: [
+      { q: 'How many nights are ideal in Singapore for a luxury stay?', a: 'Three to four nights allows two unhurried resort mornings alongside dining, gardens, and museum visits downtown.' },
+      { q: 'Which months offer lighter hotel rates in Singapore?', a: 'Late January through early March (outside Lunar New Year peak) and September often offer broader suite availability.' },
+    ],
+    ctaHeadline: 'Compare Singapore Resorts & VIP Perks',
+    ctaCopy: 'Estimate breakfast, credit, and free-night savings side by side on StayHelper before confirming your dates.',
+  },
+  {
+    slug: 'best-luxury-hotels-oman-musandam',
+    category: 'OMAN · DESERT & FJORD SANCTUARIES',
+    seoTitle: 'Oman & Musandam Luxury Resorts Guide (2026): Private Pool Villas | StayHelper',
+    seoDescription:
+      'Plan a barefoot luxury escape to Oman’s Musandam cliffs and private stone villas—evaluating season timing, transfers, dhow sails, and VIP stay offers.',
+    h1: 'Oman & Musandam Luxury Resorts: Stone Villas & Quiet Turquoise Bays',
+    lead: 'Framed by dramatic limestone mountains and calm turquoise water, Oman’s northern Musandam peninsula delivers privacy few coastal destinations can match.',
+    sectionsHeading: 'What Matters Most in Musandam',
+    sections: [
+      { title: 'Private Courtyard Pool Villas', detail: 'Thick Omani stone walls keep private pools sheltered from sea breezes while framing golden cliff views from morning to dusk.' },
+      { title: 'Transfer Logistics from Dubai', detail: 'Factor in border crossing time (~2 hours from Dubai by private SUV) and arrange passport pre-clearance through the resort concierge ahead of travel.' },
+      { title: 'Optional Arrival Experiences', detail: 'Dramatic cliffside arrival options such as paragliding are typically optional paid experiences—never assume they are bundled unless written in your confirmation.' },
+      { title: 'Evening Lantern Dining & Dhow Cruises', detail: 'Wooden dhow cruises along quiet fjords and beachfront lantern dinners define the destination—reserve early during peak winter sun months.' },
+    ],
+    faq: [
+      { q: 'When is the best weather for Musandam, Oman?', a: 'October through April brings warm, sunny beach days and comfortable evening temperatures ideal for outdoor villa dining.' },
+      { q: 'Are eligible 4th-night-free offers available?', a: 'On qualifying dates and villa categories, properties may offer Stay 4 Pay 3 alongside daily breakfast and resort credits.' },
+    ],
+    ctaHeadline: 'Check Musandam Eligible Dates & Terms',
+    ctaCopy: 'Use StayHelper’s free VIP calculator to evaluate 4th-night-free savings before booking.',
+  },
+  {
+    slug: 'best-luxury-hotels-greece-peloponnese',
+    category: 'GREECE · PELOPONNESE & AEGEAN',
+    seoTitle: 'Peloponnese Luxury Resorts Guide (2026): Cliffside Villas & Aegean Calm | StayHelper',
+    seoDescription:
+      'Discover why discerning travelers trade crowded islands for the Peloponnese—comparing private beach coves, marble pavilions, and shoulder-season value.',
+    h1: 'Peloponnese Luxury Hotels: Quiet Greek Coastlines Without Ferry Crowds',
+    lead: 'Just two to three hours from Athens by car (or a short helicopter hop), the Peloponnese delivers olive-grove hilltops, glassy Aegean coves, and spacious private-pool pavilions.',
+    sectionsHeading: 'Key Comparisons for Your Greek Stay',
+    sections: [
+      { title: 'Drive-In Access vs. Island Ferries', detail: 'Avoiding summer ferry queues saves nearly a full vacation day on shorter five- to seven-night European itineraries.' },
+      { title: 'Hilltop Panorama vs. Beach Club Access', detail: 'Elevated marble sanctuaries offer serene 360-degree sea views with complimentary boat or shuttle rides down to private waterfront clubs.' },
+      { title: 'Shoulder-Season Sunshine', detail: 'May, June, September, and early October bring warm swim temperatures, softer rates, and easier restaurant seating.' },
+      { title: 'Breakfast & Private Boat Value', detail: 'Pair daily Greek terrace breakfast with resort credit to offset half-day wooden caique excursions to Spetses or Hydra.' },
+    ],
+    faq: [
+      { q: 'Can you visit Greek islands while staying in the Peloponnese?', a: 'Yes—Spetses and Hydra sit minutes across the calm channel by private water taxi for effortless day trips.' },
+      { q: 'Is the Peloponnese suitable for families or couples?', a: 'Both—multi-bedroom villas serve families cleanly while adult-oriented hilltop suites stay remarkably quiet.' },
+    ],
+    ctaHeadline: 'Explore Aegean Sanctuaries on StayHelper',
+    ctaCopy: 'Compare flexible official rates, beach access, and complimentary breakfast inclusions.',
+  },
+  {
+    slug: 'best-luxury-hotels-lake-como-portofino',
+    category: 'ITALY · LAKE COMO & LIGURIAN RIVIERA',
+    seoTitle: 'Lake Como & Portofino Luxury Hotels (2026): Historic Villas & Sea Views | StayHelper',
+    seoDescription:
+      'Compare Italy’s most romantic waterfront sanctuaries across Lake Como and Portofino—boat docks, historic gardens, seasonal openings, and VIP perks.',
+    h1: 'Lake Como & Portofino Luxury Hotels: Iconic Villas by Water',
+    lead: 'Pairing tranquil alpine lake reflections with the golden cliffs of Portofino creates one of Europe’s finest two-stop luxury itineraries.',
+    sectionsHeading: 'Four Essentials Before Booking',
+    sections: [
+      { title: 'Direct Private Boat Access', detail: 'Waterfront docks transform dinner transfers and sightseeing into effortless Riva cruises instead of winding coastal traffic.' },
+      { title: 'Room Category & Balcony Direction', detail: 'At heritage Italian villas, stepping up one category to a guaranteed lake- or harbor-facing balcony makes the stay unforgettable.' },
+      { title: 'Seasonal Operating Calendar', detail: 'Most classic properties close between late autumn and early spring; confirm exact opening and heated pool dates.' },
+      { title: 'Dining Credits & Concierge Reservations', detail: 'Secure coveted lakeside tables and garden lunches well ahead—VIP bookings include priority confirmation and breakfast for two.' },
+    ],
+    faq: [
+      { q: 'How many days should you split between Lake Como and Portofino?', a: 'Spend three nights on Lake Como and three nights in Portofino for an unhurried six-night Italian coastal loop.' },
+      { q: 'Are airport transfers easy from Milan?', a: 'Yes—Lake Como is about 60–90 minutes from Milan Malpensa, and Portofino is roughly two hours south by private car.' },
+    ],
+    ctaHeadline: 'Compare Italian Villa Perks on StayHelper',
+    ctaCopy: 'Review flexible rates and calculate complimentary breakfast and property credit value.',
+  },
+  {
+    slug: 'best-luxury-hotels-napa-valley',
+    category: 'CALIFORNIA · NAPA VALLEY RETREATS',
+    seoTitle: 'Best Luxury Hotels in Napa Valley (2026): Vineyard Suites & Spa Estates | StayHelper',
+    seoDescription:
+      'Evaluate Napa Valley’s finest modern ranch resorts and vineyard estates—comparing private outdoor showers, mineral pools, dining, and midweek value.',
+    h1: 'Napa Valley Luxury Hotels: Modern Ranch Estates & Vineyard Calm',
+    lead: 'Napa Valley blends rolling vineyard stillness with standout farm-to-table kitchens, geothermal soaking pools, and relaxed California architecture.',
+    sectionsHeading: 'Comparing Wine Country Sanctuaries',
+    sections: [
+      { title: 'Location: Carneros vs. St. Helena & Calistoga', detail: 'Southern Carneros cuts transfer time from San Francisco and offers breezy bay views, while up-valley retreats immerse you closer to hillside wineries.' },
+      { title: 'Cottage Privacy & Outdoor Spaces', detail: 'Prioritize standalone cottages with fire pits, soaking tubs, and shaded patios rather than traditional corridor hotel wings.' },
+      { title: 'Midweek Rates & Credits', detail: 'Arriving Sunday through Wednesday routinely lowers nightly rates significantly while keeping winery tasting calendars calm.' },
+      { title: 'Complimentary House Cars', detail: 'Check radius limits on courtesy house cars so evening dinner trips require zero designated-driver planning.' },
+    ],
+    faq: [
+      { q: 'When is the quietest pleasant season in Napa Valley?', a: 'Late April through June and early November offer mild afternoon light without peak harvest crowds.' },
+      { q: 'Do Napa luxury resorts offer spa credits?', a: 'Yes—VIP preferred-partner bookings frequently include daily breakfast for two plus a $100 spa or dining credit.' },
+    ],
+    ctaHeadline: 'Model Napa Valley VIP Savings',
+    ctaCopy: 'Check midweek free-night scenarios and dining credit value with StayHelper’s free calculator.',
+  },
+  {
+    slug: 'best-luxury-hotels-madrid-ibiza',
+    category: 'SPAIN · MADRID & IBIZA',
+    seoTitle: 'Madrid & Ibiza Luxury Hotels (2026): Design Sanctuaries & Coastal Calm | StayHelper',
+    seoDescription:
+      'Combine Madrid’s architectural boutique elegance with Ibiza’s quiet northern coast—comparing rooftop pools, wellness programs, and stay-longer offers.',
+    h1: 'Madrid & Ibiza Luxury Hotels: City Design Meets Balearic Stillness',
+    lead: 'A short one-hour flight links Madrid’s museum boulevards and late-night dining with Ibiza’s pine-scented cliffs and slow wellness sanctuaries.',
+    sectionsHeading: 'How to Choose Well in Spain',
+    sections: [
+      { title: 'Salamanca & Chamberi Calm in Madrid', detail: 'Stay near Retiro Park or Salamanca for walkable galleries, tree-lined mornings, and serene courtyard interiors.' },
+      { title: 'Northern Ibiza Serenity', detail: 'Trade party-heavy south strips for quiet northern coves focused on Mediterranean farm dining, sound baths, and sunset terraces.' },
+      { title: 'Direct Sunlight & Acoustic Glass', detail: 'Verify thick sound-insulated windows in Madrid and shaded pergola seating on Balearic terraces for warm July–August days.' },
+      { title: 'Eligible Stay-Longer Deals', detail: 'On shoulder dates in May, June, and October, compare Stay 4 Pay 3 packages against room-only OTA totals.' },
+    ],
+    faq: [
+      { q: 'Is Ibiza worth visiting outside peak summer?', a: 'Yes—May, June, and October deliver warm sea days, calm beaches, and far stronger suite availability.' },
+      { q: 'How long is the flight between Madrid and Ibiza?', a: 'Direct flights run frequently throughout the day and take just over one hour.' },
+    ],
+    ctaHeadline: 'Plan Your Spain Pairing on StayHelper',
+    ctaCopy: 'Verify eligible seasonal promotions and breakfast inclusions before reserving.',
+  },
+  {
+    slug: 'best-luxury-hotels-koh-samui-thailand',
+    category: 'THAILAND · KOH SAMUI',
+    seoTitle: 'Best Luxury Hotels in Koh Samui (2026): Private Pool Villas & Cliffside Bays | StayHelper',
+    seoDescription:
+      'Choose the right Koh Samui hillside or beachfront resort—comparing monsoon calendars, swimmable beaches, villa privacy, and breakfast perks.',
+    h1: 'Koh Samui Luxury Hotels: Hillside Pool Villas & Sheltered Coves',
+    lead: 'Coconut groves cascade straight into turquoise Gulf waters on Koh Samui, where standalone pool villas deliver generous indoor-outdoor living at compelling value.',
+    sectionsHeading: 'Smart Booking Checks for Koh Samui',
+    sections: [
+      { title: 'Respect the Gulf Weather Calendar', detail: 'Unlike Phuket on the Andaman side, Koh Samui enjoys drier skies from January through August—verify heavy-rain peak months (late October–November).' },
+      { title: 'Beach Swimmability vs. Cliff Drama', detail: 'High headland villas offer unbeatable panoramic sunsets; sheltered cove beaches guarantee calm direct swims at high and low tide.' },
+      { title: 'Buggy Wait Times & Villa Steps', detail: 'Ask about hillside gradient if traveling with young children or older parents, and favor properties with dedicated butler response.' },
+      { title: 'Dining Credits & Thai Breakfasts', detail: 'Daily breakfast spreads mixing tropical fruit, made-to-order noodle soups, and French pastries add major everyday value.' },
+    ],
+    faq: [
+      { q: 'How far is Koh Samui Airport from top luxury resorts?', a: 'Most northern and northeastern peninsula sanctuaries sit just 15 to 25 minutes from Samui Airport.' },
+      { q: 'Should I book a pool villa even for a short stay?', a: 'Yes—private plunge pools and shaded salas define the Koh Samui rhythm and protect afternoon quiet.' },
+    ],
+    ctaHeadline: 'Compare Thailand Sanctuary Perks',
+    ctaCopy: 'Check total effective nightly cost including breakfast and dining credits on StayHelper.',
+  },
+  {
+    slug: 'best-luxury-hotels-london-mayfair',
+    category: 'UNITED KINGDOM · LONDON MAYFAIR',
+    seoTitle: 'Best Luxury Hotels in Mayfair, London (2026): Classic Grandeur & Quiet Suites | StayHelper',
+    seoDescription:
+      'Compare London Mayfair’s finest five-star hotels—evaluating historic service, afternoon tea, tube/park access, suite size, and VIP amenities.',
+    h1: 'London Mayfair Luxury Hotels: Timeless Service & Parkside Access',
+    lead: 'Between Hyde Park and Bond Street, Mayfair pairs classic British hospitality, wood-paneled bars, and effortless walks to London’s museums and theaters.',
+    sectionsHeading: 'Four Details That Matter in Mayfair',
+    sections: [
+      { title: 'Square Footage & Natural Light', detail: 'Historic London buildings vary widely in room layout—compare exact square footage and courtyard vs. street-facing windows.' },
+      { title: 'Breakfast & Afternoon Tea Quality', detail: 'With London five-star breakfasts easily exceeding $90–$120 for two daily, complimentary breakfast perks immediately shift overall value.' },
+      { title: 'Concierge Theater & Dining Access', detail: 'Use your pre-arrival concierge desk for Sunday roasts, private gallery tours, and West End seats.' },
+      { title: 'Arrival Flexibility', detail: 'Early check-in priority after overnight transatlantic flights is one of the highest-impact benefits of preferred-partner bookings.' },
+    ],
+    faq: [
+      { q: 'Which month is best for Mayfair hotel value?', a: 'January through early March and November typically bring calmer rates than peak June–July or festive December.' },
+      { q: 'Are VIP perks applicable to standard flexible rates?', a: 'Yes—breakfast for two, property credits, and upgrade priority typically attach to official flexible rates at no added fee.' },
+    ],
+    ctaHeadline: 'Calculate London VIP Perks Free',
+    ctaCopy: 'See how daily breakfast and flexible-rate credits affect your real Mayfair stay cost.',
+  },
+  {
+    slug: 'best-luxury-hotels-dubai-desert-beach',
+    category: 'UAE · DUBAI BEACH & DESERT',
+    seoTitle: 'Dubai Luxury Hotels (2026): Quiet Beachfront vs. Private Desert Dunes | StayHelper',
+    seoDescription:
+      'Pair Dubai’s serene beachfront sanctuaries with conservation-reserve desert villas—evaluating winter weather, airport transfers, and family value.',
+    h1: 'Dubai Luxury Hotels: Calm Waterfront Suites & Desert Conservation Villas',
+    lead: 'Beyond skyline towers, Dubai rewards travelers who split nights between a low-rise beachfront sanctuary and an ultra-quiet dune reserve an hour inland.',
+    sectionsHeading: 'How to Compare Dubai Stays',
+    sections: [
+      { title: 'Beachfront Orientation & Sun Hours', detail: 'Check private beach width, lifeguard-staffed calm lagoons, and whether pools are chilled in warm months and heated in winter.' },
+      { title: 'Two-Stop City & Desert Rhythm', detail: 'Three nights by the sea followed by two nights surrounded by sand dunes balances dining energy with deep night-sky silence.' },
+      { title: 'Winter Peak vs. Shoulder Sunshine', detail: 'November through March brings crisp 24–28°C days; late October and April offer warm pools with noticeably softer suite pricing.' },
+      { title: 'Half-Board vs. Breakfast & Credits', detail: 'Compare whether your preferred booking channel offers complimentary breakfast plus resort credit against package rates.' },
+    ],
+    faq: [
+      { q: 'How far is the desert reserve from Dubai International Airport?', a: 'Most luxury conservation retreats sit 45 to 60 minutes east of DXB via private chauffeur.' },
+      { q: 'Is Dubai good for stopovers?', a: 'Yes—even a 48-hour luxury stopover delivers seamless private transfers, beach rest, and standout dining.' },
+    ],
+    ctaHeadline: 'Compare Dubai Stay Options on StayHelper',
+    ctaCopy: 'Evaluate nightly totals, breakfast inclusions, and multi-night credits before booking.',
+  },
+  {
+    slug: 'best-luxury-hotels-hokkaido-niseko-onsen',
+    category: 'JAPAN · HOKKAIDO & NISEKO',
+    seoTitle: 'Hokkaido & Niseko Luxury Hotels (2026): Powder Ski & Private Onsen | StayHelper',
+    seoDescription:
+      'Plan a luxury winter ski or summer green-season retreat in Hokkaido—comparing ski-in access, private mineral onsen baths, and booking timelines.',
+    h1: 'Hokkaido & Niseko Luxury Hotels: Deep Powder & Private Mineral Onsen',
+    lead: 'Famous for light winter powder and cool flower-filled summers, Hokkaido blends Japanese hospitality with restorative geothermal soaking.',
+    sectionsHeading: 'Four Standards for Hokkaido',
+    sections: [
+      { title: 'Ski-In/Ski-Out vs. Quiet Forest Village', detail: 'Base-area lodges maximize first-chair convenience, while tranquil forest sanctuaries offer wider mountain views and private outdoor baths.' },
+      { title: 'Natural Mineral Onsen Quality', detail: 'Confirm whether your suite bath draws natural spring water continuously or uses standard heated tap water.' },
+      { title: 'Green Season Calm (June–September)', detail: 'Hokkaido stays comfortably cool when Tokyo turns humid—summer rates deliver spacious suites and farm-fresh seafood value.' },
+      { title: 'Reserve Transfers & Dining Early', detail: 'Peak December–February dates require 8 to 12 months lead time for suites, instructors, and signature kaiseki tables.' },
+    ],
+    faq: [
+      { q: 'How long is the transfer from New Chitose Airport to Niseko?', a: 'Private winter transfers take approximately 2 to 2.5 hours depending on snowfall and road conditions.' },
+      { q: 'When do winter ski reservations open?', a: 'Many luxury lodges release winter inventory up to 12 months in advance, with festive weeks filling first.' },
+    ],
+    ctaHeadline: 'Explore Japan Luxury Sanctuaries',
+    ctaCopy: 'Compare flexible official rates, onsen suites, and VIP amenities side by side on StayHelper.',
+  },
 ];
 
 export function getStayGuide(slug: string): StayGuide | undefined {

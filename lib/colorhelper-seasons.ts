@@ -714,6 +714,98 @@ export const COLORHELPER_SEASONS: SeasonGuide[] = [
       },
     ],
   },
+  {
+    slug: 'true-autumn-wardrobe-colors',
+    seasonName: 'True Autumn',
+    undertone: 'Warm Undertone',
+    subTones: ['True Autumn (Warm Autumn)'],
+    seoTitle: 'True Autumn Wardrobe Colors: Best Warm Neutrals, Metals & Lip Shades | ColorHelper',
+    seoDescription:
+      'Build an effortless True Autumn wardrobe with camel, warm olive, terracotta, rust, and brushed gold—plus colors to skip and free virtual draping.',
+    heroHeadline: 'True Autumn Wardrobe Colors: Golden Earthiness Without Dullness',
+    heroSub:
+      'True Autumn thrives in rich, undeniably warm pigments inspired by sunlit autumn forests—skipping icy cool grays and sharp neon brights.',
+    bestSwatches: [
+      { name: 'Warm Camel', hex: '#C69763', note: 'Signature trench & coat neutral' },
+      { name: 'Terracotta', hex: '#B95E3E', note: 'Instant healthy complexion lift' },
+      { name: 'Moss Olive', hex: '#636B3F', note: 'Refined everyday trouser base' },
+      { name: 'Warm Cream', hex: '#F2E7D3', note: 'Luminous tee & silk blouse tone' },
+      { name: 'Burnished Rust', hex: '#9A462C', note: 'Rich knitwear statement hue' },
+      { name: 'Golden Bronze', hex: '#8A673B', note: 'Flattering leather & metal anchor' },
+    ],
+    worstSwatches: [
+      { name: 'Icy Blue-Pink', hex: '#E8B8D8', note: 'Clashes against golden warmth' },
+      { name: 'Pure Optic White', hex: '#FFFFFF', note: 'Feels stark near warm undertones' },
+      { name: 'Cool Silver Gray', hex: '#9FA7B2', note: 'Makes warm skin look tired' },
+      { name: 'Electric Fuchsia', hex: '#FF1493', note: 'Overpowers earthy harmony' },
+    ],
+    lipShades: [
+      'Spiced Terracotta & Warm Brick',
+      'Cinnamon Coral & Roasted Peach',
+      'Warm Copper Nude Gloss',
+    ],
+    wardrobeTips: {
+      outerwear: 'Camel wool coats, olive utility jackets, and warm chocolate suede blazers.',
+      metals: 'Brushed yellow gold, antique brass, and warm bronze.',
+      fabrics: 'Cashmere, brushed wool, suede, textured linen, and warm silk.',
+    },
+    faq: [
+      {
+        q: 'How is True Autumn different from Deep Autumn?',
+        a: 'True Autumn centers on pure warmth with medium depth; Deep Autumn leans darker and handles near-black espresso effortlessly.',
+      },
+      {
+        q: 'Can True Autumn wear denim?',
+        a: 'Yes—warm mid-blue, raw indigo, or soft ecru denim integrates cleanly with camel and terracotta.',
+      },
+    ],
+  },
+  {
+    slug: 'true-summer-wardrobe-colors',
+    seasonName: 'True Summer',
+    undertone: 'Cool Undertone',
+    subTones: ['True Summer (Cool Summer)'],
+    seoTitle: 'True Summer Wardrobe Colors: Best Cool Blues, Rose & Neutrals | ColorHelper',
+    seoDescription:
+      'Discover your True Summer wardrobe palette: soft slate blue, cool rosewood, dove gray, cocoa-taupe, and silver metals—try free virtual draping.',
+    heroHeadline: 'True Summer Wardrobe Colors: Calm Cool Clarity & Effortless Polish',
+    heroSub:
+      'True Summer shines in smooth, unmistakably cool blues, muted berries, and soft grays—replacing orange, mustard, and harsh jet black.',
+    bestSwatches: [
+      { name: 'Soft Slate Blue', hex: '#6F8BA4', note: 'Elevated signature shirt & knit hue' },
+      { name: 'Cool Rose', hex: '#C68598', note: 'Effortless flattering cheek & lip tone' },
+      { name: 'Dove Gray', hex: '#B4B9C1', note: 'Calm alternative to warm beige' },
+      { name: 'Raspberry Rose', hex: '#9E4B6A', note: 'Refined evening accent color' },
+      { name: 'Cool Soft White', hex: '#F3F6FA', note: 'Clean neckline brightener' },
+      { name: 'Dusty Navy', hex: '#394B63', note: 'Sophisticated dark suit anchor' },
+    ],
+    worstSwatches: [
+      { name: 'Warm Mustard', hex: '#D49E2A', note: 'Casts yellow shadows on cool skin' },
+      { name: 'Bright Orange', hex: '#F26419', note: 'Creates harsh undertone clash' },
+      { name: 'Golden Camel', hex: '#C59A5B', note: 'Reads overly warm near the face' },
+      { name: 'Stark Jet Black', hex: '#09090B', note: 'Feels heavier than soft dusty navy' },
+    ],
+    lipShades: [
+      'Cool Dusty Rose & Soft Mauve',
+      'Sheer Berry Stain & Petal Pink',
+      'Muted Plum-Rose Satin',
+    ],
+    wardrobeTips: {
+      outerwear: 'Dove gray wool coats, dusty navy trench coats, and cool blue-slate blazers.',
+      metals: 'Polished silver, white gold, and cool rhodium finishes.',
+      fabrics: 'Matte crepe, fine merino, crisp cotton poplin, and fluid silk.',
+    },
+    faq: [
+      {
+        q: 'How is True Summer different from Soft Summer?',
+        a: 'True Summer carries clearer cool blueness and higher saturation; Soft Summer leans more muted and neutral-grayed.',
+      },
+      {
+        q: 'What neutral works instead of camel for True Summer?',
+        a: 'Choose cool mushroom taupe, dove gray, or soft blue-charcoal for an effortlessly polished palette.',
+      },
+    ],
+  },
 ];
 
 export function getSeasonGuide(slug: string): SeasonGuide | undefined {

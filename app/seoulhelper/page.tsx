@@ -896,6 +896,20 @@ export default function SeoulHelperPage() {
                 Exact ₩15,000+ refund brackets, instant passport deduction rules &amp; airport kiosk steps.
               </p>
             </Link>
+            <Link
+              href="/seoulhelper/itinerary-builder"
+              className="rounded-xl border border-[#1F5C4E] bg-[#1F5C4E] p-4 text-[#FAF6EE] transition hover:bg-[#17483D]"
+            >
+              <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-[#CBE0D9]">
+                FREE INTERACTIVE TOOL
+              </p>
+              <h3 className="mt-1 text-sm font-bold text-white">
+                Seoul 3-Day &amp; 5-Day Itinerary &amp; Tax Refund Builder &rarr;
+              </h3>
+              <p className="mt-1 text-xs text-[#DCEBE6]">
+                Generate a subway-ready route by travel style with instant VAT refund math and one-click copy.
+              </p>
+            </Link>
             {SEOULHELPER_GUIDES.map((g) => (
               <Link
                 key={g.slug}

@@ -263,6 +263,138 @@ export const SEOULHELPER_GUIDES: SeoulGuide[] = [
     ctaHeadline: 'Plan Every Seoul Transfer Without Guesswork',
     ctaCopy: 'Use SeoulHelper’s free guides, Tax Free calculator, and neighborhood itineraries anytime.',
   },
+  {
+    slug: 'itaewon-haebangchon-cafe-walk',
+    category: 'HAEBANGCHON · HILLSIDE VIEWS',
+    seoTitle: 'Itaewon & Haebangchon Hillside Café & Sunset Walk Guide | SeoulHelper',
+    seoDescription:
+      'Explore Namsan foothills through Haebangchon and Gyeongnidan-gil: rooftop coffee views, indie vinyl bars, bakery lanes, and easy transit exits.',
+    h1: 'Itaewon & Haebangchon Hillside Café and Sunset Walk Guide',
+    lead: 'Perched just below Namsan Mountain, Haebangchon pairs relaxed creative energy with sweeping skyline views far removed from Seoul’s glass business towers.',
+    checklistHeading: 'Four Hillside Route Highlights',
+    checklist: [
+      { title: 'Start at Noksapyeong Station (Exit 2)', detail: 'Walk uphill toward Sinheung Market or hop on the small green village bus (Yongsan 02) to skip the steepest climb.' },
+      { title: 'Midday coffee overlooking Namsan', detail: 'Upper-floor espresso bars open clearest sightlines between 13:00 and 16:00 before dusk crowds arrive.' },
+      { title: 'Browse indie bookshops & vinyl cafés', detail: 'Side alleys hide thoughtful print studios, ceramic shops, and mellow listening rooms.' },
+      { title: 'Finish at sunset terrace dinner', detail: 'Check weekday hours in advance, as several small hillside bakeries close on Mondays or Tuesdays.' },
+    ],
+    faq: [
+      { q: 'Is Haebangchon walkable with a stroller or heavy bags?', a: 'The lanes are steep with stairs—store luggage at your hotel or subway locker and wear cushioned sneakers.' },
+      { q: 'How long does the loop take?', a: 'Plan three relaxed hours including coffee, browsing, and sunset dinner.' },
+    ],
+    ctaHeadline: 'Build Your Complete Seoul Walking Route',
+    ctaCopy: 'Use SeoulHelper’s free 3-day and 5-day itinerary generator with Tax Refund math.',
+  },
+  {
+    slug: 'gangnam-coex-garosugil-guide',
+    category: 'GANGNAM · DESIGN & ARCHITECTURE',
+    seoTitle: 'Gangnam, Garosu-gil & COEX One-Day Architecture & Shopping Guide | SeoulHelper',
+    seoDescription:
+      'Plan a clean south-of-the-river day covering Garosu-gil boutiques, Dosan Park cafés, Bongeunsa Temple, and Starfield COEX Library.',
+    h1: 'Gangnam, Garosu-gil & COEX: Clean Modern Seoul Day Guide',
+    lead: 'Combine tree-lined flagship streets, quiet courtyard coffee, a tranquil Buddhist temple, and Seoul’s iconic two-story library in one effortless Line 2/3 loop.',
+    checklistHeading: 'Four Stops South of the River',
+    checklist: [
+      { title: 'Morning walk at Garosu-gil & Serosu-gil', detail: 'Start at Sinsa Station (Exit 8) and duck into quieter side streets for independent Korean fashion and bakeries.' },
+      { title: 'Midday stop near Dosan Park', detail: 'Relax at minimalist design cafés and concept perfumeries shaded by park trees.' },
+      { title: 'Bongeunsa Temple stillness', detail: 'Step directly across from COEX to enjoy cedar incense and peaceful stone courtyards.' },
+      { title: 'Starfield COEX Library & indoor dining', detail: 'Arrive near 16:00 when soft sunlight illuminates the tall bookshelves—ideal on rainy or hot days.' },
+    ],
+    faq: [
+      { q: 'Is COEX good for rainy days in Seoul?', a: 'Yes—subway stations, dining, galleries, and Starfield Library link entirely indoors.' },
+      { q: 'Which subway exit serves Starfield Library?', a: 'Use Samseong Station (Line 2) Exits 5 or 6, or Bongeunsa Station (Line 9) Exit 7.' },
+    ],
+    ctaHeadline: 'Map Your Gangnam & Seoul Budget Free',
+    ctaCopy: 'Calculate transit, dining, and instant VAT refunds inside SeoulHelper.',
+  },
+  {
+    slug: 'hongdae-yeonnam-design-shopping',
+    category: 'YEONNAM · INDIE DESIGN & PARKS',
+    seoTitle: 'Hongdae & Yeonnam-dong Indie Design, Café & Park Guide | SeoulHelper',
+    seoDescription:
+      'Skip the loudest main strips and explore Yeonnam-dong’s calm Gyeongui Line Forest Park, indie stationery shops, and easy AREX airport access.',
+    h1: 'Hongdae & Yeonnam-dong Indie Design and Forest Park Guide',
+    lead: 'Just behind bustling Hongik Univ. Station, Yeonnam-dong slows down into brick cafés, small-batch stationery shops, and a tree-lined urban park trail.',
+    checklistHeading: 'Four Relaxed Yeonnam Highlights',
+    checklist: [
+      { title: 'Exit 3 to Gyeongui Line Forest Park', detail: 'Follow the calm grassy rail-trail north to find bakeries, sunlit terraces, and local weekend strolls.' },
+      { title: 'Stationery, stickers & gift boutiques', detail: 'Yeonnam excels at compact carry-on souvenirs, art postcards, and minimalist desk objects.' },
+      { title: 'Late-morning brunch beat', detail: 'Most popular brunch cafés open between 10:30 and 11:30—arrive early to avoid tablet waitlists.' },
+      { title: 'Direct AREX Airport departure', detail: 'Store suitcases in station lockers before your last shopping loop, then ride AREX straight to Incheon.' },
+    ],
+    faq: [
+      { q: 'Is Yeonnam-dong suitable for older travelers or couples?', a: 'Yes—it feels much quieter and more design-forward than central Hongdae nightlife streets.' },
+      { q: 'How long is the AREX train from Hongik Univ. to Incheon?', a: 'Roughly 45 to 50 minutes on the All-Stop line with zero transfers.' },
+    ],
+    ctaHeadline: 'Customize a 3-Day or 5-Day Seoul Plan',
+    ctaCopy: 'Generate a balanced neighborhood itinerary free on SeoulHelper.',
+  },
+  {
+    slug: 'gwangjang-tongin-traditional-markets',
+    category: 'MARKETS · CLASSIC SEOUL EATS',
+    seoTitle: 'Gwangjang & Tongin Traditional Market Food Guide (First-Timers) | SeoulHelper',
+    seoDescription:
+      'Taste classic Seoul street food confidently: mung bean pancakes, knife-cut noodles, Tongin coin lunchboxes, cash tips, and best arrival hours.',
+    h1: 'Gwangjang & Tongin Traditional Markets: First-Timer Food Guide',
+    lead: 'Traditional markets offer Seoul’s most memorable flavors when you arrive before peak dinner queues and know which classic stalls to try.',
+    checklistHeading: 'Four Smart Market Tips',
+    checklist: [
+      { title: 'Go early (11:00–13:30) for calm seating', detail: 'Mid-morning delivers fresher batches, shorter lines, and clean counter seats.' },
+      { title: 'Bring small KRW bills & coins', detail: 'While major vendors accept cards, small stalls and Tongin Market token counters prefer cash.' },
+      { title: 'Must-try classics at Gwangjang', detail: 'Share crispy mung bean pancakes (bindaetteok), rolled drug kimbap (mayak gimbap), and hand-cut noodles (kalguksu).' },
+      { title: 'Try Tongin’s brass-coin dosirak', detail: 'Pair a west-village palace morning with small customizable market portions near Gyeongbokgung.' },
+    ],
+    faq: [
+      { q: 'Can you visit Gwangjang Market solo?', a: 'Yes—most noodle and pancake stalls feature casual shared bench seating welcoming solo diners.' },
+      { q: 'What subway station is closest to Gwangjang Market?', a: 'Use Jongno 5-ga Station (Line 1) Exit 8 or Euljiro 4-ga Station (Line 2/5) Exit 4.' },
+    ],
+    ctaHeadline: 'Pair Markets With Walking Loops Free',
+    ctaCopy: 'Combine heritage walks, markets, and transit stops using SeoulHelper’s itinerary builder.',
+  },
+  {
+    slug: 'namsan-han-river-sunset-spots',
+    category: 'SUNSET · SCENIC VIEWS',
+    seoTitle: 'Best Sunset & Blue-Hour Views in Seoul: Han River & Namsan (2026) | SeoulHelper',
+    seoDescription:
+      'Time golden hour cleanly at Banpo Bridge, Ttukseom Park, Namsan North Loop, and Nodeul Island—with transit directions and weather tips.',
+    h1: 'Seoul Sunset & Blue-Hour Guide: Han River Parks & Namsan Loops',
+    lead: 'Seoul’s skyline comes alive in the thirty minutes after sunset when river reflections meet soft mountain silhouettes.',
+    checklistHeading: 'Four Free Scenic Viewpoints',
+    checklist: [
+      { title: 'Nodeul Island lawn', detail: 'A wide, calm island platform facing both Yeouido towers and the river bridge span—reach it easily from Yongsan or Nodeul Station.' },
+      { title: 'Ttukseom Hangang Park', detail: 'Pairs smoothly with an afternoon in Seongsu-dong—walk straight south from Seoul Forest at golden hour.' },
+      { title: 'Banpo Moonlight Rainbow Bridge', detail: 'Seasonal evening fountain shows run roughly April through October; verify wind closures on site.' },
+      { title: 'Namsan North Perimeter Trail', detail: 'Gentle paved woodland path beneath N Seoul Tower with uncrowded balcony frames over downtown.' },
+    ],
+    faq: [
+      { q: 'What time is best to arrive for blue hour?', a: 'Arrive 35 minutes before posted sunset time so you catch warm sky color transitioning into bridge lights.' },
+      { q: 'Is a picnic mat allowed at Han River parks?', a: 'Yes—convenience stores right beside major parks sell mats, hot water stations, and light snacks.' },
+    ],
+    ctaHeadline: 'Plan Seoul Golden-Hour Loops Free',
+    ctaCopy: 'Open SeoulHelper for transit-verified neighborhoods, packing guides, and free route tools.',
+  },
+  {
+    slug: 'seoul-korean-skincare-tax-free-checklist',
+    category: 'SHOPPING · TAX FREE CHECKLIST',
+    seoTitle: 'Seoul K-Beauty Tax-Free Shopping Checklist (2026): Thresholds & Carry-On Rules | SeoulHelper',
+    seoDescription:
+      'Avoid missed refunds and airport confiscation: passport timing, instant Tax Refund minimums, 100ml carry-on liquid limits, and global price checks.',
+    h1: 'Seoul K-Beauty Tax-Free Shopping Checklist (2026)',
+    lead: 'Three simple habits before you tap your card save real money and prevent stress at Incheon Airport security.',
+    checklistHeading: 'Four Rules Before Checkout',
+    checklist: [
+      { title: 'Always carry your physical passport', detail: 'Photos of your passport generally do not qualify for instant tax deduction at Korean retail registers.' },
+      { title: 'Know the instant deduction minimum', detail: 'Ask for “Immediate Tax Refund” at participating stores when eligible single-receipt totals meet current thresholds.' },
+      { title: 'Watch the 100ml liquid carry-on cap', detail: 'Toners, cleansing oils, and large sunscreen tubes over 100ml must go inside checked baggage—do not lose them at security.' },
+      { title: 'Compare Korean vs. US global prices first', detail: 'Some staples are noticeably cheaper in Seoul, while frequent online discounts make heavy refills smarter to order at home.' },
+    ],
+    faq: [
+      { q: 'Can I open tax-free skincare products before leaving Korea?', a: 'Follow receipt instructions strictly—instant-refund items are commonly checked only in rare high-value cases, while sealed airport-refund bags must stay closed until inspection.' },
+      { q: 'Where can I compare K-beauty prices before shopping?', a: 'Use BeautyHelper for live shade guidance and global retailer price comparisons before filling your luggage.' },
+    ],
+    ctaHeadline: 'Check Instant Refund Math Free',
+    ctaCopy: 'Use SeoulHelper’s interactive calculator and BeautyHelper price comparisons with zero login.',
+  },
 ];
 
 export function getSeoulGuide(slug: string): SeoulGuide | undefined {
