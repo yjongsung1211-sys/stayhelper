@@ -379,6 +379,94 @@ export const WEDDINGHELPER_GUIDES: WeddingGuide[] = [
     ctaHeadline: 'Compare Coastal & Cliffside Concepts Free',
     ctaCopy: 'Preview 12 destination wedding portrait directions free on WeddingHelper—no subscription required.',
   },
+  {
+    slug: 'tuscany-villa-wedding-photo-guide',
+    category: 'TUSCANY · VILLA PORTRAITS',
+    seoTitle: 'Tuscany Villa Wedding Photography Guide (2026): Golden Hour & Budgets | WeddingHelper',
+    seoDescription:
+      'Plan timeless Val d’Orcia and Chianti wedding portraits—comparing cypress-lined villa access, sunset light windows, travel fees, and wardrobe drape.',
+    h1: 'Tuscany Villa Wedding Photography: Light, Estates & Planning',
+    lead: 'Rolling cypress hills and sun-warmed stone courtyards turn Tuscany into one of Europe’s calmest portrait backdrops. Plan lighting windows and venue permits early so shoot day feels unhurried.',
+    checklistHeading: 'Four Details to Lock Before Booking Tuscany',
+    checklist: [
+      { title: 'Private Estate Shoot Permits', detail: 'Confirm whether your villa rental includes exterior courtyard rights or charges a separate commercial photography fee.' },
+      { title: 'Late-Afternoon Cypress Light', detail: 'Summer midday glare flattens hillside texture—schedule portraits 75–90 minutes before sunset for golden warmth.' },
+      { title: 'Gravel-Friendly Footwear Plan', detail: 'Stone terraces and country lanes punish stiletto heels; bring sleek block heels or swap into flats between stops.' },
+      { title: 'Realistic Travel & Lodging Buffer', detail: 'Factor photographer car transfers between hill towns so golden hour never disappears in rural traffic.' },
+    ],
+    faq: [
+      { q: 'What month offers the softest Tuscany wedding light?', a: 'May–June and September–October deliver mild temperatures, green-to-gold hills, and relaxed villa availability.' },
+      { q: 'How should I map total photography spend?', a: 'Run venue, photo, and travel line items through WeddingHelper’s free Budget Calculator.' },
+    ],
+    ctaHeadline: 'Estimate Your Tuscany Wedding Budget Free',
+    ctaCopy: 'Compare destination photo allocations and preview editorial concepts zero-login on WeddingHelper.',
+  },
+  {
+    slug: 'seoul-hanok-prewedding-photo-guide',
+    category: 'SEOUL · HANOK PRE-WEDDING',
+    seoTitle: 'Seoul Hanok Pre-Wedding Photography Guide (2026): Timing & Etiquette | WeddingHelper',
+    seoDescription:
+      'Capture serene Korean courtyard architecture and soft dawn light in Seoul’s historic hanok districts—without weekend crowds or rushed permits.',
+    h1: 'Seoul Hanok Pre-Wedding Photography: Calm Courtyards & Timing',
+    lead: 'Curved clay rooflines, pale pine beams, and quiet morning stone alleys make Seoul’s hanok neighborhoods unmistakable. Quiet early timing and respectful etiquette guarantee luminous frames.',
+    checklistHeading: 'Four Seoul Hanok Portrait Essentials',
+    checklist: [
+      { title: 'Sunrise Start Beats Crowds Completely', detail: 'Arriving within thirty minutes of dawn opens empty alleys before daytime cafés and tour groups fill the lane.' },
+      { title: 'Private Hanok Rental vs. Public Street', detail: 'Residential lanes require quiet voices; booking a private courtyard house unlocks calm seating, changing rooms, and styling.' },
+      { title: 'Balance Minimalist Dress Lines', detail: 'Clean silk, satin, or modern monochrome hanbok complements intricate wooden latticework far better than heavy sequins.' },
+      { title: 'Plan a Nearby Rain Backup Studio', detail: 'Reserve a daylight architectural studio indoors during July monsoon weeks so you stay calm regardless of weather.' },
+    ],
+    faq: [
+      { q: 'Do public hanok alleys require silence?', a: 'Yes—Bukchon and residential streets enforce quiet visiting hours; respect residents and keep tripods compact.' },
+      { q: 'Can I plan a Seoul pre-wedding budget online?', a: 'Yes—use WeddingHelper’s free Budget Calculator to compare photo, hair, and rental allocations.' },
+    ],
+    ctaHeadline: 'Plan Your Seoul Portrait Budget Free',
+    ctaCopy: 'Map photography, attire, and backup studio costs with zero login on WeddingHelper.',
+  },
+  {
+    slug: 'provence-chateau-wedding-photo-guide',
+    category: 'PROVENCE · CHATEAU EDITORIAL',
+    seoTitle: 'Provence Chateau Wedding Photo Guide (2026): Light, Linen & Timing | WeddingHelper',
+    seoDescription:
+      'Plan effortless editorial wedding portraits across Provence stone chateaux—covering lavender timing, Mistral wind backups, and clean budget splits.',
+    h1: 'Provence Chateau Wedding Photography: Quiet Stone & Summer Light',
+    lead: 'Sun-bleached limestone facades, olive groves, and linen table settings give Provence an airy editorial rhythm. Plan around wind patterns and peak heat for relaxed, natural frames.',
+    checklistHeading: 'Four Provence Shoot Planning Checks',
+    checklist: [
+      { title: 'Check Peak Lavender Windows Carefully', detail: 'Fields bloom roughly late June through mid-July depending on rainfall; verify local harvest dates before booking.' },
+      { title: 'Prepare Hair & Veil for Mistral Breeze', detail: 'Open hillsides catch gusts quickly—low chignons and weighted silk veils hold shape far cleaner than loose curls.' },
+      { title: 'Shaded Courtyard First Looks', detail: 'Keep early-afternoon portraits beneath plane trees or limestone arcades until harsh overhead sun softens.' },
+      { title: 'All-In Vendor Travel Transparency', detail: 'Clarify TGV train, rental car, and rural lodging inclusions in writing before signing photography agreements.' },
+    ],
+    faq: [
+      { q: 'Is Provence beautiful even without lavender fields?', a: 'Absolutely—olive groves, vineyards, and pale limestone courtyards stay timeless from April through October.' },
+      { q: 'Where can I preview budget splits free?', a: 'Launch WeddingHelper’s free zero-login Budget Calculator to estimate photo, floral, and venue shares.' },
+    ],
+    ctaHeadline: 'Calculate Your Provence Budget Free',
+    ctaCopy: 'Balance venue, photography, and travel costs effortlessly inside WeddingHelper’s free calculator.',
+  },
+  {
+    slug: 'small-intimate-wedding-budget-breakdown',
+    category: 'BUDGETING · INTIMATE WEDDING',
+    seoTitle: 'Small Intimate Wedding Budget Breakdown (2026): 20–40 Guests Guide | WeddingHelper',
+    seoDescription:
+      'Allocate your 20-to-40-guest wedding budget wisely—prioritizing photography, dining atmosphere, attire, and contingency buffers over guest-count bloat.',
+    h1: 'Small Intimate Wedding Budget Breakdown: Spend Where Memories Last',
+    lead: 'Shrinking the guest list frees you to elevate dining quality, floral restraint, and timeless photography without sacrificing calm. Start with clear percentages before booking vendors.',
+    checklistHeading: 'Four Smart Intimate-Wedding Budget Rules',
+    checklist: [
+      { title: 'Protect 15–20% for Photography & Video', detail: 'After the dinner ends, photographs become the single permanent heirloom of the entire day.' },
+      { title: 'Lead With Dining & Atmosphere', detail: 'With 20–40 guests, one candlelit long table and exceptional seasonal food feel richer than huge ballroom staging.' },
+      { title: 'Keep a 10% Quiet Contingency Line', detail: 'Unexpected weather tents, overtime hours, and currency swings never derail a celebration when buffered up front.' },
+      { title: 'Cut Unused Décor Multipliers', detail: 'Skip oversized floral arches that stay visible for twenty minutes and repurpose ceremony arrangements onto dinner tables.' },
+    ],
+    faq: [
+      { q: 'How much can downsizing from 100 to 30 guests save?', a: 'Catering, rentals, stationery, and bar tabs typically shrink proportionally while allowing higher quality per guest.' },
+      { q: 'Can I customize my exact percentage breakdown?', a: 'Yes—open WeddingHelper’s free interactive Budget Calculator with zero login.' },
+    ],
+    ctaHeadline: 'Run Your Custom Budget Breakdown Free',
+    ctaCopy: 'Adjust guest count, destination tier, and line-item priorities instantly on WeddingHelper.',
+  },
 ];
 
 export function getWeddingGuide(slug: string): WeddingGuide | undefined {

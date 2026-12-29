@@ -448,6 +448,88 @@ export const BEAUTYHELPER_GUIDES: BeautyGuide[] = [
       { q: 'Do travel minis qualify for instant Tax Refund?', a: 'Yes, when your single qualifying receipt reaches the participating store minimum with your physical passport.' },
     ],
   },
+  {
+    slug: 'olive-young-sensitive-skin-routine-2026',
+    category: 'SENSITIVE SKIN · 2026 ROUTINE',
+    seoTitle: 'Best Korean Sensitive-Skin Routine (2026): Calm Barrier Picks | BeautyHelper',
+    seoDescription:
+      'Build a gentle Korean skincare routine for reactive or redness-prone skin—focusing on low-irritation cleansers, centella hydration, and mineral-friendly sun protection.',
+    h1: 'Korean Sensitive-Skin Routine: Calm, Minimal Barrier Essentials',
+    lead: 'When skin reacts easily, adding ten trendy actives usually backfires. A quiet three-step K-beauty barrier routine calms redness while keeping daily texture light and breathable.',
+    sectionsHeading: 'Four Principles for Sensitive K-Beauty Layering',
+    sections: [
+      { title: 'Low-pH Gentle Morning Rinse', detail: 'Skip harsh foaming sulfates—use lukewarm water or a silky milk cleanser that leaves skin bouncy rather than squeaky.' },
+      { title: 'Single-Hero Soothing Serum', detail: 'Favor panthenol, centella asiatica, or heartleaf extracts over stacking high-strength exfoliating acids together.' },
+      { title: 'Light Ceramide Seal', detail: 'Lock hydration in with a fragrance-free gel-cream calibrated to your season—light in humidity, richer in dry winter air.' },
+      { title: 'Patch-Test Before Travel Packs', detail: 'Never introduce a brand-new active the week before a flight; test one product for seven days first.' },
+    ],
+    faq: [
+      { q: 'How many steps does sensitive skin truly need?', a: 'Three to four consistent steps—gentle cleanse, soothing serum, light moisturizer, and daily sunscreen—outperform crowded shelves.' },
+      { q: 'Can I build my tailored shade and routine free?', a: 'Yes—launch BeautyHelper’s free Routine Builder to match products by undertone and finish preference.' },
+    ],
+  },
+  {
+    slug: 'korean-lip-stain-long-lasting-guide',
+    category: 'LIP TINTS · LONGEVITY GUIDE',
+    seoTitle: 'How to Make Korean Lip Tints Last All Day (2026 Guide) | BeautyHelper',
+    seoDescription:
+      'Compare watery stains, glossy tints, and velvet blurs—plus application layering tips that keep Korean lip color fresh through coffee and dinner.',
+    h1: 'Korean Lip Stain Longevity Guide: Crisp Color Without Dryness',
+    lead: 'Different Korean lip formulas stain differently. Mastering formula choice and thin-layer blotting doubles wear time while keeping lips soft and comfortable.',
+    filterCategory: 'Lip Tint',
+    sectionsHeading: 'Four Tips for Longer-Lasting Lip Tints',
+    sections: [
+      { title: 'Prep With Blot-Off Balm First', detail: 'Apply balm five minutes before color, then press excess oil off with tissue so tint pigments grip evenly.' },
+      { title: 'Layer Thinly Instead of One Thick Coat', detail: 'Dot color in the center, tap outward, wait thirty seconds, and add a second sheer layer for even staining.' },
+      { title: 'Match Finish to Your Day', detail: 'Water stains survive meals longest; glossy tints add youthful shine that layers cleanly over an earlier base stain.' },
+      { title: 'Carry One Undertone-Matched Refresher', detail: 'Stick within your personal undertone family so reapplication deepens smoothly without turning patchy or muddy.' },
+    ],
+    faq: [
+      { q: 'Which K-beauty lip finish fades most naturally?', a: 'Soft matte blur and sheer watery tints leave an even stain rather than a harsh outer ring.' },
+      { q: 'Where can I compare lip tints by undertone?', a: 'Use BeautyHelper’s free Routine Builder and undertone guides to view curated verified links.' },
+    ],
+  },
+  {
+    slug: 'korean-dewy-vs-matte-cushion-guide',
+    category: 'CUSHIONS · FINISH COMPARISON',
+    seoTitle: 'Korean Dewy vs. Matte Cushion Guide (2026): Which Suits You? | BeautyHelper',
+    seoDescription:
+      'Compare glowy glass-skin cushions against semi-matte longwear cushions—evaluating climate, skin type, oxidation, and undertone accuracy.',
+    h1: 'Korean Dewy vs. Matte Cushions: Pick Your Ideal Base Finish',
+    lead: 'Humidity, indoor heating, and skin texture decide whether a glow or velvet cushion looks effortless at hour eight. Compare finishes carefully before committing to a refill.',
+    filterCategory: 'Cushion',
+    sectionsHeading: 'Four Finish Rules Before Picking a Cushion',
+    sections: [
+      { title: 'Semi-Matte for Humid Travel Days', detail: 'High summer humidity melts heavy oil-rich glow bases quickly; semi-matte mesh cushions keep T-zones refined.' },
+      { title: 'Radiant Glow for Dry Cabins & Winter', detail: 'Heated offices and winter wind flatten matte powder—sheer glow cushions reflect soft light without caking.' },
+      { title: 'Tap Excess Off on the Inner Lid', detail: 'Always press the loaded puff against the inner compact palette first so micro-layers sit invisible on skin.' },
+      { title: 'Check 15-Minute Oxidation Before Buying', detail: 'Test shades along your jawline and wait fifteen minutes in natural daylight to spot peach or grey shifts.' },
+    ],
+    faq: [
+      { q: 'Can combination skin wear a glow cushion?', a: 'Yes—dust sheer translucent powder lightly over the nose and forehead while leaving cheekbones luminous.' },
+      { q: 'How do I pair cushion undertone with blush?', a: 'Start with BeautyHelper’s free Routine Builder to keep base, blush, and lip undertones harmonious.' },
+    ],
+  },
+  {
+    slug: 'kbeauty-minimalist-5-minute-morning-routine',
+    category: 'QUICK ROUTINE · 5-MINUTE LOOK',
+    seoTitle: '5-Minute Minimalist K-Beauty Morning Routine (2026) | BeautyHelper',
+    seoDescription:
+      'Look rested and polished in five minutes using four curated Korean staples—tone-up sunscreen, sheer cushion tap, soft blush, and tinted balm.',
+    h1: '5-Minute Minimalist K-Beauty Routine: Effortless Everyday Polish',
+    lead: 'Great morning makeup rarely needs brushes or contouring palettes. Four well-matched Korean staples unify tone, lift expression, and survive full workdays.',
+    sectionsHeading: 'Minute-by-Minute Routine Sequence',
+    sections: [
+      { title: 'Minute 1 · Hydrating Mist & Sunscreen', detail: 'Apply a generous two-finger layer of lightweight K-beauty SPF that doubles smoothly as a gripping makeup primer.' },
+      { title: 'Minute 2 · Targeted Cushion Concealing', detail: 'Tap cushion solely across redness around the nose, chin, and inner cheeks rather than masking healthy skin.' },
+      { title: 'Minute 3 · One-Color Blush & Lid Wash', detail: 'Tap a whisper of cream blush across high cheeks and sweep the residue over eyelids for instant harmony.' },
+      { title: 'Minutes 4–5 · Clear Brow Gel & Sheer Lip Tint', detail: 'Brush brows gently upward and press on one undertone-matched tint to finish fresh and camera-ready.' },
+    ],
+    faq: [
+      { q: 'Does matching undertones really save time?', a: 'Yes—when blush, lip, and base share the same undertone temperature, every blend looks intentional immediately.' },
+      { q: 'Where can I generate a 4-item capsule list?', a: 'Try BeautyHelper’s free zero-login Routine Builder to pick curated verified links.' },
+    ],
+  },
 ];
 
 export function getBeautyGuide(slug: string): BeautyGuide | undefined {

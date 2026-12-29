@@ -395,6 +395,94 @@ export const SEOULHELPER_GUIDES: SeoulGuide[] = [
     ctaHeadline: 'Check Instant Refund Math Free',
     ctaCopy: 'Use SeoulHelper’s interactive calculator and BeautyHelper price comparisons with zero login.',
   },
+  {
+    slug: 'myeongdong-namsan-smart-route-2026',
+    category: 'MYEONGDONG · SMART ROUTE',
+    seoTitle: 'Myeongdong to Namsan Smart Walking Route (2026): Calm Stops & Tax Refund | SeoulHelper',
+    seoDescription:
+      'Skip the tourist rush with this structured Myeongdong-to-Namsan route covering quiet coffee stops, instant tax-refund skincare shopping, and sunset views.',
+    h1: 'Myeongdong to Namsan Smart Route: Beat Crowds & Save Time',
+    lead: 'Myeongdong gets chaotic after sunset, but morning pacing reveals calm architecture, fast passport tax refunds, and an effortless climb toward Namsan’s skyline.',
+    checklistHeading: 'Four Smart Stops From Morning to Dusk',
+    checklist: [
+      { title: '10:00 · Myeongdong Cathedral Courtyard', detail: 'Start on the upper stone terrace before retail crowds build—quiet brick architecture and clear morning light.' },
+      { title: '11:00 · Consolidate Tax-Free Skincare', detail: 'Bring your physical passport and bundle purchases on one receipt to trigger instant refund brackets cleanly.' },
+      { title: '14:00 · Calm Bakery & Espresso Break', detail: 'Step one block south toward Euljiro or Hoehyeon side alleys for spacious seating and slower service.' },
+      { title: '16:45 · Namsan Cable Car & Sunset Deck', detail: 'Time your ascent 45 minutes before dusk to watch city lights switch on across both northern peaks and the Han River.' },
+    ],
+    faq: [
+      { q: 'What is the best time to shop skincare in Myeongdong?', a: 'Weekday mornings between 10:30 and 12:30 offer full shelf stock and shorter tax-refund queues.' },
+      { q: 'Can I plan this route alongside other districts?', a: 'Yes—open SeoulHelper’s free Itinerary Builder to combine Myeongdong, Bukchon, and Hannam smoothly.' },
+    ],
+    ctaHeadline: 'Build Your Custom Seoul Route Free',
+    ctaCopy: 'Assemble neighborhood stops, transit timing, and daily budget inside SeoulHelper’s zero-login Itinerary Builder.',
+  },
+  {
+    slug: 'seoul-rainy-day-luxury-indoor-guide',
+    category: 'WEATHER PLAN · INDOOR SEOUL',
+    seoTitle: 'Seoul Rainy Day Luxury Indoor Guide (2026): Museums, Tea & Connected Malls | SeoulHelper',
+    seoDescription:
+      'Turn a rainy Seoul forecast into your calmest day with underground subway-linked galleries, refined teahouses, spas, and curated shopping.',
+    h1: 'Seoul Rainy Day Luxury Indoor Guide: Dry, Calm & Architectural',
+    lead: 'Seoul’s subway system connects directly into museum corridors, flagship bookstores, and luxury retail basements—meaning rain never needs to interrupt your itinerary.',
+    checklistHeading: 'Four Zero-Umbrella Indoor Experiences',
+    checklist: [
+      { title: 'Direct-Access Contemporary Art', detail: 'Schedule modern art museums and design galleries on wet mornings when natural courtyard light turns soft and moody.' },
+      { title: 'Starfield Library & Coex Concourse', detail: 'Walk kilometers underground between specialty cafés, lifestyle shops, and architectural reading halls.' },
+      { title: 'Korean Heritage Tea Rooms', detail: 'Spend 90 unhurried minutes over warm omija or aged green tea watching rain fall past timber windows.' },
+      { title: 'Private Jjimjilbang & Scalp Spa', detail: 'Book a quiet daytime scalp treatment or private sauna suite to turn damp weather into pure restoration.' },
+    ],
+    faq: [
+      { q: 'Do I need taxi apps when it rains in Seoul?', a: 'Taxis surge during downpours—rely on subway lines with direct mall exits and pack a compact folding umbrella.' },
+      { q: 'How can I swap outdoor days quickly?', a: 'Use SeoulHelper’s free Itinerary Builder to reorder districts and keep walking time minimal.' },
+    ],
+    ctaHeadline: 'Build a Weather-Proof Seoul Plan',
+    ctaCopy: 'Drag together indoor museums, tea stops, and transit buffers free on SeoulHelper.',
+  },
+  {
+    slug: 'seoul-family-stroller-friendly-route',
+    category: 'FAMILY TRAVEL · STEP-FREE SEOUL',
+    seoTitle: 'Seoul Family & Stroller-Friendly Route (2026): Elevators, Parks & Easy Stops | SeoulHelper',
+    seoDescription:
+      'Navigate Seoul comfortably with strollers or multi-generational travelers using elevator-mapped districts, wide riverfront paths, and spacious cafés.',
+    h1: 'Seoul Family & Stroller-Friendly Route: Wide Paths & Elevator Access',
+    lead: 'Hillside neighborhoods look charming on maps, but smooth step-free planning transforms family days in Seoul. Anchor each half-day around parks, flat boulevards, and nursing-room access.',
+    checklistHeading: 'Four Easy Step-Free Planning Rules',
+    checklist: [
+      { title: 'Favor Flat Riverfront & Forest Parks', detail: 'Seoul Forest, Olympic Park, and Yeouido Han River paths provide wide paved loops with shaded benches and restrooms.' },
+      { title: 'Map Subway Elevator Exits First', detail: 'Confirm elevator exit numbers inside Naver Map before heading down—switching sides underground can add ten extra minutes.' },
+      { title: 'Choose Department Store Nursing Rooms', detail: 'Major department stores maintain spotless family lounges, heated wipes, and spacious stroller parking near food halls.' },
+      { title: 'Keep Daily Transfers Under Three', detail: 'One neighborhood in the morning plus one nearby dining anchor in the afternoon keeps energy high for every age.' },
+    ],
+    faq: [
+      { q: 'Are Seoul buses stroller-friendly?', a: 'Low-floor buses exist, but subways and mid-size taxis are generally smoother when rolling a full-size stroller.' },
+      { q: 'Can I preview a low-walk pace before flying?', a: 'Yes—test half-day loops inside SeoulHelper’s free Itinerary Builder.' },
+    ],
+    ctaHeadline: 'Plan a Low-Stress Family Seoul Day',
+    ctaCopy: 'Compare district pacing, transit times, and estimated daily budgets free on SeoulHelper.',
+  },
+  {
+    slug: 'seoul-3-day-first-timer-quiet-itinerary',
+    category: '3-DAY ITINERARY · FIRST VISIT',
+    seoTitle: 'Seoul 3-Day Quiet Luxury Itinerary for First-Timers (2026) | SeoulHelper',
+    seoDescription:
+      'A balanced 3-day Seoul blueprint pairing royal palaces, Seongsu design studios, Hannam boutiques, and tax-free skincare without frantic rushing.',
+    h1: 'Seoul 3-Day Quiet Luxury Itinerary: Balanced First-Timer Blueprint',
+    lead: 'Three thoughtful days beat ten rushed checklists. This sequence groups neighboring districts on foot so you experience heritage, craft, dining, and calm skyline light.',
+    checklistHeading: 'Day-by-Day Neighborhood Pairing',
+    checklist: [
+      { title: 'Day 1 · Royal Palaces & Bukchon Morning', detail: 'Start early at Gyeongbokgung, cross Samcheong-dong art galleries, and linger over hanok tea before dusk.' },
+      { title: 'Day 2 · Seongsu Craft & Han River Sunset', detail: 'Explore converted brick factories, Korean fragrance ateliers, and coffee roasters before sunset by Seoul Forest.' },
+      { title: 'Day 3 · Hannam Hills & Tax-Free Essentials', detail: 'Pair morning museum architecture and boutiques in Hannam with consolidated instant tax-refund skincare shopping.' },
+      { title: 'Transit & Budget Buffer', detail: 'Load a T-money transit card at arrival and budget 30 minutes of cushion between dinner reservations and subway lines.' },
+    ],
+    faq: [
+      { q: 'Is three days enough for a first visit to Seoul?', a: 'Yes for core highlights—group sites geographically so you spend hours enjoying cafés instead of underground transfers.' },
+      { q: 'Where can I customize this 3-day schedule?', a: 'Open SeoulHelper’s free Itinerary Builder to tailor stops, pace, and budget estimate in seconds.' },
+    ],
+    ctaHeadline: 'Customize This 3-Day Seoul Blueprint',
+    ctaCopy: 'Adjust neighborhoods, travel style, and sample KRW budget free with zero login on SeoulHelper.',
+  },
 ];
 
 export function getSeoulGuide(slug: string): SeoulGuide | undefined {

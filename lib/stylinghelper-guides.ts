@@ -578,6 +578,94 @@ export const STYLINGHELPER_GUIDES: StylingGuide[] = [
     ctaHeadline: 'See Complete Shoe-Anchored Outfits',
     ctaCopy: 'Browse curated head-to-toe StylingHelper lookbooks paired with verified retail stock.',
   },
+  {
+    slug: 'tall-minimalist-quiet-luxury-guide',
+    category: 'PROPORTIONS · TALL STYLING',
+    seoTitle: 'Tall Minimalist Quiet Luxury Guide (2026): Proportions & Tailoring | StylingHelper',
+    seoDescription:
+      'Use full-length coats, tonal breaks, and wide-leg trousers to make height look effortlessly architectural in a quiet-luxury wardrobe.',
+    h1: 'Tall Minimalist Quiet Luxury Guide: Clean Lines & Proportions',
+    lead: 'Tall frames carry drape, long lapels, and puddle-length trousers better than anyone. Balance vertical length deliberately with thoughtful hem breaks and crisp shoulders.',
+    pointsHeading: 'Four Proportion Rules for Tall Silhouettes',
+    points: [
+      { title: 'Commit to Full-Length Outerwear', detail: 'Skip awkward mid-thigh hems; calf-grazing wool coats and sweeping trenches echo natural proportions gracefully.' },
+      { title: 'Check Trouser Inseam Before Shoes', detail: 'Aim for a single crisp break over loafers or low-heel boots—slightly short hems read unintentional rather than cropped.' },
+      { title: 'Use Tonal Layering Strategically', detail: 'Pair espresso knitwear with oat trousers or charcoal with slate to break long expanses gently without harsh contrast.' },
+      { title: 'Scale Accessories to Frame', detail: 'Medium-to-large structured leather totes and sculpted belts look grounded against taller shoulders.' },
+    ],
+    faq: [
+      { q: 'Should tall frames avoid flat shoes?', a: 'Never—minimalist leather loafers, ballet flats, and sleek low-profile sneakers anchor long trousers beautifully.' },
+      { q: 'How can I plan outfits around 3 key anchors?', a: 'Test coat, bag, and shoe pairings free inside StylingHelper’s Capsule Builder.' },
+    ],
+    ctaHeadline: 'Build Your Tall Capsule Free',
+    ctaCopy: 'Assemble coat, bag, and shoe anchors with live StylingHelper outfit logic—no login required.',
+  },
+  {
+    slug: 'business-trip-carry-on-capsule-2026',
+    category: 'TRAVEL CAPSULE · BUSINESS',
+    seoTitle: 'Business Trip Carry-On Capsule (2026): 5 Days, Zero Checked Bags | StylingHelper',
+    seoDescription:
+      'Pack wrinkle-resistant tailoring, breathable knits, and two versatile shoes to cover client meetings and dinners out of one sleek carry-on.',
+    h1: '5-Day Business Trip Carry-On Capsule: Boardroom to Dinner',
+    lead: 'Overpacking ruins travel mornings. Anchor five workdays around one neutral palette, one structured blazer worn on the flight, and two comfortable shoe silhouettes.',
+    pointsHeading: 'Four Carry-On Packing Formulas',
+    points: [
+      { title: 'Wear Your Heaviest Tailoring on Transit Day', detail: 'Travel in relaxed trousers, a soft merino tee, and your structured blazer or coat to save half your cabin bag.' },
+      { title: 'Stick to One Tight Color Axis', detail: 'Choose either navy–cream–espresso or black–grey–optic white so every shirt matches both trousers effortlessly.' },
+      { title: 'Pack Crease-Proof Knit Bases', detail: 'Fine-gauge silk-merino tops roll neatly without steaming and elevate underneath structured jackets.' },
+      { title: 'Limit Shoes to Two Proven Pairs', detail: 'Loafers for meetings and dinner, plus minimalist leather sneakers for airport sprints and morning walks.' },
+    ],
+    faq: [
+      { q: 'How many bottoms do I need for five workdays?', a: 'Two tailored pairs rotated across four breathable tops easily deliver eight distinct polished outfits.' },
+      { q: 'Where can I generate a custom packing ratio?', a: 'Use StylingHelper’s free Capsule Builder to lock in your core anchor pieces before packing.' },
+    ],
+    ctaHeadline: 'Generate Your Travel Capsule Free',
+    ctaCopy: 'Build a balanced carry-on ratio in seconds with StylingHelper’s zero-login Capsule Builder.',
+  },
+  {
+    slug: 'winter-wool-coat-investment-guide',
+    category: 'OUTERWEAR · INVESTMENT GUIDE',
+    seoTitle: 'Winter Wool Coat Investment Guide (2026): Fabric Weight, Fit & Care | StylingHelper',
+    seoDescription:
+      'Learn how to inspect double-faced wool, shoulder seams, lining drape, and button craft before investing in a timeless winter coat.',
+    h1: 'Winter Wool Coat Investment Guide: What Lasts Ten Seasons',
+    lead: 'A great coat does ninety percent of the visual work from November to March. Evaluate fabric weight, unlined double-face construction, and sleeve volume before checkout.',
+    pointsHeading: 'Four Quality Checks Before You Buy',
+    points: [
+      { title: 'Read Fiber Percentage Honestly', detail: 'Prioritize 80–100% virgin wool or wool-cashmere blends for breathable warmth that resists pilling far longer than heavy acrylic.' },
+      { title: 'Test Over a Chunky Knit', detail: 'Raise both arms while wearing your thickest sweater—tight armholes make daily commuting miserable.' },
+      { title: 'Choose Timeless Lapel Widths', detail: 'Moderate notch lapels in camel, charcoal, espresso, or navy outlast extreme oversized trends by a decade.' },
+      { title: 'Brush & Rest Between Wears', detail: 'Use a soft garment brush weekly and hang on broad wooden shoulders to preserve structure naturally.' },
+    ],
+    faq: [
+      { q: 'Is camel or charcoal more versatile first?', a: 'Charcoal hides city rain and matches denim seamlessly; camel illuminates monochrome winter outfits immediately.' },
+      { q: 'How does one coat anchor a full wardrobe?', a: 'Preview three-anchor formulas inside StylingHelper’s free Capsule Builder.' },
+    ],
+    ctaHeadline: 'Pair Your Investment Coat Free',
+    ctaCopy: 'Explore timeless coat, bag, and shoe pairings tailored to your wardrobe on StylingHelper.',
+  },
+  {
+    slug: 'neutral-color-pairing-wardrobe-matrix',
+    category: 'COLOR PAIRING · NEUTRALS',
+    seoTitle: 'Neutral Color Pairing Matrix (2026): Quiet Luxury Outfits Made Simple | StylingHelper',
+    seoDescription:
+      'Stop guessing whether navy pairs with black or camel pairs with grey—use this practical quiet-luxury neutral matrix for effortless daily dressing.',
+    h1: 'Neutral Color Pairing Matrix: Make Every Closet Piece Mix Smoothly',
+    lead: 'Expensive wardrobes look effortless mainly because their neutrals harmonize cleanly. Mastering warm-versus-cool neutral bridges instantly doubles outfit combinations without buying more clothes.',
+    pointsHeading: 'Four Foolproof Neutral Combinations',
+    points: [
+      { title: 'Espresso + Cream + Soft Camel', detail: 'Softer than stark black-and-white while radiating quiet warmth across knitwear, suede, and gold hardware.' },
+      { title: 'Charcoal + Optic White + Black Leather', detail: 'Sharp, urban, and effortlessly modern—ideal for tailored office trousers and silver jewelry.' },
+      { title: 'Navy + Ecru + Cognac', detail: 'Classic coastal-to-city harmony that transitions smoothly from spring trenches to autumn wool.' },
+      { title: 'Use Texture When Tones Match', detail: 'Pair matte wool against glossy calfskin or crisp cotton poplin so monochrome dressing feels rich rather than flat.' },
+    ],
+    faq: [
+      { q: 'Can you wear black and navy together intentionally?', a: 'Yes—make the contrast obvious with textured knitwear and add a crisp ivory collar or bag to unify both.' },
+      { q: 'How do I check which neutral palette fits my skin tone?', a: 'Pair StylingHelper’s Capsule Builder with ColorHelper’s free Season Quiz.' },
+    ],
+    ctaHeadline: 'Test Neutral Outfit Combos Free',
+    ctaCopy: 'Map your 3 anchor pieces and season tones zero-login with StylingHelper’s Capsule Builder.',
+  },
 ];
 
 export function getStylingGuide(slug: string): StylingGuide | undefined {
