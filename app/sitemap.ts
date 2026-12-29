@@ -25,6 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       { url: 'https://www.weddinghelper.love', lastModified: now, changeFrequency: 'daily', priority: 1.0 },
       { url: 'https://www.weddinghelper.love/gallery', lastModified: now, changeFrequency: 'daily', priority: 0.9 },
       { url: 'https://www.weddinghelper.love/weddinghelper/budget-calculator', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
+      { url: 'https://www.weddinghelper.love/weddinghelper/city-cost-comparison', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
       ...weddingGuideEntries,
     ];
   }
@@ -53,6 +54,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     return [
       { url: 'https://www.thestayhelper.com', lastModified: now, changeFrequency: 'daily', priority: 1.0 },
       { url: 'https://www.thestayhelper.com/stayhelper/vip-value-calculator', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
+      { url: 'https://www.thestayhelper.com/stayhelper/compare', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
       ...stayGuideEntries,
     ];
   }
@@ -99,6 +101,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: 'https://personalcolorhelper.com/seoulhelper/incheon-airport-to-seoul-guide', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     { url: 'https://personalcolorhelper.com/seoulhelper/seongsu-dong-guide-2026', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     { url: 'https://personalcolorhelper.com/seoulhelper/itinerary-builder', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
+    { url: 'https://personalcolorhelper.com/seoulhelper/airport-transit-calculator', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     ...seoulGuideEntries,
     { url: 'https://personalcolorhelper.com/beautyhelper', lastModified: now, changeFrequency: 'daily', priority: 1.0 },
     { url: 'https://personalcolorhelper.com/beautyhelper/routine-builder', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
