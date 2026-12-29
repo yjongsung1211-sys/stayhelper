@@ -101,6 +101,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: 'https://personalcolorhelper.com/seoulhelper/itinerary-builder', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     ...seoulGuideEntries,
     { url: 'https://personalcolorhelper.com/beautyhelper', lastModified: now, changeFrequency: 'daily', priority: 1.0 },
+    { url: 'https://personalcolorhelper.com/beautyhelper/routine-builder', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     { url: 'https://personalcolorhelper.com/beautyhelper/olive-young-best-sellers-2026', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     ...beautyGuideEntries,
     { url: 'https://personalcolorhelper.com/loopshadow', lastModified: now, changeFrequency: 'daily', priority: 1.0 },

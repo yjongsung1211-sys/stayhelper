@@ -202,6 +202,12 @@ export default function BeautyHelperGuidePage({ params }: PageProps) {
               Open Full BeautyHelper Finder &rarr;
             </Link>
             <Link
+              href="/beautyhelper/routine-builder"
+              className="rounded-full border border-neutral-600 px-5 py-2.5 text-xs font-semibold text-white"
+            >
+              Free Routine &amp; Conflict Checker &rarr;
+            </Link>
+            <Link
               href="/colorhelper"
               className="rounded-full border border-neutral-600 px-5 py-2.5 text-xs font-semibold text-white"
             >
