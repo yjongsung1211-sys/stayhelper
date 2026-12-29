@@ -146,6 +146,12 @@ export default function StayHelperGuidePage({ params }: PageProps) {
             >
               Calculate VIP Perks vs. OTA &#8594;
             </Link>
+            <Link
+              href="/stayhelper/compare"
+              className="rounded-full border border-white/40 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
+            >
+              1:1 Hotel VIP Comparator
+            </Link>
           </div>
         </section>
 

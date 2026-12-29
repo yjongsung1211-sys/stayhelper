@@ -159,6 +159,12 @@ export default function WeddingHelperGuidePage({ params }: PageProps) {
             >
               Budget Calculator
             </Link>
+            <Link
+              href="/weddinghelper/city-cost-comparison"
+              className="rounded-full border border-slate-600 px-6 py-3 text-sm font-semibold text-white transition hover:border-white"
+            >
+              12-City Cost Matrix
+            </Link>
           </div>
         </section>
 

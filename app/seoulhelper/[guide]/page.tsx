@@ -96,12 +96,24 @@ export default function SeoulHelperGuidePage({ params }: PageProps) {
         <section className="mt-14 rounded-2xl border border-[#0F172A] bg-[#0F172A] p-8 text-white">
           <h2 className="text-xl font-bold tracking-tight md:text-2xl">{guide.ctaHeadline}</h2>
           <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-300">{guide.ctaCopy}</p>
-          <div className="mt-6">
+          <div className="mt-6 flex flex-wrap gap-3">
             <Link
               href="/seoulhelper"
               className="inline-block rounded-full bg-white px-6 py-3 text-sm font-semibold text-[#0F172A] transition hover:bg-slate-100"
             >
               Plan Your Seoul Trip &rarr;
+            </Link>
+            <Link
+              href="/seoulhelper/itinerary-builder"
+              className="inline-block rounded-full border border-white/40 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
+            >
+              Free Itinerary Builder
+            </Link>
+            <Link
+              href="/seoulhelper/airport-transit-calculator"
+              className="inline-block rounded-full border border-white/40 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
+            >
+              Airport Transit Calculator
             </Link>
           </div>
         </section>
