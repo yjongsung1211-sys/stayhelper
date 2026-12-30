@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import SeoulItineraryBuilder from '@/components/SeoulItineraryBuilder';
+import ToolJsonLd from '@/components/ToolJsonLd';
 
 const CANONICAL = 'https://personalcolorhelper.com/seoulhelper/itinerary-builder';
 
@@ -19,5 +20,15 @@ export const metadata: Metadata = {
 };
 
 export default function SeoulItineraryBuilderPage() {
-  return <SeoulItineraryBuilder />;
+  return (
+    <>
+      <ToolJsonLd
+        name="SeoulHelper 3-Day & 5-Day Itinerary Builder"
+        description="Free Seoul walking itinerary generator with subway exits and instant VAT tax-refund estimates."
+        url={CANONICAL}
+        category="TravelApplication"
+      />
+      <SeoulItineraryBuilder />
+    </>
+  );
 }

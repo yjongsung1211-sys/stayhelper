@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import WeddingBudgetCalculator from '@/components/WeddingBudgetCalculator';
+import ToolJsonLd from '@/components/ToolJsonLd';
 
 const CANONICAL = 'https://www.weddinghelper.love/weddinghelper/budget-calculator';
 
@@ -19,5 +20,15 @@ export const metadata: Metadata = {
 };
 
 export default function WeddingBudgetCalculatorPage() {
-  return <WeddingBudgetCalculator />;
+  return (
+    <>
+      <ToolJsonLd
+        name="WeddingHelper Budget & Timeline Calculator"
+        description="Free wedding budget allocator across venue, photography, attire, florals, and contingency buffer with a 12-month checklist."
+        url={CANONICAL}
+        category="FinanceApplication"
+      />
+      <WeddingBudgetCalculator />
+    </>
+  );
 }

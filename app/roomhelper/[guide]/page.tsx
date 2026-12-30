@@ -58,10 +58,10 @@ export default function RoomHelperGuidePage({ params }: PageProps) {
             &larr; ROOMHELPER
           </Link>
           <Link
-            href="/roomhelper"
+            href="/roomhelper/mood-simulator"
             className="rounded-full bg-[#0F172A] px-4 py-2 text-xs font-semibold text-white transition hover:bg-slate-800"
           >
-            Browse Showroom &rarr;
+            Try Free Mood Simulator &rarr;
           </Link>
         </div>
       </header>
@@ -72,10 +72,16 @@ export default function RoomHelperGuidePage({ params }: PageProps) {
             {guide.h1}
           </h1>
           <p className="mt-4 text-sm leading-relaxed text-slate-600 md:text-base">{guide.lead}</p>
-          <div className="mt-7">
+          <div className="mt-7 flex flex-wrap gap-3">
+            <Link
+              href="/roomhelper/mood-simulator"
+              className="inline-block rounded-full bg-[#0F172A] px-6 py-3 text-sm font-semibold text-white transition hover:bg-slate-800"
+            >
+              Try Free Room Mood Simulator &rarr;
+            </Link>
             <Link
               href="/roomhelper"
-              className="inline-block rounded-full bg-[#0F172A] px-6 py-3 text-sm font-semibold text-white transition hover:bg-slate-800"
+              className="inline-block rounded-full border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-[#0F172A] transition hover:border-[#0F172A]"
             >
               Explore Curated Room Picks &rarr;
             </Link>
@@ -96,10 +102,16 @@ export default function RoomHelperGuidePage({ params }: PageProps) {
         <section className="mt-14 rounded-2xl border border-[#0F172A] bg-[#0F172A] p-8 text-white">
           <h2 className="text-xl font-bold tracking-tight md:text-2xl">{guide.ctaHeadline}</h2>
           <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-300">{guide.ctaCopy}</p>
-          <div className="mt-6">
+          <div className="mt-6 flex flex-wrap gap-3">
+            <Link
+              href="/roomhelper/mood-simulator"
+              className="inline-block rounded-full bg-white px-6 py-3 text-sm font-semibold text-[#0F172A] transition hover:bg-slate-100"
+            >
+              Launch Mood Simulator &rarr;
+            </Link>
             <Link
               href="/roomhelper"
-              className="inline-block rounded-full bg-white px-6 py-3 text-sm font-semibold text-[#0F172A] transition hover:bg-slate-100"
+              className="inline-block rounded-full border border-white/30 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
             >
               Open RoomHelper &rarr;
             </Link>

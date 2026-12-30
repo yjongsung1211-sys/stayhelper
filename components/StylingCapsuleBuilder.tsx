@@ -3,6 +3,8 @@
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { STYLINGHELPER_GUIDES } from '@/lib/stylinghelper-guides';
+import ResultCardShareBar from '@/components/ResultCardShareBar';
+import HelperSuiteMesh from '@/components/HelperSuiteMesh';
 
 type Lifestyle = 'office' | 'quiet_luxury' | 'weekend' | 'travel';
 type Season = 'ss' | 'fw';
@@ -269,6 +271,27 @@ export default function StylingCapsuleBuilder() {
           </div>
         </section>
 
+        <section className="mt-10">
+          <ResultCardShareBar
+            spec={{
+              brand: 'STYLINGHELPER',
+              badge: season === 'fw' ? 'FALL / WINTER CAPSULE' : 'SPRING / SUMMER CAPSULE',
+              title: `${LIFESTYLES.find((l) => l.id === lifestyle)?.label || 'Quiet Luxury'} 12-Piece Edit`,
+              subtitle: `Curated ${PALETTES.find((p) => p.id === palette)?.label || 'Neutral'} palette engineered for cohesive daily outfits.`,
+              swatches: PALETTES.find((p) => p.id === palette)?.swatches || ['#F5EFE6', '#C8B094', '#6E513A', '#1F1B18'],
+              metrics: [
+                { label: 'Core Pieces', value: `${items.length} Items` },
+                { label: 'Total Budget', value: fmtUsd(budgetTotal) },
+                { label: 'Est. Cost / Wear', value: `${fmtUsd(costPerWear)}` },
+                { label: 'Palette', value: PALETTES.find((p) => p.id === palette)?.label || 'Neutral' },
+              ],
+              footerUrl: 'https://www.stylinghelper.com/stylinghelper/capsule-builder',
+              shareText: `My 12-piece ${LIFESTYLES.find((l) => l.id === lifestyle)?.label} capsule wardrobe (${fmtUsd(budgetTotal)}, est. ${fmtUsd(costPerWear)}/wear) via StylingHelper:`,
+              filename: `stylinghelper-capsule-${lifestyle}-${season}.png`,
+            }}
+          />
+        </section>
+
         <section className="mt-12 border-t border-slate-200 pt-10">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <h2 className="text-lg font-bold">Related Styling Guides</h2>
@@ -292,6 +315,8 @@ export default function StylingCapsuleBuilder() {
             ))}
           </div>
         </section>
+
+        <HelperSuiteMesh current="styling" />
       </main>
     </div>
   );

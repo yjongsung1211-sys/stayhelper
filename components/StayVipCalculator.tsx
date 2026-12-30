@@ -3,6 +3,8 @@
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { STAYHELPER_GUIDES } from '@/lib/stayhelper-guides';
+import ResultCardShareBar from '@/components/ResultCardShareBar';
+import HelperSuiteMesh from '@/components/HelperSuiteMesh';
 
 const FORA_INTAKE_URL = 'https://secure.foratravel.com/intake/VXwROA88te';
 
@@ -338,6 +340,26 @@ export default function StayVipCalculator() {
           </aside>
         </div>
 
+        <section className="mt-10">
+          <ResultCardShareBar
+            spec={{
+              brand: 'STAYHELPER',
+              badge: PROMO_OPTIONS.find((p) => p.id === promo)?.label || 'VIP PERKS ESTIMATE',
+              title: `${fmtUsd(calc.totalPerkValue)} Added VIP Value`,
+              subtitle: `Comparing flexible official rates with VIP perks across ${calc.safeNights} nights at ${fmtUsd(nightlyRate)}/night.`,
+              metrics: [
+                { label: 'Added Value', value: fmtUsd(calc.totalPerkValue) },
+                { label: 'Effective / Night', value: fmtUsd(calc.effectivePerNight) },
+                { label: 'Savings Ratio', value: `${Math.round(calc.savingsPct)}%` },
+                { label: 'Free Nights', value: `${calc.freeNights} Night(s)` },
+              ],
+              footerUrl: 'https://www.thestayhelper.com/stayhelper/vip-value-calculator',
+              shareText: `Estimated ${fmtUsd(calc.totalPerkValue)} in luxury hotel VIP perks & free-night value (${Math.round(calc.savingsPct)}% savings ratio) on StayHelper:`,
+              filename: `stayhelper-vip-value-${calc.safeNights}n.png`,
+            }}
+          />
+        </section>
+
         <section className="mt-14 border-t border-slate-200 pt-10">
           <h2 className="text-lg font-bold text-[#0F172A]">Explore Curated Destination Guides</h2>
           <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -355,6 +377,8 @@ export default function StayVipCalculator() {
             ))}
           </div>
         </section>
+
+        <HelperSuiteMesh current="stay" />
       </main>
     </div>
   );

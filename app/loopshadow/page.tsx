@@ -4,6 +4,8 @@ import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import lessonsData from '@/data/loopshadow_global_korean.json';
 import grammarData from '@/data/loopshadow_korean_grammar.json';
+import WebAudioShadowDeck, { type ShadowDeckPhrase } from '@/components/WebAudioShadowDeck';
+import HelperSuiteMesh from '@/components/HelperSuiteMesh';
 
 interface GlobalKoreanLesson {
   id: string;
@@ -67,6 +69,22 @@ export default function LoopShadowGlobalPage() {
   const [results, setResults] = useState<Record<string, { spoken: string; score: number }>>({});
   const [quizAnswers, setQuizAnswers] = useState<Record<number, number>>({});
   const [micNote, setMicNote] = useState<string>('');
+  const [activeStudioId, setActiveStudioId] = useState<string>(LESSONS[0]?.id || '');
+  const [showStudio, setShowStudio] = useState<boolean>(true);
+  const [masteredIds, setMasteredIds] = useState<string[]>([]);
+
+  const studioPhrase: ShadowDeckPhrase | null = useMemo(() => {
+    const found = LESSONS.find((l) => l.id === activeStudioId) || LESSONS[0];
+    if (!found) return null;
+    return {
+      id: found.id,
+      targetText: found.korean,
+      phonetic: found.romanization,
+      translation: uiLang === 'en' ? found.en : found.es,
+      bcp47: 'ko-KR',
+      tip: uiLang === 'en' ? found.tipEn : found.tipEs,
+    };
+  }, [activeStudioId, uiLang]);
 
   const grammarScore = useMemo(() => {
     return GRAMMAR_LESSONS.reduce(
@@ -280,6 +298,18 @@ export default function LoopShadowGlobalPage() {
 
       {/* Lessons or Grammar Cheat Sheet */}
       <main className="mx-auto max-w-6xl px-5 py-10">
+        {activeTab === 'shadowing' && showStudio && studioPhrase && (
+          <WebAudioShadowDeck
+            phrase={studioPhrase}
+            uiLocale={uiLang}
+            speed={speed}
+            onSpeedChange={setSpeed}
+            onMastered={(id) =>
+              setMasteredIds((prev) => (prev.includes(id) ? prev : [...prev, id]))
+            }
+            onClose={() => setShowStudio(false)}
+          />
+        )}
         {activeTab === 'grammar' ? (
           <div>
             <div className="mb-6 flex flex-col justify-between gap-3 rounded-2xl border border-neutral-200 bg-neutral-50 p-5 sm:flex-row sm:items-center">
@@ -481,6 +511,23 @@ export default function LoopShadowGlobalPage() {
                       ? 'Shadow & Check Mic'
                       : 'Repetir y Evaluar'}
                   </button>
+                  <button
+                    onClick={() => {
+                      setActiveStudioId(lesson.id);
+                      setShowStudio(true);
+                      window.scrollTo({ top: 180, behavior: 'smooth' });
+                    }}
+                    className={`w-full rounded-xl border px-3 py-2 text-[11px] font-semibold transition cursor-pointer ${
+                      activeStudioId === lesson.id && showStudio
+                        ? 'border-neutral-950 bg-neutral-100 text-neutral-950'
+                        : 'border-neutral-200 bg-neutral-50 text-neutral-700 hover:border-neutral-900'
+                    }`}
+                  >
+                    {masteredIds.includes(lesson.id) ? '✓ ' : ''}
+                    {uiLang === 'en'
+                      ? 'Open in Studio (Waveform + A/B Loop)'
+                      : 'Abrir en Estudio (Onda + Loop A/B)'}
+                  </button>
                 </div>
               </article>
             );
@@ -556,6 +603,7 @@ export default function LoopShadowGlobalPage() {
             Disclosure: LoopShadow is 100% free with zero paywalls. Some tutor links may earn a partner commission at no extra cost to you.
           </p>
         </section>
+        <HelperSuiteMesh current="loopshadow" />
       </main>
     </div>
   );

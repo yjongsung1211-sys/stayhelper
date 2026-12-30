@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import BeautyRoutineBuilder from '@/components/BeautyRoutineBuilder';
+import ToolJsonLd from '@/components/ToolJsonLd';
 
 const CANONICAL = 'https://personalcolorhelper.com/beautyhelper/routine-builder';
 
@@ -19,5 +20,15 @@ export const metadata: Metadata = {
 };
 
 export default function BeautyRoutineBuilderPage() {
-  return <BeautyRoutineBuilder />;
+  return (
+    <>
+      <ToolJsonLd
+        name="BeautyHelper K-Beauty Routine & Ingredient Conflict Checker"
+        description="Free AM/PM K-Beauty routine builder that checks retinol, vitamin C, and AHA/BHA layering conflicts."
+        url={CANONICAL}
+        category="LifestyleApplication"
+      />
+      <BeautyRoutineBuilder />
+    </>
+  );
 }

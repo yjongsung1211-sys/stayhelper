@@ -9,6 +9,8 @@ import {
   getVisibleRetailerLinks,
 } from '@/lib/beautyhelper';
 import { BEAUTYHELPER_GUIDES } from '@/lib/beautyhelper-guides';
+import ResultCardShareBar from '@/components/ResultCardShareBar';
+import HelperSuiteMesh from '@/components/HelperSuiteMesh';
 
 const PRODUCTS: BeautyProduct[] = productsData as BeautyProduct[];
 
@@ -429,6 +431,30 @@ export default function BeautyRoutineBuilder() {
           </div>
         </section>
 
+        <section className="mt-10">
+          <ResultCardShareBar
+            spec={{
+              brand: 'BEAUTYHELPER',
+              badge: `${skin.toUpperCase()} · ${goal.toUpperCase()}`,
+              title: `K-Beauty Routine (${actives.length} Actives)`,
+              subtitle:
+                conflicts.length === 0
+                  ? 'Zero high-risk layering conflicts detected across your AM/PM schedule.'
+                  : `${conflicts.length} layering caution(s) flagged — alternating nights recommended.`,
+              swatches: ['#FAF9F6', '#E5DDD5', '#D9A287', '#94A3B8', '#0F172A'],
+              metrics: [
+                { label: 'Skin Type', value: skin.charAt(0).toUpperCase() + skin.slice(1) },
+                { label: 'Conflicts', value: `${conflicts.length} Flagged` },
+                { label: 'AM / PM Steps', value: `${routines.am.length} / ${routines.pm.length}` },
+                { label: 'Shade Filter', value: seasonFilter },
+              ],
+              footerUrl: 'https://personalcolorhelper.com/beautyhelper/routine-builder',
+              shareText: `Built my free AM/PM K-Beauty routine on BeautyHelper (${skin} skin, ${conflicts.length} ingredient conflicts flagged). Check yours:`,
+              filename: `beautyhelper-${skin}-routine.png`,
+            }}
+          />
+        </section>
+
         <section className="mt-12 border-t border-neutral-200 pt-10">
           <h2 className="text-lg font-bold">More K-Beauty Guides</h2>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
@@ -449,6 +475,8 @@ export default function BeautyRoutineBuilder() {
             Educational skincare layering reference only—not medical or dermatological advice.
           </p>
         </section>
+
+        <HelperSuiteMesh current="beauty" />
       </main>
     </div>
   );

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import ColorSeasonQuiz from '@/components/ColorSeasonQuiz';
+import ToolJsonLd from '@/components/ToolJsonLd';
 
 const CANONICAL = 'https://personalcolorhelper.com/colorhelper/season-quiz';
 
@@ -19,5 +20,15 @@ export const metadata: Metadata = {
 };
 
 export default function ColorSeasonQuizPage() {
-  return <ColorSeasonQuiz />;
+  return (
+    <>
+      <ToolJsonLd
+        name="ColorHelper 16-Season Personal Color Quiz"
+        description="Free 6-question personal color self-quiz to identify undertone, contrast level, and closest seasonal palette."
+        url={CANONICAL}
+        category="LifestyleApplication"
+      />
+      <ColorSeasonQuiz />
+    </>
+  );
 }

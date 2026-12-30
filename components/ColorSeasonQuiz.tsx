@@ -3,6 +3,8 @@
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { COLORHELPER_SEASONS } from '@/lib/colorhelper-seasons';
+import ResultCardShareBar from '@/components/ResultCardShareBar';
+import HelperSuiteMesh from '@/components/HelperSuiteMesh';
 
 type AxisScore = {
   warm: number;
@@ -290,6 +292,27 @@ export default function ColorSeasonQuiz() {
           </aside>
         </div>
 
+        <section className="mt-10">
+          <ResultCardShareBar
+            spec={{
+              brand: 'COLORHELPER',
+              badge: `${undertoneLabel} · ${valueLabel}`,
+              title: matched.seasonName,
+              subtitle: matched.seoDescription,
+              swatches: matched.bestSwatches.slice(0, 5).map((sw) => sw.hex),
+              metrics: [
+                { label: 'Undertone', value: undertoneLabel },
+                { label: 'Value', value: valueLabel },
+                { label: 'Clarity', value: clarityLabel },
+                { label: 'Quiz Status', value: complete ? 'Complete (6/6)' : `${answeredCount}/6 Answered` },
+              ],
+              footerUrl: 'https://personalcolorhelper.com/colorhelper/season-quiz',
+              shareText: `My ColorHelper personal color match is ${matched.seasonName} (${undertoneLabel} · ${clarityLabel}). Try the free 16-season quiz:`,
+              filename: `colorhelper-${matched.slug}.png`,
+            }}
+          />
+        </section>
+
         <section className="mt-14 border-t border-slate-200 pt-10">
           <h2 className="text-lg font-bold text-[#0F172A]">Explore All Season Guides</h2>
           <div className="mt-4 flex flex-wrap gap-2">
@@ -304,6 +327,8 @@ export default function ColorSeasonQuiz() {
             ))}
           </div>
         </section>
+
+        <HelperSuiteMesh current="color" />
       </main>
     </div>
   );

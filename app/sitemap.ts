@@ -90,9 +90,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     { url: 'https://personalcolorhelper.com', lastModified: now, changeFrequency: 'weekly', priority: 0.9 },
+    { url: 'https://personalcolorhelper.com/aesthetic-dna', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     { url: 'https://personalcolorhelper.com/colorhelper/season-quiz', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     ...colorHelperEntries,
     { url: 'https://personalcolorhelper.com/roomhelper', lastModified: now, changeFrequency: 'daily', priority: 1.0 },
+    { url: 'https://personalcolorhelper.com/roomhelper/mood-simulator', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     ...roomGuideEntries,
     { url: 'https://personalcolorhelper.com/seoulhelper', lastModified: now, changeFrequency: 'daily', priority: 1.0 },
     { url: 'https://personalcolorhelper.com/seoulhelper/best-5-star-hotels-seoul', lastModified: now, changeFrequency: 'weekly', priority: 0.95 },

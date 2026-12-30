@@ -3,6 +3,8 @@
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { SEOULHELPER_GUIDES } from '@/lib/seoulhelper-guides';
+import ResultCardShareBar from '@/components/ResultCardShareBar';
+import HelperSuiteMesh from '@/components/HelperSuiteMesh';
 
 type StyleId = 'quiet' | 'beauty' | 'heritage' | 'balanced';
 type PaceId = 'relaxed' | 'balanced';
@@ -475,6 +477,26 @@ export default function SeoulItineraryBuilder() {
           ))}
         </section>
 
+        <section className="mt-10">
+          <ResultCardShareBar
+            spec={{
+              brand: 'SEOULHELPER',
+              badge: `${days}-DAY SEOUL ROUTE · ${pace.toUpperCase()}`,
+              title: `${STYLES.find((s) => s.id === style)?.label || 'Seoul'} Itinerary`,
+              subtitle: `Walking route with subway exits, daily spend planning, and instant VAT Tax-Free shopping refund math.`,
+              metrics: [
+                { label: 'Duration', value: `${days} Days` },
+                { label: 'Est. Total (USD)', value: `$${Math.round(totals.grandUsd).toLocaleString('en-US')}` },
+                { label: 'VAT Refund Est.', value: `₩${Math.round(totals.totalRefund).toLocaleString('en-US')}` },
+                { label: 'Style', value: STYLES.find((s) => s.id === style)?.label.split(' ')[0] || 'Balanced' },
+              ],
+              footerUrl: 'https://personalcolorhelper.com/seoulhelper/itinerary-builder',
+              shareText: `Generated my ${days}-day Seoul walking route (${STYLES.find((s) => s.id === style)?.label}) with est. ₩${Math.round(totals.totalRefund).toLocaleString('en-US')} VAT tax refund:`,
+              filename: `seoulhelper-${days}day-${style}.png`,
+            }}
+          />
+        </section>
+
         <section className="mt-12 border-t border-slate-200 pt-10">
           <h2 className="text-lg font-bold text-[#0F172A]">More Free Seoul Guides</h2>
           <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -490,6 +512,8 @@ export default function SeoulItineraryBuilder() {
             ))}
           </div>
         </section>
+
+        <HelperSuiteMesh current="seoul" />
       </main>
     </div>
   );

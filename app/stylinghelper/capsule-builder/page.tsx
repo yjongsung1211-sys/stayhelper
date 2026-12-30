@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import StylingCapsuleBuilder from '@/components/StylingCapsuleBuilder';
+import ToolJsonLd from '@/components/ToolJsonLd';
 
 const CANONICAL = 'https://www.stylinghelper.com/stylinghelper/capsule-builder';
 
@@ -19,5 +20,15 @@ export const metadata: Metadata = {
 };
 
 export default function StylingCapsuleBuilderPage() {
-  return <StylingCapsuleBuilder />;
+  return (
+    <>
+      <ToolJsonLd
+        name="StylingHelper 12-Piece Capsule Wardrobe Builder"
+        description="Free capsule wardrobe planner calculating outfit combinations and cost-per-wear by lifestyle, season, and budget."
+        url={CANONICAL}
+        category="LifestyleApplication"
+      />
+      <StylingCapsuleBuilder />
+    </>
+  );
 }

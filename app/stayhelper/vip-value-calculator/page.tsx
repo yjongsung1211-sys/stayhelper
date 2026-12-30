@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import StayVipCalculator from '@/components/StayVipCalculator';
+import ToolJsonLd from '@/components/ToolJsonLd';
 
 const CANONICAL = 'https://www.thestayhelper.com/stayhelper/vip-value-calculator';
 
@@ -19,5 +20,15 @@ export const metadata: Metadata = {
 };
 
 export default function StayVipCalculatorPage() {
-  return <StayVipCalculator />;
+  return (
+    <>
+      <ToolJsonLd
+        name="StayHelper VIP Hotel Perks Calculator"
+        description="Free calculator comparing flexible official hotel rates with complimentary VIP perks and free-night offers against room-only bookings."
+        url={CANONICAL}
+        category="TravelApplication"
+      />
+      <StayVipCalculator />
+    </>
+  );
 }

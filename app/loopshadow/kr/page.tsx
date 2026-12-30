@@ -4,6 +4,8 @@ import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import lessonsData from '@/data/loopshadow_kr_foreign.json';
 import enGrammarData from '@/data/loopshadow_english_grammar_kr.json';
+import WebAudioShadowDeck, { type ShadowDeckPhrase } from '@/components/WebAudioShadowDeck';
+import HelperSuiteMesh from '@/components/HelperSuiteMesh';
 
 interface KrForeignLesson {
   id: string;
@@ -61,6 +63,22 @@ export default function LoopShadowKrPage() {
   const [results, setResults] = useState<Record<string, { spoken: string; score: number }>>({});
   const [quizAnswers, setQuizAnswers] = useState<Record<number, number>>({});
   const [micNote, setMicNote] = useState<string>('');
+  const [activeStudioId, setActiveStudioId] = useState<string>(LESSONS[0]?.id || '');
+  const [showStudio, setShowStudio] = useState<boolean>(true);
+  const [masteredIds, setMasteredIds] = useState<string[]>([]);
+
+  const studioPhrase: ShadowDeckPhrase | null = useMemo(() => {
+    const found = LESSONS.find((l) => l.id === activeStudioId) || LESSONS[0];
+    if (!found) return null;
+    return {
+      id: found.id,
+      targetText: found.sentence,
+      phonetic: found.pronunciation,
+      translation: `${found.lang} · ${found.meaning}`,
+      bcp47: found.bcp47,
+      tip: found.tip,
+    };
+  }, [activeStudioId]);
 
   const grammarScore = useMemo(() => {
     return EN_GRAMMAR.reduce((acc, g) => acc + (quizAnswers[g.ep] === g.answerIndex ? 1 : 0), 0);
@@ -243,6 +261,18 @@ export default function LoopShadowKrPage() {
 
       {/* Lessons or English Grammar Cheat Sheet */}
       <main className="mx-auto max-w-6xl px-5 py-10">
+        {activeTab === 'shadowing' && showStudio && studioPhrase && (
+          <WebAudioShadowDeck
+            phrase={studioPhrase}
+            uiLocale="ko"
+            speed={speed}
+            onSpeedChange={setSpeed}
+            onMastered={(id) =>
+              setMasteredIds((prev) => (prev.includes(id) ? prev : [...prev, id]))
+            }
+            onClose={() => setShowStudio(false)}
+          />
+        )}
         {activeTab === 'grammar' ? (
           <div>
             <div className="mb-6 flex flex-col justify-between gap-3 rounded-2xl border border-neutral-200 bg-neutral-50 p-5 sm:flex-row sm:items-center">
@@ -406,6 +436,21 @@ export default function LoopShadowKrPage() {
                   >
                     {isListening ? '듣는 중... 지금 말하세요' : '따라 말하기 (마이크)'}
                   </button>
+                  <button
+                    onClick={() => {
+                      setActiveStudioId(lesson.id);
+                      setShowStudio(true);
+                      window.scrollTo({ top: 180, behavior: 'smooth' });
+                    }}
+                    className={`w-full rounded-xl border px-3 py-2 text-[11px] font-semibold transition cursor-pointer ${
+                      activeStudioId === lesson.id && showStudio
+                        ? 'border-neutral-950 bg-neutral-100 text-neutral-950'
+                        : 'border-neutral-200 bg-neutral-50 text-neutral-700 hover:border-neutral-900'
+                    }`}
+                  >
+                    {masteredIds.includes(lesson.id) ? '✓ ' : ''}
+                    스튜디오 열기 (파형 + A/B 비교 녹음)
+                  </button>
                 </div>
               </article>
             );
@@ -477,6 +522,7 @@ export default function LoopShadowKrPage() {
             안내: 루프쉐도우는 평생 무료 서비스이며, 일부 파트너 튜터 링크를 통해 소정의 제휴 수수료를 받을 수 있습니다.
           </p>
         </section>
+        <HelperSuiteMesh current="loopshadow" />
       </main>
     </div>
   );

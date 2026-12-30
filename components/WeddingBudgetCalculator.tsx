@@ -3,6 +3,8 @@
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { WEDDINGHELPER_GUIDES } from '@/lib/weddinghelper-guides';
+import ResultCardShareBar from '@/components/ResultCardShareBar';
+import HelperSuiteMesh from '@/components/HelperSuiteMesh';
 
 type WeddingStyle = 'elopement' | 'editorial' | 'ballroom' | 'destination';
 
@@ -247,6 +249,26 @@ export default function WeddingBudgetCalculator() {
           </div>
         </section>
 
+        <section className="mt-10">
+          <ResultCardShareBar
+            spec={{
+              brand: 'WEDDINGHELPER',
+              badge: STYLES.find((s) => s.id === style)?.label || 'WEDDING BUDGET',
+              title: `${fmtUsd(safeBudget)} Plan · ${safeGuests} Guests`,
+              subtitle: `Balanced allocation with 10% contingency buffer${photoPriority ? ' and editorial portrait priority.' : '.'}`,
+              metrics: [
+                { label: 'Total Budget', value: fmtUsd(safeBudget) },
+                { label: 'Per Guest', value: fmtUsd(safeBudget / safeGuests) },
+                { label: 'Checklist Progress', value: `${pctDone}%` },
+                { label: 'Buffer (10%)', value: fmtUsd(safeBudget * 0.1) },
+              ],
+              footerUrl: 'https://www.weddinghelper.love/weddinghelper/budget-calculator',
+              shareText: `Mapped our ${fmtUsd(safeBudget)} wedding budget for ${safeGuests} guests (${fmtUsd(safeBudget / safeGuests)}/guest) free on WeddingHelper:`,
+              filename: `weddinghelper-budget-${safeGuests}-guests.png`,
+            }}
+          />
+        </section>
+
         <section className="mt-12 border-t border-slate-200 pt-10">
           <h2 className="text-lg font-bold">Wedding Photo &amp; Planning Guides</h2>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
@@ -262,6 +284,8 @@ export default function WeddingBudgetCalculator() {
             ))}
           </div>
         </section>
+
+        <HelperSuiteMesh current="wedding" />
       </main>
     </div>
   );
